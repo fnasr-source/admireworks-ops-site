@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="docRoot">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أكاديمية ميريت | ورقة المراجعة البسيطة (صفحة واحدة)</title>
+  <link rel="icon" type="image/png" href="assets/myrette-avatar-ivory-teal-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FAF8F4;
+      --stone: #F2EFE9;
+      --white: #FFFFFF;
+      --hairline: #E6E0D6;
+      --blue: #0071A7;
+      --blue-deep: #074A6E;
+      --blue-soft: #E6F3FA;
+      --purple: #6E458C;
+      --purple-mid: #8F65AD;
+      --purple-soft: #F4EEF8;
+      --green: #36721D;
+      --leaf: #64B044;
+      --green-soft: #EDF7E8;
+      --gold: #C59B38;
+      --gold-foil: linear-gradient(135deg, #EAD48D 0%, #CFA642 52%, #B58A2C 100%);
+      --gold-text: #7A5812;
+      --gold-soft: #FAF4E4;
+      --ink: #232524;
+      --charcoal: #3F3F3E;
+      --muted: #595D5C;
+      --radius: 20px;
+      --shadow: 0 3px 16px rgba(7, 74, 110, 0.055), 0 1px 2px rgba(7, 74, 110, 0.04);
+      --font-ar-display: "Readex Pro", "IBM Plex Sans Arabic", sans-serif;
+      --font-ar: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif;
+      --font-en-display: "Playfair Display", Georgia, serif;
+      --font-en: "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--ivory); color: var(--charcoal); }
+    body {
+      font-family: var(--font-ar);
+      font-size: 16px;
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 96px;
+    }
+    html[lang="en"] body { font-family: var(--font-en); line-height: 1.62; }
+    html[lang="ar"] .en-only { display: none !important; }
+    html[lang="en"] .ar-only { display: none !important; }
+    .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+    .ribbon {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--blue) 0%, var(--purple) 36%, var(--leaf) 70%, var(--gold) 100%);
+    }
+
+    /* Sticky Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(250, 248, 244, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--blue-deep);
+    }
+    .brand-mini img { height: 32px; width: auto; display: block; }
+    .brand-mini strong {
+      font-family: var(--font-ar-display);
+      font-size: 0.96rem;
+      display: block;
+      line-height: 1.2;
+    }
+    html[lang="en"] .brand-mini strong { font-family: var(--font-en-display); }
+    .brand-mini small { font-size: 0.75rem; color: var(--muted); display: block; }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .reviewer-group {
+      display: inline-flex;
+      align-items: center;
+      background: var(--stone);
+      border: 1px solid var(--hairline);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .rev-pill {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .rev-pill.active {
+      background: var(--blue);
+      color: var(--ivory);
+    }
+    .progress-pill {
+      background: var(--green-soft);
+      color: var(--green);
+      border: 1px solid rgba(54, 114, 29, 0.22);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .icon-btn {
+      border: 1px solid var(--hairline);
+      background: var(--white);
+      color: var(--blue-deep);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .icon-btn:hover { background: var(--blue-soft); }
+
+    /* Container */
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 18px; }
+
+    /* Hero */
+    .hero {
+      padding: 34px 0 26px;
+    }
+    .hero-card {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .badge-gold {
+      display: inline-block;
+      background: var(--gold-foil);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 13px;
+      border-radius: 999px;
+      box-shadow: inset 0 1px 0 rgba(255, 250, 232, 0.55);
+    }
+    .hero h1 {
+      font-family: var(--font-ar-display);
+      font-size: clamp(1.65rem, 3.6vw, 2.35rem);
+      color: var(--blue-deep);
+      margin-top: 12px;
+      line-height: 1.3;
+    }
+    html[lang="en"] .hero h1 { font-family: var(--font-en-display); }
+    .hero p.lead {
+      margin-top: 10px;
+      color: var(--charcoal);
+      font-size: 1.02rem;
+      max-width: 68ch;
+    }
+    .how-box {
+      margin-top: 18px;
+      background: var(--purple-soft);
+      border: 1px solid rgba(110, 69, 140, 0.2);
+      border-radius: 16px;
+      padding: 14px 18px;
+      color: var(--purple);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .quick-links {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: transform 0.14s, opacity 0.14s;
+    }
+    .btn-link:hover { transform: translateY(-1px); }
+    .btn-blue { background: var(--blue); color: var(--ivory); }
+    .btn-purple { background: var(--purple); color: var(--ivory); }
+    .btn-outline { background: var(--ivory); color: var(--blue-deep); border: 1px solid var(--hairline); }
+
+    /* Done Today Strip */
+    .block { margin-top: 26px; }
+    .block-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .block-title {
+      font-family: var(--font-ar-display);
+      font-size: 1.3rem;
+      color: var(--ink);
+    }
+    html[lang="en"] .block-title { font-family: var(--font-en-display); }
+    .block-sub { font-size: 0.88rem; color: var(--muted); }
+
+    .done-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 780px) { .done-grid { grid-template-columns: 1fr; } }
+    .done-item {
+      background: var(--white);
+      border: 1px solid rgba(54, 114, 29, 0.22);
+      border-radius: 18px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+    }
+    .done-tag {
+      display: inline-block;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .done-item strong { display: block; font-size: 0.94rem; color: var(--ink); margin-bottom: 4px; }
+    .done-item p { font-size: 0.84rem; color: var(--muted); line-height: 1.55; }
+
+    /* Expert Committee Why Box */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 720px) { .why-grid { grid-template-columns: 1fr; } }
+    .why-card {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-inline-start: 4px solid var(--purple);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+    .why-card h3 { font-size: 0.96rem; color: var(--purple); margin-bottom: 6px; }
+    .why-card p { font-size: 0.87rem; color: var(--charcoal); line-height: 1.65; }
+
+    /* Section Divider */
+    .sec-banner {
+      margin-top: 34px;
+      margin-bottom: 14px;
+      padding: 12px 18px;
+      border-radius: 16px;
+      background: var(--stone);
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sec-banner h2 {
+      font-family: var(--font-ar-display);
+      font-size: 1.12rem;
+      color: var(--blue-deep);
+    }
+    html[lang="en"] .sec-banner h2 { font-family: var(--font-en-display); }
+    .sec-count {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--purple);
+      background: var(--purple-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    /* Decision Card */
+    .card {
+      background: var(--white);
+      border: 1.5px solid var(--hairline);
+      border-radius: 22px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+    .card.state-approved {
+      border-color: rgba(54, 114, 29, 0.5);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAFEF8 100%);
+    }
+    .card.state-needs_edit {
+      border-color: rgba(110, 69, 140, 0.55);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FBF8FE 100%);
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .card-id {
+      display: inline-block;
+      font-family: monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--blue-soft);
+      color: var(--blue-deep);
+      padding: 3px 9px;
+      border-radius: 8px;
+      margin-inline-end: 8px;
+    }
+    .card-status {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--stone);
+      color: var(--muted);
+    }
+    .card.state-approved .card-status { background: var(--green-soft); color: var(--green); }
+    .card.state-needs_edit .card-status { background: var(--purple-soft); color: var(--purple); }
+
+    .card h3 {
+      font-family: var(--font-ar-display);
+      font-size: 1.08rem;
+      color: var(--ink);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+    html[lang="en"] .card h3 { font-family: var(--font-en-display); }
+    .card p.desc {
+      margin-top: 6px;
+      font-size: 0.92rem;
+      color: var(--charcoal);
+      line-height: 1.7;
+    }
+    .card-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Visual Previews inside Cards */
+    .swatch-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+    @media (max-width: 600px) { .swatch-strip { grid-template-columns: repeat(2, 1fr); } }
+    .sw {
+      border-radius: 12px;
+      padding: 12px 10px 8px;
+      min-height: 66px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .sw small { font-family: monospace; font-weight: 600; opacity: 0.9; font-size: 0.7rem; }
+
+    .thumb-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .thumb-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+    @media (max-width: 640px) {
+      .thumb-grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .thumb-grid-2 { grid-template-columns: 1fr; }
+    }
+    .thumb-box {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      background: var(--ivory);
+    }
+    .thumb-box img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      object-position: 50% 20%;
+      display: block;
+    }
+    .thumb-cap {
+      padding: 6px 10px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+    .book-preview {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: var(--ivory);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 12px;
+    }
+    @media (max-width: 560px) { .book-preview { grid-template-columns: 1fr; } }
+    .book-preview img {
+      width: 130px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(7, 74, 110, 0.14);
+      display: block;
+    }
+
+    .mini-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .mini-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--ivory);
+      border: 1px solid var(--hairline);
+      color: var(--ink);
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    @media (max-width: 680px) { .schedule-grid { grid-template-columns: 1fr; } }
+    .day-box {
+      border-radius: 14px;
+      padding: 13px 14px;
+      border: 1px solid var(--hairline);
+      background: var(--ivory);
+    }
+    .day-box.highlight {
+      background: var(--purple-soft);
+      border-color: rgba(110, 69, 140, 0.28);
+    }
+    .day-box.off {
+      background: var(--stone);
+      opacity: 0.9;
+    }
+    .day-box strong { display: block; font-size: 0.9rem; color: var(--blue-deep); margin-bottom: 3px; }
+    .day-box.highlight strong { color: var(--purple); }
+    .day-box span { font-size: 0.82rem; color: var(--charcoal); display: block; line-height: 1.55; }
+
+    /* Action Row */
+    .actions {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--hairline);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .act-btn {
+      border: 1.5px solid var(--hairline);
+      background: var(--white);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s;
+    }
+    .act-btn.ok:hover { border-color: var(--green); color: var(--green); background: var(--green-soft); }
+    .act-btn.ok.active { background: var(--green); border-color: var(--green); color: var(--ivory); }
+    .act-btn.edit:hover { border-color: var(--purple); color: var(--purple); background: var(--purple-soft); }
+    .act-btn.edit.active { background: var(--purple); border-color: var(--purple); color: var(--ivory); }
+    .act-note-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 6px 8px;
+      text-decoration: underline;
+    }
+    .act-note-btn:hover { color: var(--blue); }
+
+    .note-area {
+      margin-top: 12px;
+      display: none;
+    }
+    .note-area.open { display: block; }
+    .note-row {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .note-row input {
+      flex: 1;
+      min-width: 0;
+      border: 1.5px solid var(--hairline);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: var(--ivory);
+      color: var(--ink);
+    }
+    .note-row input:focus { outline: none; border-color: var(--blue); background: var(--white); }
+    .note-row button {
+      border: none;
+      background: var(--blue);
+      color: var(--ivory);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0 18px;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+    .saved-notes {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .note-bubble {
+      background: var(--ivory);
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 0.84rem;
+      color: var(--charcoal);
+    }
+    .note-bubble b { color: var(--blue-deep); margin-inline-end: 6px; }
+
+    /* Sticky Bottom Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background: rgba(250, 248, 244, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--hairline);
+      padding: 10px 18px;
+      box-shadow: 0 -6px 20px rgba(7, 74, 110, 0.06);
+    }
+    .bottom-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .sync-status {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .sync-status.ok { color: var(--green); }
+    .bottom-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .copy-wa-btn {
+      border: none;
+      background: var(--gold-foil);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 rgba(255, 250, 232, 0.55), 0 2px 6px rgba(122, 88, 18, 0.2);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 72px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: var(--blue-deep);
+      color: var(--ivory);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s;
+      z-index: 120;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media print {
+      .topbar, .bottom-bar, .actions, .note-area, .toast { display: none !important; }
+      body { padding-bottom: 0; background: #fff; }
+      .card, .hero-card, .done-item, .why-card { break-inside: avoid; box-shadow: none; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-mini" href="#top">
+        <img src="assets/myrette-primary-bird-signature-teal.svg" alt="Myrette Academy">
+        <div>
+          <strong class="ar-only">أكاديمية ميريت · صفحة المراجعة الواحدة</strong>
+          <strong class="en-only">Myrette Academy · Single-Page Review</strong>
+          <small class="ar-only">14 بند بسيط · بدون دخول أو كلمة سر</small>
+          <small class="en-only">14 simple checks · Zero login needed</small>
+        </div>
+      </a>
+      <div class="top-controls">
+        <div class="reviewer-group" role="group" aria-label="Reviewer">
+          <button type="button" class="rev-pill active" id="revMyrette" onclick="setReviewer('ميريت')">
+            <span class="ar-only">أنا ميريت</span><span class="en-only">Myrette</span>
+          </button>
+          <button type="button" class="rev-pill" id="revYasser" onclick="setReviewer('ياسر')">
+            <span class="ar-only">أنا ياسر</span><span class="en-only">Yasser</span>
+          </button>
+        </div>
+        <span class="progress-pill" id="topProgress">0 / 14</span>
+        <button type="button" class="icon-btn" id="langToggle" onclick="toggleLang()">EN</button>
+        <button type="button" class="icon-btn" onclick="window.print()">
+          <span class="ar-only">PDF</span><span class="en-only">PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-card">
+        <span class="badge-gold">
+          <span class="ar-only">تحديث 6 ديسمبر 2026 · كل التعديلات لايف + مراجعة في 5 دقائق</span>
+          <span class="en-only">Updated 6 Dec 2026 · Fixes Live + 5-Minute Review</span>
+        </span>
+        <h1 class="ar-only">كل حاجة في صفحة واحدة هادية ومرتّبة (لميريت وياسر)</h1>
+        <h1 class="en-only">Everything in One Calm, Simple Page (For Myrette &amp; Yasser)</h1>
+        <p class="lead ar-only">
+          سمعنا كل ملاحظاتك النهاردة ونفّذنا التعديلات الأساسية لايف بالفعل على الموقع ودليل الهوية. جمعنا لك هنا <strong>14 بند مرقّم فقط</strong> بصورها الحقيقية، علشان تمشي عليهم براحتك في 5 دقايق من غير ما تتوهي بين لينكات أو نحتاج اجتماع طويل.
+        </p>
+        <p class="lead en-only">
+          We listened closely to every note you shared today and already pushed the core updates live to the staging site and Brand Book. Below are <strong>just 14 numbered visual cards</strong> so you can review calmly in 5 minutes without jumping across links or needing a long call.
+        </p>
+        <div class="how-box">
+          <span class="ar-only">طريقة الاستخدام البسيطة: اختاري «تمام ✓» على أي بند عجبك، أو «عايزة تعديل ✎» واكتبي سطر واحد بس. كل ضغطة بتتحفظ عندنا أوتوماتيك في نفس اللحظة.</span>
+          <span class="en-only">How it works: tap "Looks good ✓" on anything ready, or "Needs tweak ✎" and drop one short line. Every tap saves automatically to our team board in real time.</span>
+        </div>
+        <div class="quick-links">
+          <a class="btn-link btn-blue" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar" target="_blank" rel="noopener">
+            <span class="ar-only">افتحي الموقع المحدّث لايف ↗</span>
+            <span class="en-only">Open Updated Live Staging Site ↗</span>
+          </a>
+          <a class="btn-link btn-purple" href="https://ops.admireworks.com/presentations/myrette-academy-brand-book/?lang=ar" target="_blank" rel="noopener">
+            <span class="ar-only">دليل الهوية والألوان v2.3 ↗</span>
+            <span class="en-only">Brand Book v2.3 (Colors) ↗</span>
+          </a>
+          <a class="btn-link btn-outline" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar/courses?tab=books" target="_blank" rel="noopener">
+            <span class="ar-only">تاب «البرامج والكتب» الجديد ↗</span>
+            <span class="en-only">New Programs &amp; Books Tab ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Already Done Today -->
+    <section class="block">
+      <div class="block-head">
+        <h2 class="block-title ar-only">6 تعديلات اتنفّذت لايف النهاردة بناءً على كلامك</h2>
+        <h2 class="block-title en-only">6 Updates Already Live Today From Your Feedback</h2>
+        <span class="block-sub ar-only">كلها شغالة بالفعل على الموقع التجريبي الآن</span>
+        <span class="block-sub en-only">All live right now on the staging site</span>
+      </div>
+      <div class="done-grid">
+        <div class="done-item">
+          <span class="done-tag ar-only">تم لايف ✓</span><span class="done-tag en-only">LIVE ✓</span>
+          <strong class="ar-only">1. الجملة الافتتاحية: «أو معالج نفسي»</strong>
+          <strong class="en-only">1. Hero Line: Added Psychological Practitioners</strong>
+          <p class="ar-only">بقت واضحة من أول ثانية: «لو إنتي كوتش أو ثيرابست أو معالج نفسي».</p>
+          <p class="en-only">Updated immediately to welcome coaches, therapists, and psychological practitioners.</p>
+        </div>
+        <div class="done-item">
+          <span class="done-tag ar-only">تم لايف ✓</span><span class="done-tag en-only">LIVE ✓</span>
+          <strong class="ar-only">2. الخطوة 4: «شهادة التدريب» + صورة حقيقية</strong>
+          <strong class="en-only">2. Step 4: "Training Certificate" + Real Photo</strong>
+          <p class="ar-only">اعتمدنا مسمى «شهادة التدريب» بدل الاسم السابق، وحطّينا صورة خريجات الدفعة مع شهاداتهم بعد تنظيف البانر القديم من الخلفية.</p>
+          <p class="en-only">Renamed to Training Certificate with real graduates holding certificates (retired background banner cleanly removed).</p>
+        </div>
+        <div class="done-item">
+          <span class="done-tag ar-only">تم لايف ✓</span><span class="done-tag en-only">LIVE ✓</span>
+          <strong class="ar-only">3. صور قاعات التدريب الحقيقية</strong>
+          <strong class="en-only">3. Real Training &amp; Supervision Photos</strong>
+          <p class="ar-only">شِلنا صور المطعم والكافيه والأعلام والستارة الغامقة، وحطّينا صور حقيقية للتدريب والممارسة والإشراف وتسليم الشهادة.</p>
+          <p class="en-only">Replaced restaurant, cafe, flag, and dark-stage shots with authentic tapping classes, breakout circles, supervision, and certificate handover.</p>
+        </div>
+        <div class="done-item">
+          <span class="done-tag ar-only">تم لايف ✓</span><span class="done-tag en-only">LIVE ✓</span>
+          <strong class="ar-only">4. استعادة البنفسجي الروحي + الذهبي المعدني</strong>
+          <strong class="en-only">4. Restored Spiritual Purple + 18K Metallic Gold</strong>
+          <p class="ar-only">رجّعنا البنفسجي الروحي كركيزة واضحة مع الأزرق الخاص والأخضر، واستبدلنا الأصفر المسطح بذهبي معدني 18 قيراط حقيقي.</p>
+          <p class="en-only">Restored Spiritual Amethyst Purple alongside Heritage Blue and Brochure Green, and upgraded flat yellow to true burnished 18K metallic gold.</p>
+        </div>
+        <div class="done-item">
+          <span class="done-tag ar-only">تم لايف ✓</span><span class="done-tag en-only">LIVE ✓</span>
+          <strong class="ar-only">5. تاب «البرامج والكتب» + قسم مستقل للكتب</strong>
+          <strong class="en-only">5. "Programs &amp; Books" Nav + Dedicated Books Tab</strong>
+          <p class="ar-only">في القائمة الرئيسية فوق، مع تاب مستقل للكتب عشان الكتب تظهر بمكانتها وماتتوهش وسط الكورسات.</p>
+          <p class="en-only">Promoted to the main navigation with its own dedicated Books tab so your published books shine independently.</p>
+        </div>
+        <div class="done-item">
+          <span class="done-tag ar-only">تم لايف ✓</span><span class="done-tag en-only">LIVE ✓</span>
+          <strong class="ar-only">6. هدية الكتاب: الفصل الأول كامل (24 صفحة)</strong>
+          <strong class="en-only">6. Free Book Gift: Complete Chapter 1 (24 Pages)</strong>
+          <p class="ar-only">بدل «5 ملازم طباعة» اللي كانت متسمّية غلط، جهّزنا الفصل الأول كامل بغلاف جديد ينتهي بالوصفة الأساسية في صفحة 24.</p>
+          <p class="en-only">Replaced the 5 printer signatures with a crisp, branded Complete Chapter 1 PDF ending cleanly on the 1-page Basic EFT Recipe (p. 24).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expert Committee Transparent Answers -->
+    <section class="block">
+      <div class="block-head">
+        <h2 class="block-title ar-only">إجابات صريحة على أسئلتك (ليه اخترنا التوليفة دي؟)</h2>
+        <h2 class="block-title en-only">Clear Answers to Your Questions (Why We Chose This Mix)</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <h3 class="ar-only">ليه الفصل الأول (24 صفحة) بدل 5 ملازم (81 صفحة)؟</h3>
+          <h3 class="en-only">Why Chapter 1 (24 pages) instead of 5 printer signatures (81 pages)?</h3>
+          <p class="ar-only">لما راجعنا ملفات الكتاب الأصلية، اكتشفنا إن «ملزمة 1 لـ 5» كانت ملازم مطبعة مش 5 فصول. <strong>الفصل الأول الحقيقي</strong> بيخلص بالظبط عند صفحة 24 بملخص «الوصفة الأساسية للـ EFT» في صفحة واحدة! كهدية مجانية ده مثالي لـ 3 أسباب: القارئ بيخلّصه فعلاً في قعدة واحدة ويجرّب الربت، بيحافظ على القيمة التجارية للكتاب الكامل وباقي الحكايات للطبعة التانية، وآمن 100% لإعلانات السوشيال ميديا.</p>
+          <p class="en-only">Inspecting the original files revealed that "Malzama 1-5" were printer signatures, not 5 chapters. The true <strong>Chapter 1</strong> ends cleanly on page 24 with the 1-page Basic EFT Recipe. As a free gift, 24 pages earns much higher completion, protects full-book value for your upcoming edition, and stays 100% ad-safe.</p>
+        </div>
+        <div class="why-card">
+          <h3 class="ar-only">ليه رجّعنا البنفسجي الروحي والذهبي المعدني الحقيقي؟</h3>
+          <h3 class="en-only">Why restore Spiritual Purple and true 18K Metallic Gold?</h3>
+          <p class="ar-only">عندك حق 100%: اللون الأصفر السابق كان مسطح وشبه ألوان كانفا، والبنفسجي جزء أساسي من روح الـ EFT عندك. ظبطنا الألوان الأربعة بتوازن هادي فوق عاجي مشرق (68%): أزرق خاص للتنظيم والاحترافية، بنفسجي روحي للعمق والتأمل، أخضر البروشور للنمو، وذهبي معدني 18 قيراط للتوقيع والشارات.</p>
+          <p class="en-only">You were 100% right: the flat yellow looked too Canva-like, and purple carries the soulful dimension of EFT. Balancing all four on 68% sunlit ivory gives you executive clarity (Heritage Blue), spiritual depth (Amethyst Purple), organic growth (Brochure Green), and quiet prestige (Burnished 18K Gold).</p>
+        </div>
+        <div class="why-card">
+          <h3 class="ar-only">ليه شِلنا مسار الـ HR من نموذج التقديم؟</h3>
+          <h3 class="en-only">Why remove the standalone HR track from the application form?</h3>
+          <p class="ar-only">كلامك في محله: الـ EFT للشركات ليها لغة مختلفة، وخلط الـ HR داخل مسار تأهيل الممارسين بيشتّت الرسالة. ركّزنا نموذج التقديم على الكوتشز، والمعالجين النفسيين والثيرابست، والمهتمين ببناء ممارسة مهنية جادة (مع إمكانية فتح مسار منفصل للشركات لاحقاً لو حبيتي).</p>
+          <p class="en-only">Keeping the certification funnel focused exclusively on coaches, therapists, psychological practitioners, and serious career-builders makes your message sharper and improves applicant quality. Corporate work can live separately later if desired.</p>
+        </div>
+        <div class="why-card">
+          <h3 class="ar-only">ليه خلّينا الصفحة دي بديل عن اجتماع طويل؟</h3>
+          <h3 class="en-only">Why this single page instead of a long review meeting?</h3>
+          <p class="ar-only">عشان وقتك الثمين: بدل ما تقضي ساعة ونص نفتح 10 تابات، هنا كل بند قدامك بصورته وتضغطي «تمام» أو تكتبي سطر واحد. لو كل حاجة خلصت هنا قبل الثلاثاء، نلغي اجتماع الثلاثاء خالص ونوفّر طاقتنا لتسجيل أول حلقة بودكاست يوم الأربعاء الصبح!</p>
+          <p class="en-only">To protect your time: every decision is visible right here with its image. If everything gets signed off here before Tuesday, we can skip Tuesday's review call completely and go straight to recording Podcast Episode 1 on Wednesday morning.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: COLORS & IDENTITY (R-01 to R-03) -->
+    <div class="sec-banner">
+      <h2 class="ar-only">القسم 1: الألوان والهوية البصرية</h2>
+      <h2 class="en-only">Section 1: Colors &amp; Brand Identity</h2>
+      <span class="sec-count ar-only">3 بنود (R-01 إلى R-03)</span>
+      <span class="sec-count en-only">3 items (R-01 to R-03)</span>
+    </div>
+
+    <article class="card" data-id="R-01">
+      <div class="card-top">
+        <div><span class="card-id">R-01</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">لوحة الألوان المحدّثة v2.3 (الألوان الأربعة + الذهبي المعدني الحقيقي)</h3>
+      <h3 class="en-only">Updated Palette v2.3 (All 4 Signature Colors + Burnished 18K Metallic Gold)</h3>
+      <p class="desc ar-only">الأزرق الخاص (#0071A7) + البنفسجي الروحي (#6E458C) + أخضر البروشور (#64B044) + ذهبي معدني 18 قيراط حقيقي فوق خلفية عاجية مشرقة. شِلنا الأصفر المسطح والوردي والبترولي الغامق نهائياً.</p>
+      <p class="desc en-only">Specific Heritage Blue (#0071A7) + Restored Spiritual Purple (#6E458C) + Brochure Green (#64B044) + True Burnished 18K Metallic Gold on sunlit ivory. Flat yellow, hot pink, muddy olive, and heavy dark petrol are all retired.</p>
+      <div class="swatch-strip">
+        <div class="sw" style="background:#0071A7;color:#FAF8F4;">
+          <span class="ar-only">الأزرق الخاص</span><span class="en-only">Heritage Blue</span>
+          <small>#0071A7</small>
+        </div>
+        <div class="sw" style="background:#6E458C;color:#FAF8F4;">
+          <span class="ar-only">البنفسجي الروحي</span><span class="en-only">Spiritual Purple</span>
+          <small>#6E458C</small>
+        </div>
+        <div class="sw" style="background:#64B044;color:#232524;">
+          <span class="ar-only">أخضر البروشور</span><span class="en-only">Brochure Green</span>
+          <small>#64B044</small>
+        </div>
+        <div class="sw" style="background:linear-gradient(135deg,#EAD48D 0%,#CFA642 52%,#B58A2C 100%);color:#232524;">
+          <span class="ar-only">ذهبي معدني 18K</span><span class="en-only">18K Metallic Gold</span>
+          <small>#C59B38 Foil</small>
+        </div>
+      </div>
+      <a class="card-link" href="https://ops.admireworks.com/presentations/myrette-academy-brand-book/?lang=ar#colors" target="_blank" rel="noopener">
+        <span class="ar-only">شوّفي الألوان كاملة في دليل الهوية v2.3 ↗</span>
+        <span class="en-only">Inspect full swatches in Brand Book v2.3 ↗</span>
+      </a>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-02">
+      <div class="card-top">
+        <div><span class="card-id">R-02</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">درجة الأزرق المفضّلة من صورة المعايدة</h3>
+      <h3 class="en-only">Fine-Tuning Your Preferred Blue From the Greeting Card Photo</h3>
+      <p class="desc ar-only">بدأنا بدرجة الأزرق الأصلية من دليل هويتك القديم (#0071A7). لو تحبي نطابق درجة أزرق تانية بالتحديد من صورة المعايدة اللي قلتي عليها، ابعتيها على جروب الواتساب وهنحدّث الدرجة في الموقع ودليل الهوية في 5 دقايق. ولو الدرجة الحالية دي عاجباكي خلاص، اختاري «تمام ✓».</p>
+      <p class="desc en-only">We matched your legacy Brand Guidelines blue (#0071A7). If you would like us to sample the exact blue from your greeting-card photo, just drop it in WhatsApp and we will tune it site-wide in 5 minutes. If #0071A7 already feels right, tap "Looks good ✓".</p>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-03">
+      <div class="card-top">
+        <div><span class="card-id">R-03</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">التوقيع الذهبي المعدني والخطوط العربية والإنجليزية</h3>
+      <h3 class="en-only">Metallic Gold Handwritten Signature &amp; Bilingual Typography</h3>
+      <p class="desc ar-only">حدّثنا ملف التوقيع اليدوي بتاعك لدرجة الذهبي المعدني الحقيقي بدل الأصفر المسطح، مع خطوط Readex Pro و IBM Plex Sans Arabic الواضحة في نص ثانية، و Playfair Display للإنجليزي.</p>
+      <p class="desc en-only">Upgraded your authentic handwritten signature SVG to true 18K metallic gold foil, paired with crisp Readex Pro + IBM Plex Sans Arabic and Playfair Display.</p>
+      <div style="margin-top:12px;background:var(--ivory);border:1px solid var(--hairline);border-radius:14px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+        <img src="assets/myrette-signature-only-gold.svg" alt="Myrette Gold Signature" style="height:44px;width:auto;">
+        <img src="assets/myrette-primary-bird-signature-teal.svg" alt="Myrette Primary Mark" style="height:44px;width:auto;">
+        <img src="assets/eft-international-official.png" alt="EFT International" style="height:36px;width:auto;">
+      </div>
+      <div class="actions"></div>
+    </article>
+
+    <!-- SECTION 2: HOMEPAGE & REAL PHOTOS (R-04 to R-06) -->
+    <div class="sec-banner">
+      <h2 class="ar-only">القسم 2: الصفحة الرئيسية والصور الحقيقية</h2>
+      <h2 class="en-only">Section 2: Homepage Copy &amp; Authentic Photos</h2>
+      <span class="sec-count ar-only">3 بنود (R-04 إلى R-06)</span>
+      <span class="sec-count en-only">3 items (R-04 to R-06)</span>
+    </div>
+
+    <article class="card" data-id="R-04">
+      <div class="card-top">
+        <div><span class="card-id">R-04</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">الجملة الافتتاحية في أول الشاشة (Hero)</h3>
+      <h3 class="en-only">Opening Hero Lead Line</h3>
+      <p class="desc ar-only">اتحدّثت لايف على الموقع لـ: <strong>«لو إنتي كوتش أو ثيرابست أو معالج نفسي»</strong> (وبالإنجليزي: <span class="ltr">If you're a coach, a therapist, or a psychological practitioner</span>) قبل جملتك الأصلية «…وبيلاقي نفسه مش عارف يكمل الرحلة مع الكلاينت. في حاجة بتعلق أو بتقف.»</p>
+      <p class="desc en-only">Updated live to: <strong>"If you're a coach, a therapist, or a psychological practitioner"</strong> leading directly into your real quote on stalled client sessions.</p>
+      <a class="card-link" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar" target="_blank" rel="noopener">
+        <span class="ar-only">شوّفيها لايف على الصفحة الرئيسية ↗</span>
+        <span class="en-only">View live on Homepage ↗</span>
+      </a>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-05">
+      <div class="card-top">
+        <div><span class="card-id">R-05</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">استبدال صور المطعم والأعلام والكافيه بصور التدريب الحقيقية</h3>
+      <h3 class="en-only">Replaced Misplaced Photos With Verified Real Training Photos</h3>
+      <p class="desc ar-only">شِلنا تماماً صور المطعم في دبي، والكافيه المفتوح، وخلفية الأعلام، والستارة الحمرا الغامقة من كل صفحات الموقع، واستبدلناها بصور حقيقية من قاعات تدريبك ومجموعات التطبيق والإشراف وتسليم الشهادة.</p>
+      <p class="desc en-only">Removed restaurant luncheon, outdoor brunch, flags, and dark velvet curtain photos across all pages, replacing them with your verified live training, breakout practice, supervision, and certificate handover photos.</p>
+      <div class="thumb-grid-4">
+        <div class="thumb-box">
+          <img src="assets/training-tapping-class.webp" alt="Live tapping class">
+          <div class="thumb-cap ar-only">1. تطبيق الربت المباشر</div>
+          <div class="thumb-cap en-only">1. Live Tapping Class</div>
+        </div>
+        <div class="thumb-box">
+          <img src="assets/training-practice-circle.webp" alt="Breakout practice circle">
+          <div class="thumb-cap ar-only">2. مجموعات الممارسة</div>
+          <div class="thumb-cap en-only">2. Practice Circle</div>
+        </div>
+        <div class="thumb-box">
+          <img src="assets/supervision-circle.webp" alt="Supervision circle">
+          <div class="thumb-cap ar-only">3. حلقة الإشراف</div>
+          <div class="thumb-cap en-only">3. Supervision Circle</div>
+        </div>
+        <div class="thumb-box">
+          <img src="assets/certificate-handover-sara.webp" alt="Certificate handover">
+          <div class="thumb-cap ar-only">4. تسليم شهادة سارة (منظّفة)</div>
+          <div class="thumb-cap en-only">4. Certificate Handover (Cleaned)</div>
+        </div>
+      </div>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-06">
+      <div class="card-top">
+        <div><span class="card-id">R-06</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">الخطوة 4: «شهادة التدريب» + صورة تخرج الدفعة بعد تنظيف البانر القديم</h3>
+      <h3 class="en-only">Step 4: "Training Certificate" + Graduate Photo (Retired Banner Removed)</h3>
+      <p class="desc ar-only">اعتمدنا مسمى <strong>«شهادة التدريب»</strong> في الموقع كله بدل المسمى القديم، وحطّينا صورة الدفعة وهي ماسكة الشهادات معاكِ (وشِلنا البانر القديم من الخلفية بهدوء مع الحفاظ على كل الوجوه والشهادات زي ما هي 100%). وصورة كارل داوسون سِبناها في مكانها الصح في صفحة «عن ميريت» فقط.</p>
+      <p class="desc en-only">Renamed everywhere to <strong>"Training Certificate"</strong> and placed your real graduate cohort photo with the retired background roll-up banner cleanly removed while keeping every face and certificate 100% untouched. Karl Dawson stays solely in the Founder lineage gallery.</p>
+      <div class="thumb-grid-2">
+        <div class="thumb-box">
+          <img src="assets/graduates-certificates.webp" alt="Graduates holding certificates">
+          <div class="thumb-cap ar-only">صورة خريجات الدفعة مع شهادات التدريب (الخطوة 4 لايف)</div>
+          <div class="thumb-cap en-only">Graduates holding training certificates (Live in Step 4)</div>
+        </div>
+        <div class="thumb-box">
+          <img src="assets/certificate-handover-sara.webp" alt="Myrette handing certificate">
+          <div class="thumb-cap ar-only">تسليم الشهادة للخريجة سارة (صفحة عن ميريت والدليل)</div>
+          <div class="thumb-cap en-only">Awarding certificate to Sara (Founder &amp; Directory pages)</div>
+        </div>
+      </div>
+      <div class="actions"></div>
+    </article>
+
+    <!-- SECTION 3: 90-DAY CERTIFICATION PATHWAY (R-07 to R-09) -->
+    <div class="sec-banner">
+      <h2 class="ar-only">القسم 3: مسار الـ 90 يوم والشهادة والرسوم</h2>
+      <h2 class="en-only">Section 3: 90-Day Certification Track &amp; Tuition</h2>
+      <span class="sec-count ar-only">3 بنود (R-07 إلى R-09)</span>
+      <span class="sec-count en-only">3 items (R-07 to R-09)</span>
+    </div>
+
+    <article class="card" data-id="R-07">
+      <div class="card-top">
+        <div><span class="card-id">R-07</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">تأكيد أرقام وساعات مسار الـ 90 يوم (L1 + L2 + الإشراف)</h3>
+      <h3 class="en-only">Confirm 90-Day Track Hours &amp; Requirements</h3>
+      <p class="desc ar-only">المكتوب حالياً على صفحة الشهادة والمنهج هو اللي اتأكد في اجتماع الكيك أوف. راجعي الأرقام الأربعة دول في نظرة واحدة وقوليلنا لو تمام أو في رقم محتاج يتعدل:</p>
+      <p class="desc en-only">Currently published on the Certification &amp; Curriculum page from kickoff. One quick glance to confirm or adjust any figure:</p>
+      <div class="mini-pills">
+        <span class="mini-pill ar-only">30 ساعة تدريب مباشر (L1 + L2)</span>
+        <span class="mini-pill en-only">30 Live Hours (L1 + L2)</span>
+        <span class="mini-pill ar-only">6 ساعات Mentoring وإشراف</span>
+        <span class="mini-pill en-only">6 Hours Mentoring</span>
+        <span class="mini-pill ar-only">50 حالة تطبيق موثّقة</span>
+        <span class="mini-pill en-only">50 Practice Cases</span>
+        <span class="mini-pill ar-only">مجتمع «رحلة الحرية» كل ثلاثاء + واتساب يومي</span>
+        <span class="mini-pill en-only">Weekly Tuesday Freedom Journey + Daily WhatsApp</span>
+      </div>
+      <a class="card-link" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar/certification" target="_blank" rel="noopener">
+        <span class="ar-only">مراجعة صفحة الشهادة والمنهج لايف ↗</span>
+        <span class="en-only">View live Certification page ↗</span>
+      </a>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-08">
+      <div class="card-top">
+        <div><span class="card-id">R-08</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">تأكيد رسوم الدفعة الأولى (مخفية حالياً على الموقع لحين موافقتك)</h3>
+      <h3 class="en-only">Confirm Cohort #1 Tuition (Still Hidden Live Until Your Go-Ahead)</h3>
+      <p class="desc ar-only">الرسوم غير معروضة للجمهور على الموقع دلوقتي لحين تأكيدك النهائي. الأرقام الجاهزة للفتح: <strong>35,000 جنيه مصري</strong> لمصر، و<strong>1,500 دولار</strong> للدولي والخليج، مع فصل كامل لرسوم منظمة EFT International (£15 للامتحان بالعربي، £35 طالب، £75 ممارس). هل نعتمد الأرقام دي؟</p>
+      <p class="desc en-only">Tuition stays hidden publicly until you confirm. Ready to publish when you give the green light: <strong>EGP 35,000</strong> (Egypt) and <strong>USD 1,500</strong> (International/GCC), with EFT International fees clearly listed separately (GBP 15 Arabic exam, GBP 35 student, GBP 75 practitioner).</p>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-09">
+      <div class="card-top">
+        <div><span class="card-id">R-09</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">موعد بداية الدفعة الأولى المعتمد</h3>
+      <h3 class="en-only">Target Start Date for Cohort #1</h3>
+      <p class="desc ar-only">عشان نربط مواعيد الحملة والتقديم بالظبط: إمتى تحبي يكون موعد أول يوم تدريب للدفعة الجاية؟ (اكتبي الشهر أو الأسبوع المقترح في الملاحظة لو جاهز عندك، أو اختاري «تمام» لو هنحدده مع بعض يوم الأربعاء).</p>
+      <p class="desc en-only">So we align campaign timing and enrollment dates cleanly: what target month/week works best to open Cohort #1? Drop a note if decided, or tap "Looks good ✓" to finalize together.</p>
+      <div class="actions"></div>
+    </article>
+
+    <!-- SECTION 4: PROGRAMS & BOOKS (R-10 to R-12) -->
+    <div class="sec-banner">
+      <h2 class="ar-only">القسم 4: البرامج المسجلة والكتب</h2>
+      <h2 class="en-only">Section 4: Recorded Programs &amp; Books</h2>
+      <span class="sec-count ar-only">3 بنود (R-10 إلى R-12)</span>
+      <span class="sec-count en-only">3 items (R-10 to R-12)</span>
+    </div>
+
+    <article class="card" data-id="R-10">
+      <div class="card-top">
+        <div><span class="card-id">R-10</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">هدية الكتاب المجاني: الفصل الأول كامل من «راحتك في إيدك» (24 صفحة)</h3>
+      <h3 class="en-only">Free Book Gift: Complete Chapter 1 of "Rahtak Fee Eidak" (24 Pages)</h3>
+      <p class="desc ar-only">جهّزنا ملف PDF نضيف بغلاف محدّث بألوان v2.3 ورفعناه لايف على الموقع: بيضم الفصل الأول الحقيقي بالكامل (ص 1 لـ 24: ماكانش حد غُلب + ما هو الـ EFT + مقياس 0-10 والجملة التأسيسية + النقاط الثمانية وملخص الوصفة الأساسية في صفحة واحدة)، وبيقف عند بداية «الفصل الثاني .. حكايات عربية» لحفظ قيمة الكتاب الكامل.</p>
+      <p class="desc en-only">Built and uploaded live with a fresh v2.3 branded cover: the complete real Chapter 1 (pp. 1-24: Opening &amp; non-medical notice, What is EFT, 0-10 scale &amp; Setup Statement, 8 tapping points, and the 1-page Basic EFT Recipe summary), stopping cleanly right before Chapter 2.</p>
+      <div class="book-preview">
+        <img src="assets/book-ch1-cover.webp" alt="Rahtak Fee Eidak Chapter 1 Branded Cover">
+        <div>
+          <strong class="ar-only" style="color:var(--purple);display:block;margin-bottom:4px;">غلاف النسخة المجانية المحدّثة (لايف الآن)</strong>
+          <strong class="en-only" style="color:var(--purple);display:block;margin-bottom:4px;">Updated Free Chapter 1 Cover (Live Now)</strong>
+          <p class="ar-only" style="font-size:0.86rem;color:var(--muted);">25 صفحة إجمالاً (الغلاف + ص 1 إلى 24 من الأصل). متاح للتحميل المباشر بعد تسجيل الإيميل على صفحة الكتاب المجاني.</p>
+          <p class="en-only" style="font-size:0.86rem;color:var(--muted);">25 pages total (branded cover + original pp. 1-24). Instant unlock inside the free Academy library.</p>
+          <a class="card-link" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar/free/book" target="_blank" rel="noopener">
+            <span class="ar-only">افتحي صفحة الكتاب المجاني لايف ↗</span>
+            <span class="en-only">Open Free Book page live ↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-11">
+      <div class="card-top">
+        <div><span class="card-id">R-11</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">الكتاب الثاني وتاب «الكتب» المستقل</h3>
+      <h3 class="en-only">Your Second Book &amp; Dedicated "Books" Tab</h3>
+      <p class="desc ar-only">أضفنا تاب <strong>«البرامج والكتب»</strong> في القائمة الرئيسية فوق، وعملنا تاب مستقل اسمه <strong>«الكتب»</strong> فيه كتاب «راحتك في إيدك» وبطاقة جاهزة للكتاب الثاني (وشِلنا رقم «3 كتب منشورة» غير المؤكد). ابعتيلنا اسم الكتاب الثاني وصورة غلافه (وروابط الشراء لو متاحة) ونضيفه فوراً.</p>
+      <p class="desc en-only">Promoted <strong>"Programs &amp; Books"</strong> to the top nav with a dedicated <strong>Books</strong> tab featuring "Rahtak Fee Eidak" plus a clean slot for your second book (removing the unverified "3 published books" line). Share your second book's title and cover image whenever handy and we will add it right in.</p>
+      <a class="card-link" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar/courses?tab=books" target="_blank" rel="noopener">
+        <span class="ar-only">شوّفي تاب «الكتب» الجديد لايف ↗</span>
+        <span class="en-only">Preview new Books tab live ↗</span>
+      </a>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-12">
+      <div class="card-top">
+        <div><span class="card-id">R-12</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">قائمة البرامج المسجلة (الـ 6 كورسات في تاب «البرامج المسجلة»)</h3>
+      <h3 class="en-only">Self-Paced Recorded Programs Catalog (6 Courses)</h3>
+      <p class="desc ar-only">نقلنا البرامج المسجلة في تاب منفصل عشان ما تزاحمش المسار المعتمد، وحدّثنا صورها كلها بصور نضيفة. هل نحافظ على الـ 6 برامج المسجلة معروضين في التاب ده، ولا تحبي نُخفي أي كورس منهم مؤقتاً؟</p>
+      <p class="desc en-only">Recorded programs live in their own clean tab with fresh imagery so they never compete with the flagship certification. Should all 6 stay listed here, or would you like any hidden for now?</p>
+      <div class="mini-pills">
+        <span class="mini-pill ar-only">مقدمة EFT العملية</span>
+        <span class="mini-pill ar-only">المعتقدات المحدودة حول المال</span>
+        <span class="mini-pill ar-only">عوائق الوفرة والقرار المالي</span>
+        <span class="mini-pill ar-only">التوازن مع الأكل العاطفي</span>
+        <span class="mini-pill ar-only">صفاء وهدوء رمضان</span>
+        <span class="mini-pill ar-only">التوتر الشعوري والضغوط اليومية</span>
+        <span class="mini-pill en-only">EFT Foundations</span>
+        <span class="mini-pill en-only">Limiting Money Beliefs</span>
+        <span class="mini-pill en-only">Financial Hesitation</span>
+        <span class="mini-pill en-only">Emotional Eating Balance</span>
+        <span class="mini-pill en-only">Ramadan Calm</span>
+        <span class="mini-pill en-only">Daily Tension Awareness</span>
+      </div>
+      <a class="card-link" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar/courses?tab=recorded" target="_blank" rel="noopener">
+        <span class="ar-only">مراجعة تاب «البرامج المسجلة» لايف ↗</span>
+        <span class="en-only">Preview Recorded Programs tab live ↗</span>
+      </a>
+      <div class="actions"></div>
+    </article>
+
+    <!-- SECTION 5: AUDIENCE, PODCAST & WEEK SCHEDULE (R-13 to R-14) -->
+    <div class="sec-banner">
+      <h2 class="ar-only">القسم 5: الجمهور المستهدف وجدول الأسبوع والبودكاست</h2>
+      <h2 class="en-only">Section 5: Target Audience, Podcast &amp; This Week's Schedule</h2>
+      <span class="sec-count ar-only">2 بند (R-13 إلى R-14)</span>
+      <span class="sec-count en-only">2 items (R-13 to R-14)</span>
+    </div>
+
+    <article class="card" data-id="R-13">
+      <div class="card-top">
+        <div><span class="card-id">R-13</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">التركيز على الكوتشز والمعالجين النفسيين والثيرابست (بدون مسار HR منفصل)</h3>
+      <h3 class="en-only">Sharp Audience Focus: Coaches, Therapists &amp; Psychological Practitioners</h3>
+      <p class="desc ar-only">شِلنا خيار الـ HR من نموذج التقديم وحدّثنا الخيارات لتعكس جمهورك الحقيقي: الكوتشز المعتمدين، المعالجين النفسيين والثيرابست وأخصائيي الإرشاد، المدربين ومستشاري القيادة، والمهتمين بتأسيس ممارسة EFT جادة.</p>
+      <p class="desc en-only">Removed HR / L&amp;D from the application form and focused all messaging cleanly on coaches, therapists, psychological practitioners, leadership trainers, and serious aspiring practitioners.</p>
+      <a class="card-link" href="https://myrette-academy--myrette-academy.europe-west4.hosted.app/ar/apply" target="_blank" rel="noopener">
+        <span class="ar-only">شوّفي نموذج التقديم المحدّث لايف ↗</span>
+        <span class="en-only">View updated Apply form live ↗</span>
+      </a>
+      <div class="actions"></div>
+    </article>
+
+    <article class="card" data-id="R-14">
+      <div class="card-top">
+        <div><span class="card-id">R-14</span></div>
+        <span class="card-status" data-status></span>
+      </div>
+      <h3 class="ar-only">خطة الأسبوع وتسجيل الحلقة الأولى من البودكاست</h3>
+      <h3 class="en-only">This Week's Calm Plan &amp; Podcast Episode 1 Recording</h3>
+      <p class="desc ar-only">الهدف نخلّص كل الملاحظات هنا ببساطة عشان نبدأ تنفيذ وتصوير بدون اجتماعات طويلة:</p>
+      <p class="desc en-only">Our goal is to clear everything cleanly right here so we move straight into recording without unnecessary meetings:</p>
+      <div class="schedule-grid">
+        <div class="day-box off">
+          <strong class="ar-only">الإثنين 7 ديسمبر</strong>
+          <strong class="en-only">Monday 7 Dec</strong>
+          <span class="ar-only">يوم فاضي تماماً ليكي بدون أي اجتماعات أو رسايل شغل.</span>
+          <span class="en-only">Completely clear day for you with zero meetings.</span>
+        </div>
+        <div class="day-box">
+          <strong class="ar-only">الثلاثاء 8 ديسمبر · 1:30 ظهراً (القاهرة)</strong>
+          <strong class="en-only">Tuesday 8 Dec · 1:30 PM Cairo</strong>
+          <span class="ar-only">مكالمة قصيرة <strong>اختيارية فقط</strong> لو فاضل أي بند محتاج نقاش. لو خلصنا كل البنود على الصفحة هنا، مفيش داعي للاجتماع!</span>
+          <span class="en-only">Short <strong>optional check-in ONLY</strong> if any item still needs discussion. If everything is approved here, we skip the call completely.</span>
+        </div>
+        <div class="day-box highlight">
+          <strong class="ar-only">الأربعاء 9 ديسمبر · 11:00 صباحاً (القاهرة)</strong>
+          <strong class="en-only">Wednesday 9 Dec · 11:00 AM Cairo</strong>
+          <span class="ar-only">تسجيل <strong>الحلقة الأولى من بودكاست «لما العميل يهنّج»</strong> (خطة واضحة.. وعميل واقف).</span>
+          <span class="en-only">Record <strong>Episode 1 of "When the Client Freezes"</strong> ("Clear plan, frozen client").</span>
+        </div>
+      </div>
+      <div class="actions"></div>
+    </article>
+  </main>
+
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <div class="sync-status" id="syncStatus">
+        <span class="ar-only">جاري الاتصال بالحفظ السحابي...</span>
+        <span class="en-only">Connecting to cloud sync...</span>
+      </div>
+      <div class="bottom-actions">
+        <button type="button" class="copy-wa-btn" onclick="copyWhatsAppSummary()">
+          <span class="ar-only">انسخ ملخص اختياراتي لواتساب</span>
+          <span class="en-only">Copy My Summary for WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Firebase Compat SDK for zero-login live approval sync -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script>
+    (function () {
+      var DECK_SLUG = 'myrette-academy-review';
+      var LOCAL_KEY = 'myr_review_v23_state';
+      var FIREBASE_CONFIG = {
+        apiKey: "AIzaSyBQk7osdbUb2hLoFrirVKhHadZ1mi9x_5I",
+        authDomain: "admireworks---internal-os.firebaseapp.com",
+        projectId: "admireworks---internal-os",
+        appId: "1:712573851224:web:33541df018b7f51d8b1c2d"
+      };
+
+      var state = {
+        lang: 'ar',
+        reviewer: 'ميريت',
+        decisions: {},
+        comments: {}
+      };
+      var db = null;
+
+      try {
+        var saved = JSON.parse(localStorage.getItem(LOCAL_KEY) || '{}');
+        if (saved.reviewer) state.reviewer = saved.reviewer;
+        if (saved.decisions) state.decisions = saved.decisions;
+        if (saved.comments) state.comments = saved.comments;
+      } catch (e) {}
+
+      function persistLocal() {
+        try { localStorage.setItem(LOCAL_KEY, JSON.stringify(state)); } catch (e) {}
+      }
+
+      function toast(msg) {
+        var el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toast._t);
+        toast._t = setTimeout(function () { el.classList.remove('show'); }, 2200);
+      }
+
+      function setSyncStatus(ok, textAr, textEn) {
+        var el = document.getElementById('syncStatus');
+        el.className = 'sync-status' + (ok ? ' ok' : '');
+        el.innerHTML = '<span class="ar-only">' + textAr + '</span><span class="en-only">' + textEn + '</span>';
+      }
+
+      function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      function getTitle(card) {
+        var h = card.querySelector(state.lang === 'ar' ? 'h3.ar-only' : 'h3.en-only') || card.querySelector('h3');
+        return h ? h.textContent.trim() : card.getAttribute('data-id');
+      }
+
+      function buildActionRows() {
+        document.querySelectorAll('.card[data-id]').forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var row = card.querySelector('.actions');
+          row.innerHTML =
+            '<button type="button" class="act-btn ok" data-act="approved">' +
+              '<span class="ar-only">تمام ✓</span><span class="en-only">Looks good ✓</span>' +
+            '</button>' +
+            '<button type="button" class="act-btn edit" data-act="needs_edit">' +
+              '<span class="ar-only">عايزة تعديل ✎</span><span class="en-only">Needs tweak ✎</span>' +
+            '</button>' +
+            '<button type="button" class="act-note-btn" data-toggle-note>' +
+              '<span class="ar-only">+ إضافة ملاحظة</span><span class="en-only">+ Add note</span>' +
+            '</button>';
+
+          var noteWrap = document.createElement('div');
+          noteWrap.className = 'note-area';
+          noteWrap.innerHTML =
+            '<div class="note-row">' +
+              '<input type="text" maxlength="800" placeholder="اكتبي ملاحظتك في سطر واحد..." data-note-input />' +
+              '<button type="button" data-save-note><span class="ar-only">حفظ</span><span class="en-only">Save</span></button>' +
+            '</div>' +
+            '<div class="saved-notes" data-notes-list></div>';
+          card.appendChild(noteWrap);
+
+          row.querySelector('[data-act="approved"]').addEventListener('click', function () {
+            saveDecision(id, 'approved');
+          });
+          row.querySelector('[data-act="needs_edit"]').addEventListener('click', function () {
+            saveDecision(id, 'needs_edit');
+            noteWrap.classList.add('open');
+            noteWrap.querySelector('[data-note-input]').focus();
+          });
+          row.querySelector('[data-toggle-note]').addEventListener('click', function () {
+            noteWrap.classList.toggle('open');
+            if (noteWrap.classList.contains('open')) noteWrap.querySelector('[data-note-input]').focus();
+          });
+          var input = noteWrap.querySelector('[data-note-input]');
+          var sendBtn = noteWrap.querySelector('[data-save-note]');
+          function submitNote() {
+            var txt = input.value.trim();
+            if (!txt) return;
+            saveComment(id, getTitle(card), txt);
+            input.value = '';
+          }
+          sendBtn.addEventListener('click', submitNote);
+          input.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); submitNote(); } });
+        });
+      }
+
+      function renderAll() {
+        var cards = document.querySelectorAll('.card[data-id]');
+        var doneCount = 0;
+        var editCount = 0;
+        cards.forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var d = state.decisions[id];
+          var dec = d ? d.decision : null;
+          card.classList.remove('state-approved', 'state-needs_edit');
+          if (dec === 'approved') { card.classList.add('state-approved'); doneCount++; }
+          if (dec === 'needs_edit') { card.classList.add('state-needs_edit'); editCount++; }
+
+          var st = card.querySelector('[data-status]');
+          if (dec === 'approved') {
+            st.innerHTML = '<span class="ar-only">تمام ✓ (' + escapeHtml(d.name || '') + ')</span><span class="en-only">Approved ✓ (' + escapeHtml(d.name || '') + ')</span>';
+          } else if (dec === 'needs_edit') {
+            st.innerHTML = '<span class="ar-only">مطلوب تعديل ✎ (' + escapeHtml(d.name || '') + ')</span><span class="en-only">Needs tweak ✎ (' + escapeHtml(d.name || '') + ')</span>';
+          } else {
+            st.innerHTML = '<span class="ar-only">بانتظار رأيك</span><span class="en-only">Pending</span>';
+          }
+
+          card.querySelector('[data-act="approved"]').classList.toggle('active', dec === 'approved');
+          card.querySelector('[data-act="needs_edit"]').classList.toggle('active', dec === 'needs_edit');
+
+          var notes = state.comments[id] || [];
+          var listEl = card.querySelector('[data-notes-list]');
+          if (notes.length) {
+            card.querySelector('.note-area').classList.add('open');
+            listEl.innerHTML = notes.map(function (n) {
+              return '<div class="note-bubble"><b>' + escapeHtml(n.name) + ':</b>' + escapeHtml(n.text) + '</div>';
+            }).join('');
+          } else {
+            listEl.innerHTML = '';
+          }
+        });
+
+        var total = cards.length;
+        var answered = doneCount + editCount;
+        document.getElementById('topProgress').textContent = answered + ' / ' + total;
+      }
+
+      function saveDecision(id, decision) {
+        var name = state.reviewer || 'ميريت';
+        state.decisions[id] = { decision: decision, name: name };
+        persistLocal();
+        renderAll();
+        toast(state.lang === 'ar'
+          ? (decision === 'approved' ? 'تم الحفظ: تمام ✓ (' + id + ')' : 'تم الحفظ: مطلوب تعديل (' + id + ')')
+          : (decision === 'approved' ? 'Saved: Looks good (' + id + ')' : 'Saved: Needs tweak (' + id + ')'));
+
+        if (db) {
+          db.collection('adApprovalFeedback').doc(DECK_SLUG).collection('decisions').doc(id).set({
+            decision: decision,
+            name: name,
+            updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+          }).then(function () {
+            setSyncStatus(true, 'محفوظ تلقائياً في السحابة ✓', 'Synced automatically to cloud ✓');
+          }).catch(function (err) {
+            console.warn('Firestore decision save error', err);
+            setSyncStatus(false, 'محفوظ على جهازك (استخدمي زر النسخ لواتساب)', 'Saved locally (use Copy Summary button)');
+          });
+        }
+      }
+
+      function saveComment(id, label, text) {
+        var name = state.reviewer || 'ميريت';
+        if (!state.comments[id]) state.comments[id] = [];
+        state.comments[id].push({ name: name, text: text });
+        persistLocal();
+        renderAll();
+        toast(state.lang === 'ar' ? 'تم حفظ ملاحظتك ✓' : 'Note saved ✓');
+
+        if (db) {
+          db.collection('adApprovalFeedback').doc(DECK_SLUG).collection('comments').add({
+            sectionId: id,
+            sectionLabel: String(label || id).slice(0, 190),
+            name: name,
+            text: text.slice(0, 4900),
+            createdAt: firebase.firestore.FieldValue.serverTimestamp()
+          }).then(function () {
+            setSyncStatus(true, 'الملاحظة محفوظة في السحابة ✓', 'Note synced to cloud ✓');
+          }).catch(function (err) {
+            console.warn('Firestore comment save error', err);
+          });
+        }
+      }
+
+      window.setReviewer = function (name) {
+        state.reviewer = name;
+        persistLocal();
+        document.getElementById('revMyrette').classList.toggle('active', name === 'ميريت');
+        document.getElementById('revYasser').classList.toggle('active', name === 'ياسر');
+        toast(state.lang === 'ar' ? 'المراجع النشط: ' + name : 'Active reviewer: ' + (name === 'ميريت' ? 'Myrette' : 'Yasser'));
+      };
+
+      window.toggleLang = function () {
+        state.lang = state.lang === 'ar' ? 'en' : 'ar';
+        var root = document.getElementById('docRoot');
+        root.setAttribute('lang', state.lang);
+        root.setAttribute('dir', state.lang === 'ar' ? 'rtl' : 'ltr');
+        document.getElementById('langToggle').textContent = state.lang === 'ar' ? 'EN' : 'عربي';
+        document.querySelectorAll('[data-note-input]').forEach(function (inp) {
+          inp.placeholder = state.lang === 'ar' ? 'اكتبي ملاحظتك في سطر واحد...' : 'Write your note in one short line...';
+        });
+      };
+
+      window.copyWhatsAppSummary = function () {
+        var lines = [];
+        lines.push('ملخص مراجعة أكاديمية ميريت (' + state.reviewer + '):');
+        var okIds = [];
+        var editLines = [];
+        document.querySelectorAll('.card[data-id]').forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var d = state.decisions[id];
+          var notes = state.comments[id] || [];
+          if (d && d.decision === 'approved') {
+            okIds.push(id);
+            if (notes.length) {
+              editLines.push('- ' + id + ' (تمام مع ملاحظة): ' + notes.map(function (n) { return n.text; }).join(' | '));
+            }
+          } else if (d && d.decision === 'needs_edit') {
+            var nt = notes.length ? notes.map(function (n) { return n.text; }).join(' | ') : 'يحتاج تعديل';
+            editLines.push('- ' + id + ' (تعديل): ' + nt);
+          } else if (notes.length) {
+            editLines.push('- ' + id + ' (ملاحظة): ' + notes.map(function (n) { return n.text; }).join(' | '));
+          }
+        });
+        if (okIds.length) lines.push('موافق عليها (' + okIds.length + '): ' + okIds.join('، '));
+        if (editLines.length) {
+          lines.push('');
+          lines.push('ملاحظات وتعديلات:');
+          lines = lines.concat(editLines);
+        }
+        if (!okIds.length && !editLines.length) {
+          lines.push('لم يتم اختيار أي بند بعد.');
+        }
+        var summary = lines.join('\n');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summary).then(function () {
+            toast(state.lang === 'ar' ? 'تم نسخ الملخص! الصقيه في واتساب ✓' : 'Summary copied for WhatsApp ✓');
+          });
+        } else {
+          window.prompt('انسخي الملخص:', summary);
+        }
+      };
+
+      function initFirebase() {
+        try {
+          if (!window.firebase) throw new Error('Firebase SDK unavailable');
+          if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+          db = firebase.firestore();
+
+          var docRef = db.collection('adApprovalFeedback').doc(DECK_SLUG);
+          docRef.collection('decisions').onSnapshot(function (snap) {
+            snap.forEach(function (doc) {
+              var d = doc.data();
+              if (d && d.decision) state.decisions[doc.id] = { decision: d.decision, name: d.name || '' };
+            });
+            persistLocal();
+            renderAll();
+            setSyncStatus(true, 'متصل ومحفوظ تلقائياً في السحابة ✓', 'Connected · Auto-saved to cloud ✓');
+          }, function (err) {
+            console.warn('decisions snapshot error', err);
+            setSyncStatus(false, 'وضع الحفظ المحلي (اضغطي نسخ لواتساب بعد الانتهاء)', 'Local save mode (tap Copy Summary when done)');
+          });
+
+          docRef.collection('comments').orderBy('createdAt', 'asc').onSnapshot(function (snap) {
+            var grouped = {};
+            snap.forEach(function (doc) {
+              var c = doc.data();
+              if (c && c.sectionId && c.text) {
+                if (!grouped[c.sectionId]) grouped[c.sectionId] = [];
+                grouped[c.sectionId].push({ name: c.name || '', text: c.text });
+              }
+            });
+            state.comments = grouped;
+            persistLocal();
+            renderAll();
+          }, function () {});
+        } catch (e) {
+          setSyncStatus(false, 'وضع الحفظ المحلي (اضغطي نسخ لواتساب بعد الانتهاء)', 'Local save mode (tap Copy Summary when done)');
+        }
+      }
+
+      buildActionRows();
+      document.getElementById('revMyrette').classList.toggle('active', state.reviewer === 'ميريت');
+      document.getElementById('revYasser').classList.toggle('active', state.reviewer === 'ياسر');
+      var qLang = new URLSearchParams(window.location.search).get('lang');
+      if (qLang === 'en') window.toggleLang();
+      renderAll();
+      initFirebase();
+    })();
+  </script>
+</body>
+</html>

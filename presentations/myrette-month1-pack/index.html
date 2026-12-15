@@ -1,0 +1,3143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="docRoot">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>أكاديمية ميريت | استوديو مراجعة واعتماد الشهر الأول</title>
+  <link rel="icon" type="image/png" href="assets/myrette-avatar-ivory-teal-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Readex+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FAF8F4;
+      --stone: #F2EFE9;
+      --stone-deep: #EAE5DC;
+      --white: #FFFFFF;
+      --hairline: #E4DDD0;
+      --hairline-strong: #D4CBB9;
+      --blue: #0071A7;
+      --blue-deep: #074A6E;
+      --blue-ink: #053652;
+      --blue-soft: #EBF4F9;
+      --green-ink: #36721D;
+      --green-soft: #ECF6E8;
+      --green-border: rgba(54, 114, 29, 0.28);
+      --gold: #C59B38;
+      --gold-foil: linear-gradient(135deg, #EAD48D 0%, #CFA642 52%, #B58A2C 100%);
+      --gold-text: #7A5812;
+      --gold-soft: #FBF6E8;
+      --gold-border: rgba(197, 155, 56, 0.42);
+      --obsidian: #232524;
+      --charcoal: #3B3D3C;
+      --muted: #5A5E5D;
+      --radius: 20px;
+      --radius-sm: 12px;
+      --shadow: 0 4px 20px rgba(7, 74, 110, 0.055), 0 1px 3px rgba(7, 74, 110, 0.04);
+      --shadow-lg: 0 14px 36px rgba(7, 74, 110, 0.10), 0 2px 6px rgba(7, 74, 110, 0.05);
+      --font-ar-display: "Readex Pro", "IBM Plex Sans Arabic", sans-serif;
+      --font-ar: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif;
+      --font-en-display: "Playfair Display", Georgia, serif;
+      --font-en: "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif;
+      --header-h: 56px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--ivory);
+      color: var(--charcoal);
+      overflow-x: clip;
+    }
+    body {
+      font-family: var(--font-ar);
+      font-size: 15.5px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 92px;
+      overflow-x: clip;
+    }
+    html[lang="en"] body { font-family: var(--font-en); line-height: 1.6; }
+    html[lang="ar"] .en-only { display: none !important; }
+    html[lang="en"] .ar-only { display: none !important; }
+    .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+    /* Brand Top Hairline (Deep Harbor Blue to 18K Gold, zero purple) */
+    .ribbon {
+      height: 3.5px;
+      width: 100%;
+      background: linear-gradient(90deg, #074A6E 0%, #0071A7 50%, #C59B38 100%);
+    }
+
+    /* Compact Sticky Header + Guided Tabs Shell */
+    .chrome-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(250, 248, 244, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 8px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--blue-deep);
+      min-width: 0;
+    }
+    .brand-mini img { height: 30px; width: auto; display: block; flex-shrink: 0; }
+    .brand-text { min-width: 0; }
+    .brand-mini strong {
+      font-family: var(--font-ar-display);
+      font-size: 0.96rem;
+      display: block;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    html[lang="en"] .brand-mini strong { font-family: var(--font-en-display); font-size: 1.02rem; }
+    .brand-mini small {
+      font-size: 0.72rem;
+      color: var(--muted);
+      display: block;
+      line-height: 1.25;
+    }
+
+    .top-controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .reviewer-group {
+      display: inline-flex;
+      align-items: center;
+      background: var(--stone);
+      border: 1px solid var(--hairline);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .rev-pill {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .rev-pill.active { background: var(--blue-deep); color: var(--ivory); }
+    .icon-btn {
+      border: 1px solid var(--hairline-strong);
+      background: var(--white);
+      color: var(--blue-deep);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .icon-btn:hover { background: var(--blue-soft); }
+
+    /* Sticky Guided Tab Bar */
+    .tabs-bar {
+      border-top: 1px solid rgba(228, 221, 208, 0.7);
+      background: rgba(255, 255, 255, 0.76);
+    }
+    .tabs-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 14px;
+      display: flex;
+      align-items: stretch;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tabs-inner::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      position: relative;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 11px 14px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      flex-shrink: 0;
+      transition: color 0.15s;
+    }
+    .tab-btn::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 0;
+      height: 3px;
+      border-radius: 3px 3px 0 0;
+      background: transparent;
+      transition: background 0.18s;
+    }
+    .tab-btn:hover { color: var(--blue-deep); }
+    .tab-btn.active { color: var(--blue-deep); }
+    .tab-btn.active::after { background: var(--gold); }
+    .tab-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--stone);
+      color: var(--muted);
+    }
+    .tab-btn.active .tab-badge { background: var(--blue-soft); color: var(--blue-deep); }
+    .tab-badge.complete { background: var(--green-soft); color: var(--green-ink); }
+
+    @media (max-width: 600px) {
+      .desktop-only { display: none; }
+      .topbar-inner { padding: 7px 12px; }
+      .brand-mini img { height: 26px; }
+      .brand-mini strong { font-size: 0.9rem; }
+      .brand-mini small { display: none; }
+      .rev-pill { font-size: 0.75rem; padding: 4px 10px; }
+      .icon-btn { font-size: 0.74rem; padding: 4px 10px; }
+      .tabs-inner { padding: 0 8px; gap: 2px; }
+      .tab-btn { font-size: 0.8rem; padding: 10px 10px; gap: 5px; }
+      .trust-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 12px; }
+      .trust-pill { padding: 5px 9px; font-size: 0.73rem; justify-content: flex-start; }
+    }
+
+    /* Main Container */
+    .wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 20px 18px 24px;
+    }
+    @media (max-width: 600px) { .wrap { padding: 14px 12px 24px; } }
+
+    .tab-panel { display: none; animation: fadeIn 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Hero Card (Tab 1) */
+    .hero-card {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-top: 4px solid var(--blue-deep);
+      border-radius: 24px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    @media (max-width: 600px) { .hero-card { padding: 18px 16px; border-radius: 20px; } }
+    .eyebrow-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gold-foil);
+      color: var(--obsidian);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 13px;
+      border-radius: 999px;
+    }
+    .hero-card h1 {
+      font-family: var(--font-ar-display);
+      font-size: clamp(1.42rem, 2.8vw, 2.05rem);
+      color: var(--blue-deep);
+      margin-top: 12px;
+      line-height: 1.32;
+    }
+    html[lang="en"] .hero-card h1 { font-family: var(--font-en-display); }
+    .hero-lead {
+      margin-top: 9px;
+      color: var(--charcoal);
+      font-size: 0.95rem;
+      max-width: 74ch;
+    }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--ivory);
+      border: 1px solid var(--hairline);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--blue-deep);
+    }
+    .trust-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* 3-Minute Executive Decision Strip (ONLY 3 Decisions) */
+    .exec-card {
+      background: var(--white);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+    .exec-head {
+      background: var(--gold-soft);
+      border-bottom: 1px solid var(--gold-border);
+      padding: 15px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 600px) { .exec-head { padding: 13px 16px; } }
+    .exec-head h2 {
+      font-family: var(--font-ar-display);
+      font-size: 1.06rem;
+      color: var(--blue-deep);
+    }
+    html[lang="en"] .exec-head h2 { font-family: var(--font-en-display); font-size: 1.15rem; }
+    .exec-head p { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    .exec-time-pill {
+      background: var(--white);
+      border: 1px solid var(--gold-border);
+      color: var(--gold-text);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .exec-list { display: flex; flex-direction: column; }
+    .exec-row {
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      transition: background 0.15s;
+    }
+    .exec-row:last-child { border-bottom: none; }
+    .exec-row.is-done { background: #FAFDF8; }
+    @media (max-width: 600px) { .exec-row { padding: 14px 16px; gap: 10px; } }
+    .exec-info { display: flex; align-items: flex-start; gap: 12px; flex: 1; min-width: 240px; }
+    .exec-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--blue-soft);
+      color: var(--blue-deep);
+      font-weight: 700;
+      font-size: 0.82rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .exec-row.is-done .exec-num { background: var(--green-soft); color: var(--green-ink); }
+    .exec-info h3 {
+      font-family: var(--font-ar-display);
+      font-size: 0.98rem;
+      color: var(--obsidian);
+      line-height: 1.35;
+    }
+    html[lang="en"] .exec-info h3 { font-family: var(--font-en); font-weight: 700; }
+    .exec-info p { font-size: 0.82rem; color: var(--muted); margin-top: 3px; }
+    .exec-meta-status {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--gold-text);
+      background: var(--gold-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .exec-row.is-done .exec-meta-status { color: var(--green-ink); background: var(--green-soft); }
+    .exec-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    @media (max-width: 600px) {
+      .exec-actions { width: 100%; }
+      .exec-actions .btn { flex: 1; justify-content: center; }
+    }
+
+    /* Unified Button System */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.12s;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--blue-deep); color: var(--ivory); }
+    .btn-primary:hover { background: var(--blue); }
+    .btn-gold { background: var(--gold-foil); color: var(--obsidian); }
+    .btn-gold:hover { filter: brightness(0.97); }
+    .btn-outline { background: var(--white); color: var(--blue-deep); border-color: var(--hairline-strong); }
+    .btn-outline:hover { background: var(--blue-soft); border-color: var(--blue); }
+    .btn-approve { background: var(--green-soft); color: var(--green-ink); border-color: var(--green-border); }
+    .btn-approve:hover, .btn-approve.active { background: var(--green-ink); color: var(--ivory); border-color: var(--green-ink); }
+    .btn-sm { padding: 6px 12px; font-size: 0.78rem; }
+
+    /* Section Header */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 6px 0 14px;
+    }
+    .section-head h2 {
+      font-family: var(--font-ar-display);
+      font-size: clamp(1.16rem, 2.2vw, 1.45rem);
+      color: var(--blue-deep);
+      line-height: 1.3;
+    }
+    html[lang="en"] .section-head h2 { font-family: var(--font-en-display); }
+    .section-sub { font-size: 0.86rem; color: var(--muted); margin-top: 4px; max-width: 68ch; }
+
+    /* Calm Editorial Callout */
+    .calm-note {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-inline-start: 3.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 0.86rem;
+      color: var(--charcoal);
+      margin-bottom: 18px;
+    }
+
+    /* Funnel Map Showcase Card (Zero Overlay Collision) */
+    .gallery-feature {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .gallery-feature-bar {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--ivory);
+    }
+    .gallery-feature-bar h3 {
+      font-family: var(--font-ar-display);
+      font-size: 0.98rem;
+      color: var(--blue-deep);
+    }
+    html[lang="en"] .gallery-feature-bar h3 { font-family: var(--font-en-display); font-size: 1.06rem; }
+    .clean-frame {
+      position: relative;
+      background: var(--stone);
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .clean-frame.ratio-16x9 { aspect-ratio: 16 / 9; }
+    .clean-frame.ratio-9x16 { aspect-ratio: 9 / 16; background: #0B2535; }
+    .clean-frame.ratio-4x5 { aspect-ratio: 4 / 5; background: var(--stone); }
+    .clean-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.28s ease;
+    }
+    .clean-frame:hover img { transform: scale(1.018); }
+
+    /* Subtle hover inspect pill only on hover/focus (never obscures art permanently) */
+    .hover-hint {
+      position: absolute;
+      inset-inline-end: 12px;
+      bottom: 12px;
+      background: rgba(7, 74, 110, 0.88);
+      color: var(--ivory);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.18s, transform 0.18s;
+      pointer-events: none;
+    }
+    .clean-frame:hover .hover-hint { opacity: 1; transform: translateY(0); }
+
+    .funnel-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 16px;
+      background: var(--ivory);
+      border-top: 1px solid var(--hairline);
+    }
+    @media (max-width: 820px) { .funnel-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 500px) { .funnel-strip { grid-template-columns: 1fr; } }
+    .funnel-step {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .funnel-step strong { color: var(--blue-deep); font-size: 0.84rem; }
+    .funnel-step span { color: var(--muted); font-size: 0.78rem; line-height: 1.55; }
+
+    /* Solo Reels Grid (Tab 2) */
+    .solo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    @media (max-width: 920px) { .solo-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 580px) { .solo-grid { grid-template-columns: 1fr; gap: 16px; } }
+
+    .art-card {
+      background: var(--white);
+      border: 1px solid var(--hairline);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.2s, border-color 0.2s;
+    }
+    .art-card:hover { box-shadow: var(--shadow-lg); border-color: var(--hairline-strong); }
+
+    /* Clean Quiet Meta Header ABOVE Artwork (zero stickers covering pixels!) */
+    .art-top {
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--ivory);
+      border-bottom: 1px solid var(--hairline);
+    }
+    .stage-pill {
+      display: inline-flex;
+      align-items: center;
+      background: var(--blue-soft);
+      color: var(--blue-deep);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      line-height: 1.3;
+    }
+    .pill-paused {
+      display: inline-flex;
+      align-items: center;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      color: var(--gold-text);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .dur-pill {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--obsidian);
+      background: var(--gold-foil);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .art-body {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .art-body h4 {
+      font-family: var(--font-ar-display);
+      font-size: 0.96rem;
+      color: var(--obsidian);
+      line-height: 1.42;
+    }
+    html[lang="en"] .art-body h4 { font-family: var(--font-en); font-weight: 700; font-size: 0.94rem; }
+    .art-meta { font-size: 0.8rem; color: var(--muted); line-height: 1.55; }
+    .art-foot {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .art-foot .btn { flex: 1; min-width: 112px; }
+
+    /* Separate 16:9 YouTube Masterclass Band */
+    .yt-band {
+      background: var(--stone);
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 600px) { .yt-band { padding: 15px 12px; border-radius: 20px; } }
+    .yt-pilot-card {
+      background: var(--white);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    @media (max-width: 820px) { .yt-pilot-card { grid-template-columns: 1fr; } }
+    .yt-pilot-body {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+    .yt-pilot-body h3 {
+      font-family: var(--font-ar-display);
+      font-size: 1.08rem;
+      color: var(--blue-deep);
+      line-height: 1.38;
+    }
+    html[lang="en"] .yt-pilot-body h3 { font-family: var(--font-en-display); }
+    .yt-eps-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 740px) { .yt-eps-grid { grid-template-columns: 1fr; } }
+
+    /* Sub-Filter Pills (Tab 3 & Tab 4) */
+    .filter-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .filter-pill {
+      border: 1px solid var(--hairline-strong);
+      background: var(--white);
+      color: var(--charcoal);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .filter-pill:hover { background: var(--blue-soft); border-color: var(--blue); color: var(--blue-deep); }
+    .filter-pill.active { background: var(--blue-deep); border-color: var(--blue-deep); color: var(--ivory); }
+
+    /* Luxury Static Ads Gallery (3-col generous desktop, 1-col calm mobile) */
+    .statics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 26px;
+    }
+    @media (max-width: 960px) { .statics-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; } }
+    @media (max-width: 580px) { .statics-grid { grid-template-columns: 1fr; gap: 18px; } }
+
+    .copy-drawer {
+      background: var(--ivory);
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 0.8rem;
+    }
+    .copy-drawer summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--blue-deep);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .copy-drawer summary::-webkit-details-marker { display: none; }
+    .copy-drawer summary::after { content: "+"; font-size: 1rem; color: var(--gold-text); font-weight: 700; }
+    .copy-drawer[open] summary::after { content: "-"; }
+    .copy-drawer-body {
+      margin-top: 9px;
+      padding-top: 9px;
+      border-top: 1px solid var(--hairline);
+      color: var(--obsidian);
+      line-height: 1.7;
+      font-size: 0.82rem;
+    }
+    .copy-meta-line {
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px dashed var(--hairline-strong);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* Interactive Swipe Carousels (Tab 3) */
+    .carousels-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 960px) { .carousels-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 680px) { .carousels-grid { grid-template-columns: 1fr; } }
+
+    .car-stage {
+      position: relative;
+      touch-action: pan-y;
+      user-select: none;
+    }
+    .car-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--ivory);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      padding: 9px 12px;
+    }
+    .car-nav-btn {
+      border: 1px solid var(--hairline-strong);
+      background: var(--white);
+      color: var(--blue-deep);
+      border-radius: 10px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .car-nav-btn:hover { background: var(--blue-soft); }
+    .car-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .car-counter-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold-text);
+    }
+    .car-dots { display: flex; gap: 5px; align-items: center; }
+    .car-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--hairline-strong);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: width 0.16s, background 0.16s;
+    }
+    .car-dot.active { background: var(--gold); width: 20px; border-radius: 999px; }
+
+    /* Contextual Section Approval + Guided Next Step Bar */
+    .section-dock {
+      background: var(--white);
+      border: 1.5px solid var(--hairline-strong);
+      border-radius: 20px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+      margin-top: 12px;
+    }
+    .section-dock-info strong {
+      display: block;
+      font-family: var(--font-ar-display);
+      font-size: 0.96rem;
+      color: var(--blue-deep);
+    }
+    .section-dock-info span { font-size: 0.8rem; color: var(--muted); }
+    .section-dock-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    @media (max-width: 600px) {
+      .section-dock { padding: 14px 15px; }
+      .section-dock-actions { width: 100%; }
+      .section-dock-actions .btn { flex: 1; }
+    }
+
+    /* Tab 4: 3 Branded PDFs Showcase Grid + 16-Item Approval Checklist */
+    .pdfs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 860px) { .pdfs-grid { grid-template-columns: 1fr; } }
+
+    .plan-group-title {
+      font-family: var(--font-ar-display);
+      font-size: 1.05rem;
+      color: var(--blue-deep);
+      margin: 22px 0 12px;
+      padding-bottom: 7px;
+      border-bottom: 1.5px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    html[lang="en"] .plan-group-title { font-family: var(--font-en-display); font-size: 1.15rem; }
+    .group-tag {
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--green-ink);
+      background: var(--green-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-family: var(--font-ar);
+    }
+
+    .card {
+      background: var(--white);
+      border: 1.5px solid var(--hairline);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.18s, background 0.18s;
+      display: flex;
+      flex-direction: column;
+    }
+    .pdfs-grid .card { margin-bottom: 0; }
+    .card.state-approved { border-color: var(--green-ink); background: #FAFDF8; }
+    .card.state-needs_edit { border-color: var(--gold); background: #FFFDF7; }
+    .card.is-hidden { display: none; }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+      flex-wrap: wrap;
+    }
+    .card-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .card-id {
+      font-family: var(--font-en);
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--blue-soft);
+      color: var(--blue-deep);
+      padding: 2px 9px;
+      border-radius: 8px;
+    }
+    .chip-channel {
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--stone);
+      color: var(--charcoal);
+      padding: 2px 9px;
+      border-radius: 8px;
+    }
+    .chip-paused {
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: var(--gold-foil);
+      color: var(--obsidian);
+      padding: 2px 9px;
+      border-radius: 8px;
+    }
+    .card-status { font-size: 0.76rem; font-weight: 700; color: var(--muted); }
+    .card.state-approved .card-status { color: var(--green-ink); }
+    .card.state-needs_edit .card-status { color: var(--gold-text); }
+
+    .card h3 {
+      font-family: var(--font-ar-display);
+      font-size: 1.02rem;
+      color: var(--obsidian);
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+    html[lang="en"] .card h3 { font-family: var(--font-en-display); font-size: 1.1rem; }
+    .desc { font-size: 0.89rem; color: var(--charcoal); margin-bottom: 10px; }
+    .bullet-list {
+      margin: 4px 0 10px;
+      padding-inline-start: 18px;
+      font-size: 0.86rem;
+      color: var(--charcoal);
+    }
+    .bullet-list li { margin-bottom: 5px; }
+    .guardrail-note {
+      background: var(--ivory);
+      border-inline-start: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .pdf-cta-row { margin: 4px 0 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+
+    .actions {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 11px;
+      border-top: 1px solid var(--hairline);
+    }
+    .act-btn {
+      border: 1.5px solid var(--hairline-strong);
+      background: var(--ivory);
+      color: var(--obsidian);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .act-btn.ok:hover, .act-btn.ok.active {
+      background: var(--green-ink);
+      color: var(--ivory);
+      border-color: var(--green-ink);
+    }
+    .act-btn.edit:hover, .act-btn.edit.active {
+      background: var(--gold-foil);
+      color: var(--obsidian);
+      border-color: var(--gold);
+    }
+    .act-note-btn {
+      border: none;
+      background: transparent;
+      color: var(--blue);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 6px 8px;
+    }
+
+    .note-area { display: none; margin-top: 10px; }
+    .note-area.open { display: block; }
+    .note-row { display: flex; gap: 8px; }
+    .note-row input {
+      flex: 1;
+      border: 1px solid var(--hairline-strong);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      background: var(--ivory);
+      color: var(--obsidian);
+    }
+    .note-row button {
+      border: none;
+      background: var(--blue-deep);
+      color: var(--ivory);
+      border-radius: 10px;
+      padding: 8px 15px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .saved-notes { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .note-bubble {
+      background: var(--stone);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.82rem;
+      color: var(--obsidian);
+    }
+    .note-bubble b { color: var(--blue-deep); margin-inline-end: 6px; }
+
+    /* Archive Drawer */
+    .archive-drawer {
+      margin-top: 22px;
+      background: var(--white);
+      border: 1px dashed var(--hairline-strong);
+      border-radius: 16px;
+      padding: 12px 16px;
+    }
+    .archive-drawer summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .archive-drawer-body { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Compact Single-Row Floating Bottom Progress & Sync Dock */
+    .bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background: rgba(250, 248, 244, 0.97);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--hairline);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    .dock-progress-track {
+      height: 3px;
+      width: 100%;
+      background: var(--stone-deep);
+      overflow: hidden;
+    }
+    .dock-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #C59B38 0%, #36721D 100%);
+      transition: width 0.3s ease;
+    }
+    .bottom-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 9px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .dock-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .dock-count {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+      white-space: nowrap;
+    }
+    .sync-status {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .sync-status.ok { color: var(--green-ink); }
+    .sync-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+    .sync-status.ok .sync-dot { background: var(--green-ink); }
+
+    .copy-wa-btn {
+      border: none;
+      background: var(--blue-deep);
+      color: var(--ivory);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .copy-wa-btn:hover { background: var(--blue); }
+
+    @media (max-width: 600px) {
+      .bottom-inner { padding: 8px 12px; gap: 8px; }
+      .dock-left { flex-direction: column; align-items: flex-start; gap: 1px; }
+      .dock-count { font-size: 0.8rem; }
+      .sync-status { font-size: 0.7rem; }
+      .copy-wa-btn { padding: 8px 13px; font-size: 0.76rem; }
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 72px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: var(--blue-deep);
+      color: var(--ivory);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s;
+      z-index: 140;
+      box-shadow: var(--shadow-lg);
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Universal Interactive Lightbox (Storyboards, Carousels, Static Gallery) */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(16, 22, 26, 0.93);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-top {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(180deg, rgba(16, 22, 26, 0.85) 0%, rgba(16, 22, 26, 0) 100%);
+      z-index: 210;
+    }
+    .lb-counter {
+      color: var(--ivory);
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .lb-mode-switch {
+      display: none;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .lb-mode-switch.visible { display: inline-flex; }
+    .lb-mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--ivory);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lb-mode-btn.active { background: var(--gold-foil); color: var(--obsidian); }
+
+    .lightbox-close {
+      background: var(--white);
+      color: var(--obsidian);
+      border: none;
+      border-radius: 999px;
+      width: 38px;
+      height: 38px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-stage {
+      position: relative;
+      max-width: min(94vw, 1020px);
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-top: 34px;
+      touch-action: pan-y;
+    }
+    .lb-img-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 70vh;
+      border-radius: 14px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+      background: #14191D;
+      object-fit: contain;
+    }
+    .lb-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(16, 22, 26, 0.72);
+      color: var(--ivory);
+      font-size: 1.25rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 212;
+    }
+    .lb-arrow.visible { display: flex; }
+    .lb-arrow:hover { background: var(--blue-deep); }
+    .lb-arrow.prev { inset-inline-start: 6px; }
+    .lb-arrow.next { inset-inline-end: 6px; }
+    .lb-caption {
+      color: var(--ivory);
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+      max-width: 68ch;
+      line-height: 1.5;
+    }
+    .lb-sub {
+      color: rgba(250, 248, 244, 0.74);
+      font-size: 0.78rem;
+      text-align: center;
+    }
+    .lb-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon"></div>
+
+  <div class="chrome-sticky">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand-mini" href="#overview" onclick="switchTab('overview', event)">
+          <img src="assets/myrette-primary-bird-signature-teal.svg" alt="Myrette Academy">
+          <div class="brand-text">
+            <strong class="ar-only">أكاديمية ميريت<span class="desktop-only"> · مراجعة الشهر الأول</span></strong>
+            <strong class="en-only">Myrette Academy<span class="desktop-only"> · Month-1 Studio</span></strong>
+            <small class="ar-only">استوديو الاعتماد المباشر (حفظ سحابي تلقائي)</small>
+            <small class="en-only">Guided Approval Studio (Auto Cloud Sync)</small>
+          </div>
+        </a>
+        <div class="top-controls">
+          <div class="reviewer-group" role="group" aria-label="Reviewer">
+            <button type="button" class="rev-pill active" id="revMyrette" onclick="setReviewer('ميريت')">ميريت</button>
+            <button type="button" class="rev-pill" id="revYasser" onclick="setReviewer('ياسر')">ياسر</button>
+          </div>
+          <button type="button" class="icon-btn" id="langToggle" onclick="toggleLang()">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs-bar" role="tablist" aria-label="Review Sections">
+      <div class="tabs-inner">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="overview" onclick="switchTab('overview')">
+          <span class="ar-only">نظرة سريعة والخريطة</span>
+          <span class="en-only">Overview &amp; Map</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="videos" onclick="switchTab('videos')">
+          <span class="ar-only">الفيديوهات المنفردة (<span class="ltr">6+1</span>)</span>
+          <span class="en-only">Solo Videos (6+1)</span>
+          <span class="tab-badge" id="badge-videos">0/5</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="creatives" onclick="switchTab('creatives')">
+          <span class="ar-only">التصميمات والكاروسيل</span>
+          <span class="en-only">Ads &amp; Carousels</span>
+          <span class="tab-badge" id="badge-creatives">0/4</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="plan" onclick="switchTab('plan')">
+          <span class="ar-only">خطة الـ 30 يوم والاعتماد</span>
+          <span class="en-only">30-Day Plan &amp; Sign-Off</span>
+          <span class="tab-badge" id="badge-plan">0/7</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <main class="wrap" id="top">
+    <!-- ==================== TAB 1: OVERVIEW & FUNNEL MAP ==================== -->
+    <section class="tab-panel active" id="panel-overview" role="tabpanel">
+      <div class="hero-card">
+        <span class="eyebrow-gold ar-only">جاهز للمراجعة بضغطة واحدة · بدون تسجيل دخول</span>
+        <span class="eyebrow-gold en-only">1-Tap Cloud Review · Zero Login Required</span>
+        <h1 class="ar-only">استوديو مراجعة محتوى وإعلانات الشهر الأول</h1>
+        <h1 class="en-only">Month-1 Content, Solo Videos &amp; Sniper Ads Studio</h1>
+        <p class="hero-lead ar-only">
+          رتّبنا كل مواد الشهر الأول في 4 تبويبات واضحة لسهولة المراجعة من الموبايل أو اللابتوب: الفيديوهات المنفردة لصوت وصورة أستاذة ميريت فقط، التصميمات المركّزة والكاروسيل، وخطة الـ 30 يوم مع ملفات <span class="ltr">PDF</span> الجديدة. كل الإعلانات مجهّزة بوضع <span class="ltr">PAUSED</span> ولن ينطلق أي شيء قبل موافقتك وتأكيد موعد الدفعة الأولى.
+        </p>
+        <p class="hero-lead en-only">
+          Organized into 4 clear tabs for effortless mobile or desktop review: solo videos featuring 100% real Myrette voice and footage, minimalist editorial ads and carousels, and the 30-day execution schedule with 3 freshly branded v2.4 PDFs. Every paid ad is staged <strong>PAUSED</strong> (Kuwait excluded) until you approve and confirm Cohort #1 dates.
+        </p>
+        <div class="trust-strip">
+          <span class="trust-pill"><span class="trust-dot"></span><span class="ar-only">100% ميريت الحقيقية</span><span class="en-only">100% Real Myrette</span></span>
+          <span class="trust-pill"><span class="trust-dot"></span><span class="ar-only">فيديوهات بدون فؤاد</span><span class="en-only">Solo Reels (Zero Host)</span></span>
+          <span class="trust-pill"><span class="trust-dot"></span><span class="ar-only">إعلانات <span class="ltr">PAUSED</span></span><span class="en-only">All Ads PAUSED</span></span>
+          <span class="trust-pill"><span class="trust-dot"></span><span class="ar-only">بدون الكويت <span class="ltr">KW</span></span><span class="en-only">Kuwait Excluded</span></span>
+        </div>
+      </div>
+
+      <!-- 3-MINUTE EXECUTIVE DECISION STRIP -->
+      <div class="exec-card">
+        <div class="exec-head">
+          <div>
+            <h2 class="ar-only">مراجعة سريعة في 3 دقائق: 3 قرارات فقط</h2>
+            <h2 class="en-only">3-Minute Executive Review: Only 3 Key Decisions</h2>
+            <p class="ar-only">تصفحي كل قسم أو اضغطي اعتماد القسم مباشرة، واختيارك بيتحفظ تلقائياً في السحابة مع إمكانية تعديل أي بند منفرد في أي وقت.</p>
+            <p class="en-only">Inspect any section or approve it in 1 tap. Every decision syncs automatically to the cloud and stays individually editable.</p>
+          </div>
+          <span class="exec-time-pill ar-only">تُحفظ تلقائياً</span>
+          <span class="exec-time-pill en-only">Auto-Saved</span>
+        </div>
+
+        <div class="exec-list">
+          <div class="exec-row" id="exec-row-videos">
+            <div class="exec-info">
+              <div class="exec-num">01</div>
+              <div>
+                <h3 class="ar-only">الفيديوهات المنفردة وحلقات يوتيوب (6 ريلز + قالب يوتيوب)</h3>
+                <h3 class="en-only">Solo Branded Videos &amp; YouTube Masterclasses (6 Reels + 16:9 Pilot)</h3>
+                <p class="ar-only">كاميرا ميريت المنفردة فقط بدون ظهور فؤاد، بترجمة واضحة وفواصل فصول أنيقة لليوتيوب.</p>
+                <p class="en-only">100% solo Myrette camera cuts (Take 1 &amp; Clean Take 2), crisp Arabic captions, and 16:9 chapter-card template.</p>
+                <span class="exec-meta-status" id="exec-status-videos"></span>
+              </div>
+            </div>
+            <div class="exec-actions">
+              <button type="button" class="btn btn-outline btn-sm" onclick="switchTab('videos')">
+                <span class="ar-only">معاينة الفيديوهات</span><span class="en-only">Inspect Videos</span>
+              </button>
+              <button type="button" class="btn btn-approve btn-sm" id="exec-btn-videos" onclick="approveGroup('videos')">
+                <span class="ar-only">موافق على القسم ✓</span><span class="en-only">Approve Group ✓</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="exec-row" id="exec-row-creatives">
+            <div class="exec-info">
+              <div class="exec-num">02</div>
+              <div>
+                <h3 class="ar-only">التصميمات المركّزة والكاروسيل وميزانية الإعلانات (<span class="ltr">PAUSED</span>)</h3>
+                <h3 class="en-only">Minimalist Static Ads, 3 Swipe Carousels &amp; 2-Geo Budget (PAUSED)</h3>
+                <p class="ar-only">8 إعلانات ثابتة بنصوص قصيرة جداً (4 إلى 5 كلمات) بدون زحمة أو أزرار مرسومة + 3 كاروسيل + تقسيم 50% مصر / 50% الخليج (بدون الكويت).</p>
+                <p class="en-only">Ultra-minimal luxury static ads, 3 editorial swipe carousels, and 50% Egypt / 50% GCC (ex-KW) budget split.</p>
+                <span class="exec-meta-status" id="exec-status-creatives"></span>
+              </div>
+            </div>
+            <div class="exec-actions">
+              <button type="button" class="btn btn-outline btn-sm" onclick="switchTab('creatives')">
+                <span class="ar-only">معاينة التصميمات</span><span class="en-only">Inspect Creatives</span>
+              </button>
+              <button type="button" class="btn btn-approve btn-sm" id="exec-btn-creatives" onclick="approveGroup('creatives')">
+                <span class="ar-only">موافق على القسم ✓</span><span class="en-only">Approve Group ✓</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="exec-row" id="exec-row-plan">
+            <div class="exec-info">
+              <div class="exec-num">03</div>
+              <div>
+                <h3 class="ar-only">خطة الـ 30 يوم، اللقاء التعريفي المباشر، وملفات PDF الـ 3</h3>
+                <h3 class="en-only">30-Day Execution Plan, Live Open House &amp; 3 Branded v2.4 PDFs</h3>
+                <p class="ar-only">تصوير 15 ديسمبر (30 دقيقة فقط)، اللقاء اللايف على زووم، وملفات دليل الربت والمنهج والشهادة بالهوية الجديدة.</p>
+                <p class="en-only">30-min Dec 15 shoot (real voice), 60-min Zoom Open House, and 3 refreshed v2.4 printable PDFs.</p>
+                <span class="exec-meta-status" id="exec-status-plan"></span>
+              </div>
+            </div>
+            <div class="exec-actions">
+              <button type="button" class="btn btn-outline btn-sm" onclick="switchTab('plan')">
+                <span class="ar-only">مراجعة الخطة والملفات</span><span class="en-only">Inspect Plan &amp; PDFs</span>
+              </button>
+              <button type="button" class="btn btn-approve btn-sm" id="exec-btn-plan" onclick="approveGroup('plan')">
+                <span class="ar-only">موافق على القسم ✓</span><span class="en-only">Approve Group ✓</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FULL-FUNNEL 4-STAGE MAP SHOWCASE -->
+      <div class="gallery-feature" id="funnelMapContainer"></div>
+
+      <div class="section-dock">
+        <div class="section-dock-info">
+          <strong class="ar-only">الخطوة التالية في المراجعة</strong>
+          <strong class="en-only">Next Step in Your Review</strong>
+          <span class="ar-only">شاهدي الـ 6 ريلز المنفردة ونموذج قالب حلقات يوتيوب بدون مذيع.</span>
+          <span class="en-only">Inspect the 6 solo 9:16 Reels and the 16:9 YouTube Masterclass template pilot.</span>
+        </div>
+        <div class="section-dock-actions">
+          <button type="button" class="btn btn-primary" onclick="switchTab('videos')">
+            <span class="ar-only">الانتقال إلى الفيديوهات المنفردة (<span class="ltr">6+1</span>) ←</span>
+            <span class="en-only">Continue to Solo Videos (6+1) &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: SOLO VIDEOS (6+1) ==================== -->
+    <section class="tab-panel" id="panel-videos" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2 class="ar-only">الفيديوهات المنفردة (نسخة V4.1): 6 ريلز باستوديو القاهرة المضيء (9:16)</h2>
+          <h2 class="en-only">Solo Branded Reels (V4.1 Sunlit Studio): 6 Vertical 9:16 Cuts</h2>
+          <p class="section-sub ar-only">كل ريل مونتاج منفرد لأستاذة ميريت (بدون فؤاد) داخل استوديو القاهرة المضيء ببطاقات خطوة واحدة كبيرة مقروءة على الموبايل، شاشة مقسومة تحافظ على كامل الكادر، لقطة انتقال بصرية مخصصة، وصوت إذاعي متوازن (-14 LUFS).</p>
+          <p class="section-sub en-only">100% solo Myrette in our Sunlit Cairo Studio with mobile-first single-step cards, hair-safe 680px motion split-screens, bespoke brand-aligned cutaways, and broadcast -14 LUFS audio.</p>
+        </div>
+        <a class="btn btn-gold" id="soloDriveFolderBtn" href="https://drive.google.com/drive/folders/1ZnoCTjwKNKPTLMiGRS5XbkLMOhTc-hIT" target="_blank" rel="noopener">
+          <span class="ar-only">مجلد فيديوهات V4.1 الكاملة (Drive)</span>
+          <span class="en-only">Open V4.1 Solo Videos Folder (Drive)</span>
+        </a>
+      </div>
+
+      <div class="solo-grid" id="soloReelsGrid"></div>
+
+      <!-- CLEARLY SEPARATED 16:9 YOUTUBE MASTERCLASS PILOT & THUMBS -->
+      <div class="yt-band">
+        <div class="section-head" style="margin-top:0;">
+          <div>
+            <h2 class="ar-only">حلقات يوتيوب الأفقية (16:9): نموذج القالب المنفرد + صورتا الحلقتين</h2>
+            <h2 class="en-only">Horizontal 16:9 YouTube Masterclasses: Solo Template Pilot &amp; Thumbnails</h2>
+            <p class="section-sub ar-only">قسم منفصل تماماً لحلقات يوتيوب الطويلة: فواصل أسئلة أنيقة بالهوية تحل محل المذيع وتترك الشاشة كاملة لأستاذة ميريت.</p>
+            <p class="section-sub en-only">Dedicated long-form YouTube format: branded institutional chapter question cards replace the host so Myrette owns the entire screen.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="https://drive.google.com/drive/folders/16ehZGpUmkbRlWAzV07UNoPkpsGx9nh4f" target="_blank" rel="noopener">
+            <span class="ar-only">مجلد الحلقات الكاملة (Drive)</span>
+            <span class="en-only">Full YouTube Masters (Drive)</span>
+          </a>
+        </div>
+        <div id="ytPilotContainer"></div>
+        <div class="yt-eps-grid" id="ytThumbsGrid"></div>
+      </div>
+
+      <div class="section-dock">
+        <div class="section-dock-info">
+          <strong class="ar-only">اعتماد قسم الفيديوهات وحلقات يوتيوب</strong>
+          <strong class="en-only">Approve Videos &amp; YouTube Section</strong>
+          <span id="dock-status-videos"></span>
+        </div>
+        <div class="section-dock-actions">
+          <button type="button" class="btn btn-approve" id="dock-btn-videos" onclick="approveGroup('videos')">
+            <span class="ar-only">اعتماد كل الفيديوهات ✓</span>
+            <span class="en-only">Approve All Videos ✓</span>
+          </button>
+          <button type="button" class="btn btn-outline" onclick="openPlanFilter('videos')">
+            <span class="ar-only">تعديل بند محدد</span>
+            <span class="en-only">Edit Individual Item</span>
+          </button>
+          <button type="button" class="btn btn-primary" onclick="switchTab('creatives')">
+            <span class="ar-only">التالي: التصميمات والكاروسيل ←</span>
+            <span class="en-only">Next: Ads &amp; Carousels &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: MINIMALIST ADS & CAROUSELS ==================== -->
+    <section class="tab-panel" id="panel-creatives" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2 class="ar-only">معرض التصميمات المركّزة والكاروسيل التفاعلي</h2>
+          <h2 class="en-only">Minimalist Performance Ads &amp; Interactive Carousels Gallery</h2>
+          <p class="section-sub ar-only">كل صورة تركز على فكرة بصرية واحدة وهوك قصير (4 إلى 5 كلمات) بدون زحمة أو أزرار مرسومة. اضغطي على أي تصميم للتكبير والتنقل، أو افتحي درج نص الإعلان أسفل كل بطاقة.</p>
+          <p class="section-sub en-only">Luxury editorial restraint: one visual idea, ultra-short Arabic hook, zero painted CTA buttons, and generous negative space. Tap any frame to inspect full-screen or expand its Meta copy drawer below.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline btn-sm" id="phoneSheetBtn" onclick="openSheetLightbox('phone')">
+            <span class="ar-only">معاينة شاشة الموبايل</span>
+            <span class="en-only">Phone Feed Sheet</span>
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" id="squintSheetBtn" onclick="openSheetLightbox('squint')">
+            <span class="ar-only">اختبار وضوح الـ 200px</span>
+            <span class="en-only">200px Clarity Sheet</span>
+          </button>
+          <a class="btn btn-gold btn-sm" id="creativesDriveFolderBtn" href="https://drive.google.com/drive/folders/1SdGHJpEQVZlL89Ux4-eRbOyWR_VRsYtX" target="_blank" rel="noopener">
+            <span class="ar-only">مجلد التصميمات (Drive)</span>
+            <span class="en-only">All Masters (Drive)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Creative filter">
+        <button type="button" class="filter-pill active" data-cfilter="all" onclick="setCreativeFilter('all')">
+          <span class="ar-only">عرض الكل</span><span class="en-only">Show All</span>
+        </button>
+        <button type="button" class="filter-pill" data-cfilter="statics" onclick="setCreativeFilter('statics')">
+          <span class="ar-only">الإعلانات الثابتة (<span id="staticsCountAr">8</span>)</span>
+          <span class="en-only">Static Ads (<span id="staticsCountEn">8</span>)</span>
+        </button>
+        <button type="button" class="filter-pill" data-cfilter="carousels" onclick="setCreativeFilter('carousels')">
+          <span class="ar-only">الكاروسيل التفاعلي (3)</span>
+          <span class="en-only">Swipe Carousels (3)</span>
+        </button>
+      </div>
+
+      <div id="staticsSection">
+        <div class="calm-note ar-only">
+          كل الإعلانات الثابتة مجهزة بوضع <strong><span class="ltr">PAUSED</span></strong> مع استبعاد الكويت (<span class="ltr">KW</span>) تلقائياً. نص إعلان ميتا الكامل مطوي أسفل كل صورة للحفاظ على وضوح المعرض البصري.
+        </div>
+        <div class="calm-note en-only">
+          Every static ad is staged <strong>PAUSED</strong> with Kuwait (KW) excluded. Full Meta Primary Text is tucked neatly inside the expandable drawer below each frame.
+        </div>
+        <div class="statics-grid" id="staticsGrid"></div>
+      </div>
+
+      <div id="carouselsSection">
+        <div class="section-head" style="margin-top:10px;">
+          <div>
+            <h2 class="ar-only">الكاروسيل التعليمي التفاعلي (3 سلاسل × 5 شرائح)</h2>
+            <h2 class="en-only">Interactive Editorial Swipe Carousels (3 Decks x 5 Slides)</h2>
+            <p class="section-sub ar-only">اسحبي باليد يميناً ويساراً على أي شريحة أو اضغطي للتكبير بملء الشاشة والتقليب بالأسهم.</p>
+            <p class="section-sub en-only">Swipe directly on any slide, tap Prev/Next, or open Full Screen for keyboard and touch slide navigation.</p>
+          </div>
+        </div>
+        <div class="carousels-grid" id="carouselsGrid"></div>
+      </div>
+
+      <div class="section-dock">
+        <div class="section-dock-info">
+          <strong class="ar-only">اعتماد قسم التصميمات والكاروسيل والإعلانات</strong>
+          <strong class="en-only">Approve Ads &amp; Carousels Section</strong>
+          <span id="dock-status-creatives"></span>
+        </div>
+        <div class="section-dock-actions">
+          <button type="button" class="btn btn-approve" id="dock-btn-creatives" onclick="approveGroup('creatives')">
+            <span class="ar-only">اعتماد التصميمات والإعلانات ✓</span>
+            <span class="en-only">Approve Creatives &amp; Ads ✓</span>
+          </button>
+          <button type="button" class="btn btn-outline" onclick="openPlanFilter('creatives')">
+            <span class="ar-only">تعديل بند محدد</span>
+            <span class="en-only">Edit Individual Item</span>
+          </button>
+          <button type="button" class="btn btn-primary" onclick="switchTab('plan')">
+            <span class="ar-only">التالي: خطة الـ 30 يوم والاعتماد ←</span>
+            <span class="en-only">Next: 30-Day Plan &amp; Sign-Off &rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 30-DAY PLAN, PDFS & 16-ITEM CHECKLIST ==================== -->
+    <section class="tab-panel" id="panel-plan" role="tabpanel">
+      <div class="section-head">
+        <div>
+          <h2 class="ar-only">خطة الـ 30 يوم وملفات PDF الجديدة وقائمة الاعتماد الكاملة (16 بنداً)</h2>
+          <h2 class="en-only">30-Day Execution Plan, 3 Branded PDFs &amp; 16-Item Sign-Off Checklist</h2>
+          <p class="section-sub ar-only">راجعي ملفات PDF الـ 3 بالهوية الجديدة وتابعي تفاصيل كل أسبوع. يمكنك اختيار «موافق ✓» أو «تعديل ✎» أو كتابة ملاحظة على أي بند منفرد.</p>
+          <p class="section-sub en-only">Review the 3 freshly branded v2.4 printable PDFs and each weekly milestone. Tap Approve, Needs Tweak, or Add Note on any item; everything syncs live.</p>
+        </div>
+      </div>
+
+      <!-- FILTER BAR FOR THE 16 ITEMS -->
+      <div class="filter-row" id="planFilterRow" role="group" aria-label="Checklist filter">
+        <button type="button" class="filter-pill active" data-pfilter="all" onclick="setPlanFilter('all')">
+          <span class="ar-only">الكل (16)</span><span class="en-only">All (16)</span>
+        </button>
+        <button type="button" class="filter-pill" data-pfilter="pending" onclick="setPlanFilter('pending')">
+          <span class="ar-only">بانتظار رأيك</span><span class="en-only">Pending</span>
+        </button>
+        <button type="button" class="filter-pill" data-pfilter="pdfs" onclick="setPlanFilter('pdfs')">
+          <span class="ar-only">ملفات <span class="ltr">PDF</span> (3)</span><span class="en-only">Branded PDFs (3)</span>
+        </button>
+        <button type="button" class="filter-pill" data-pfilter="weeks12" onclick="setPlanFilter('weeks12')">
+          <span class="ar-only">الأسبوع 1 و2</span><span class="en-only">Weeks 1-2</span>
+        </button>
+        <button type="button" class="filter-pill" data-pfilter="weeks34" onclick="setPlanFilter('weeks34')">
+          <span class="ar-only">الأسبوع 3 و4 واللايف</span><span class="en-only">Weeks 3-4 &amp; Live</span>
+        </button>
+        <button type="button" class="filter-pill" data-pfilter="ads" onclick="setPlanFilter('ads')">
+          <span class="ar-only">إعلانات ميتا (PAUSED)</span><span class="en-only">Paid Ads (PAUSED)</span>
+        </button>
+      </div>
+
+      <!-- 3 BRANDED PDFS SHOWCASE (M1-14..M1-16) -->
+      <div class="plan-block" data-pblock="pdfs" id="pdfs">
+        <div class="plan-group-title">
+          <span class="ar-only">ملفات PDF المطبوعة بالهوية الجديدة وشهادة الحضور v2</span>
+          <span class="en-only">Rebranded Printable v2.4 PDFs &amp; Certificate of Attendance v2</span>
+          <span class="group-tag ar-only">3 ملفات جاهزة</span>
+          <span class="group-tag en-only">3 Printable PDFs Ready</span>
+        </div>
+
+        <div class="pdfs-grid">
+          <article class="card" data-id="M1-14" data-group="plan" data-pcat="pdfs">
+            <div class="card-top">
+              <div class="card-badges"><span class="card-id">M1-14</span><span class="chip-channel ar-only">PDF عربي · صفحتان</span><span class="chip-channel en-only">PDF AR · 2 Pages</span></div>
+              <span class="card-status" data-status></span>
+            </div>
+            <h3 class="ar-only">دليل كيفية الربت في 4 خطوات (العربي)</h3>
+            <h3 class="en-only">Arabic "How to Tap in 4 Steps" PDF</h3>
+            <p class="desc ar-only">إعادة تصميم كاملة بهوية أكاديمية ميريت المشرقة (إزالة شعار النخلة القديم)، مع الحفاظ على الخطوات الـ 4 والجملة التأسيسية وخريطة النقاط الثمانية.</p>
+            <p class="desc en-only">Full Sunlit Heritage v2.4 rebrand removing legacy tTapt marks while preserving the exact 4 steps, Setup Statement, and 8-point map.</p>
+            <div class="pdf-cta-row">
+              <a class="btn btn-primary btn-sm" href="https://drive.google.com/file/d/1fDMudl3aaNyQa7loTqMThvCFvaMsbd74/view" target="_blank" rel="noopener">
+                <span class="ar-only">فتح ملف PDF</span><span class="en-only">Open PDF</span>
+              </a>
+            </div>
+            <div class="actions"></div>
+          </article>
+
+          <article class="card" data-id="M1-15" data-group="plan" data-pcat="pdfs">
+            <div class="card-top">
+              <div class="card-badges"><span class="card-id">M1-15</span><span class="chip-channel ar-only">PDF إنجليزي · صفحتان</span><span class="chip-channel en-only">PDF EN · 2 Pages</span></div>
+              <span class="card-status" data-status></span>
+            </div>
+            <h3 class="ar-only">دليل <span class="ltr">EFT in a Nutshell</span> الإنجليزي</h3>
+            <h3 class="en-only">English "EFT in a Nutshell" PDF</h3>
+            <p class="desc ar-only">تحديث نسخة 2024 الإنجليزية بنفس الهوية الهادئة مع توجيه الروابط إلى <span class="ltr">myrette.com</span> وإضافة التنويه المهني غير الطبي.</p>
+            <p class="desc en-only">Refined 2-page English 8-step Basic Recipe updating links to myrette.com with official signature and unmodified EFTi logo.</p>
+            <div class="pdf-cta-row">
+              <a class="btn btn-primary btn-sm" href="https://drive.google.com/file/d/1J3kSyId_oUqa84yfpYsgQSQdEbIDJOXJ/view" target="_blank" rel="noopener">
+                <span class="ar-only">فتح ملف PDF</span><span class="en-only">Open PDF</span>
+              </a>
+            </div>
+            <div class="actions"></div>
+          </article>
+
+          <article class="card" data-id="M1-16" data-group="plan" data-pcat="pdfs">
+            <div class="card-top">
+              <div class="card-badges"><span class="card-id">M1-16</span><span class="chip-channel ar-only">PDF المنهج + الشهادة</span><span class="chip-channel en-only">Syllabus + Cert v2</span></div>
+              <span class="card-status" data-status></span>
+            </div>
+            <h3 class="ar-only">دليل المنهج الرسمي (L1 &amp; L2) + الشهادة v2</h3>
+            <h3 class="en-only">Official L1 &amp; L2 Syllabus + Certificate v2</h3>
+            <p class="desc ar-only">جدول وحدات المستوى 1 و2، مسار الـ 5 خطوات شامل الامتحان الشفوي مع المدربة ميريت، وميزتي <span class="ltr">Freedom Journey</span> و <span class="ltr">Continuous Development</span>، ومعاينة شهادة الحضور v2.</p>
+            <p class="desc en-only">Printable Arabic L1/L2 Syllabus, exact 5-step path incl. Oral Exam with Trainer Myrette, post-training benefits, and Variant 5A Certificate preview.</p>
+            <div class="pdf-cta-row">
+              <a class="btn btn-primary btn-sm" href="https://drive.google.com/file/d/19fcYFfJ_v_CFKv2qPp4ZZznT1bNguyaQ/view" target="_blank" rel="noopener">
+                <span class="ar-only">فتح ملف PDF</span><span class="en-only">Open PDF</span>
+              </a>
+            </div>
+            <div class="actions"></div>
+          </article>
+        </div>
+      </div>
+
+      <!-- WEEK 1 -->
+      <div class="plan-block" data-pblock="weeks12" id="w1">
+        <div class="plan-group-title">
+          <span class="ar-only">الأسبوع الأول (الأيام 1 إلى 7): الهدايا المجانية والحلقة الأولى</span>
+          <span class="en-only">Week 1 (Days 1-7): Free Gifts &amp; Episode 1 Launch</span>
+          <span class="group-tag">YouTube · Reels · Carousels</span>
+        </div>
+
+        <article class="card" data-id="M1-01" data-group="videos" data-pcat="weeks12">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-01</span><span class="chip-channel">YouTube Ep 1</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">الحلقة الأولى من «لما الجلسة تقف» (اليوم 4 - من تصوير 9 ديسمبر <span class="ltr">Take 1</span>)</h3>
+          <h3 class="en-only">Flagship YouTube Episode 1: «لما الجلسة تقف» (Day 4, Dec 9 Take 1)</h3>
+          <p class="desc ar-only">مونتاج منفرد لأستاذة ميريت بأسلوب <span class="ltr">MasterClass</span> مع فواصل عناوين وفصول أنيقة بدل أسئلة الاستوديو، وتوجيه مباشر لتحميل الدليل العربي الرسمي للـ <span class="ltr">EFT</span> (69 صفحة مجاناً).</p>
+          <p class="desc en-only">Solo MasterClass cut from Dec 9 Take 1 with clean branded Chapter-Prompt Title Cards covering internal conflicts, public speaking fear, when NOT to use EFT, and AI-proof coaching. CTA: 69p Official Arabic EFTi Manual.</p>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-02" data-group="videos" data-pcat="weeks12">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-02</span><span class="chip-channel">Reels / Shorts / TikTok</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">ريلز وشورتس الأسبوع الأول المنفردة (من مقاطع <span class="ltr">Take 1</span> المعتمدة)</h3>
+          <h3 class="en-only">Week 1 Solo Vertical Reels &amp; Shorts (Dec 9 Take 1 Approved Cuts)</h3>
+          <ul class="bullet-list ar-only">
+            <li>مونتاج منفرد 9:16 لأستاذة ميريت وحدها (صفر ظهور لفؤاد) بترجمة واضحة أسفل الإطار لا تغطي الوجه.</li>
+            <li>الموضوعات: صراعات العميل الداخلية، التقدم للأمام، تريلر الحلقة الأولى، خوف التحدث أمام الجمهور، والدماغ البدائي.</li>
+          </ul>
+          <ul class="bullet-list en-only">
+            <li>Solo 9:16 cuts with crisp high-contrast Arabic captions: Internal Conflicts, Moving Forward, Ep 1 Trailer, Public Speaking Fear, Primitive Brain.</li>
+          </ul>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-03" data-group="creatives" data-pcat="weeks12">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-03</span><span class="chip-channel">Carousels · LinkedIn · Email</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">كاروسيل الأسبوع الأول + منشورات <span class="ltr">LinkedIn</span> + نشرة البريد الأولى</h3>
+          <h3 class="en-only">Week 1 Carousels, Executive LinkedIn Posts &amp; Authority Newsletter #1</h3>
+          <p class="desc ar-only">نشر الكاروسيل الأول («لما الجلسة تقف: المشكلة فين؟») ومنشورات مهنية على <span class="ltr">LinkedIn</span> تبرز خبرة 35 سنة في الاقتصاد والبنوك والدليل العربي الرسمي (69 صفحة بترجمة ميريت السكري وهويدا هاشم).</p>
+          <p class="desc en-only">Carousel 1 (When Talk Hits a Wall), 3 executive LinkedIn posts highlighting 35 yrs economics experience and the 69-page Official Arabic EFTi Manual, plus Authority Newsletter S6-1.</p>
+          <div class="actions"></div>
+        </article>
+      </div>
+
+      <!-- WEEK 2 -->
+      <div class="plan-block" data-pblock="weeks12" id="w2">
+        <div class="plan-group-title">
+          <span class="ar-only">الأسبوع الثاني (الأيام 8 إلى 14): الأبحاث، كتاب راحتك في إيدك، والحلقة الثانية</span>
+          <span class="en-only">Week 2 (Days 8-14): 300+ Studies, Book Ch 1-5 (81p) &amp; Episode 2</span>
+          <span class="group-tag">Science Hub · 5k List Warm-Up</span>
+        </div>
+
+        <article class="card" data-id="M1-04" data-group="videos" data-pcat="weeks12">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-04</span><span class="chip-channel">YouTube Ep 2</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">الحلقة الثانية من «لما الجلسة تقف» (اليوم 14 - من <span class="ltr">Take 2</span> النظيفة فقط)</h3>
+          <h3 class="en-only">Flagship YouTube Episode 2: 35 Yrs Economics, Freedom Journey &amp; Research</h3>
+          <p class="desc ar-only">تستبدل فيديو القصة القديم بحديث واضح عن رحلة 35 سنة اقتصاد، بناء المجتمع العربي (<span class="ltr">Freedom Journey</span>)، والبحث العلمي العربي في الـ <span class="ltr">EFT</span>، مع توجيه مباشر لمركز الأبحاث وفصول كتاب «راحتك في إيدك».</p>
+          <p class="desc en-only">Clean studio master from Dec 9 Take 2 (Take 3 strictly quarantined). Retires the legacy Founder Story video and links to /ar/research and Book Ch 1-5 (81p).</p>
+          <div class="guardrail-note ar-only"><strong>فلتر الامتثال مفعّل:</strong> تم استبعاد مقطع الوقاية من الانتحار من <span class="ltr">Take 2</span> وعزل <span class="ltr">Take 3</span> بالكامل ولن يُنشرا في القناة أو الإعلانات.</div>
+          <div class="guardrail-note en-only"><strong>Compliance Filter Active:</strong> Take 2 sensitive clip (04:50-08:15) and Take 3 are 100% excluded from edits, feeds, and ads.</div>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-05" data-group="videos" data-pcat="weeks12">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-05</span><span class="chip-channel">Reels / Shorts / TikTok</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">ريلز وشورتس الأسبوع الثاني المنفردة (<span class="ltr">AI</span> + 35 سنة اقتصاد + الحدود المهنية)</h3>
+          <h3 class="en-only">Week 2 Solo Reels &amp; Shorts (AI-Proof Skill, 35 Yrs Economics, Scope Boundaries)</h3>
+          <p class="desc ar-only">ريلز منفردة من <span class="ltr">Take 1</span> و<span class="ltr">Take 2</span> النظيفة: «الـ <span class="ltr">AI</span> بيكتب الخطة... مين يفك العائق؟»، «بعد 35 سنة اقتصاد... ليه الـ <span class="ltr">EFT</span>؟»، و«الأداء العالي... من غير توتر».</p>
+          <p class="desc en-only">High-authority solo vertical cuts from Take 1 and clean Take 2 only (Take 3 excluded), driving to /ar/research, Book Ch 1-5 (81p), and the upcoming Live Open House.</p>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-06" data-group="creatives" data-pcat="weeks12">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-06</span><span class="chip-channel">Carousels · 5,000-List Warm-Up</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">كاروسيل المنهج والأبحاث + تنشيط قائمة الـ 5,000 إيميل بهدية الكتاب</h3>
+          <h3 class="en-only">Path &amp; Vetting Carousels + 5,000-Contact Warm Reactivation</h3>
+          <p class="desc ar-only">بعد تنظيف القائمة البريدية، نرسل هدية الـ 5 فصول (81 صفحة) من «راحتك في إيدك» مجاناً لمتابعي ميريت القدامى لرفع التفاعل قبل دعوة اللقاء التعريفي المباشر.</p>
+          <p class="desc en-only">Post-hygiene reactivation sending the free 81-page Book Ch 1-5 PDF to warm up the 5,000-contact list ahead of Open House invites.</p>
+          <div class="actions"></div>
+        </article>
+      </div>
+
+      <!-- WEEK 3 & 4 -->
+      <div class="plan-block" data-pblock="weeks34" id="w3">
+        <div class="plan-group-title">
+          <span class="ar-only">الأسبوع الثالث والرابع (الأيام 15 إلى 30): تصوير 15 ديسمبر، اللقاء المباشر، وإغلاق الدفعة الأولى</span>
+          <span class="en-only">Weeks 3-4 (Days 15-30): Dec 15 Shoot, Live Zoom Open House &amp; Cohort #1 Close</span>
+          <span class="group-tag">Cohort #1 Conversion Engine</span>
+        </div>
+
+        <article class="card" data-id="M1-07" data-group="plan" data-pcat="weeks34">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-07</span><span class="chip-channel">Dec 15 · 30 Min Only</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">جلسة تصوير 15 ديسمبر القصيرة (30 دقيقة فقط - بصوت ميريت الحقيقي)</h3>
+          <h3 class="en-only">Dec 15 30-Minute Conversion Shoot (100% Real Voice Only)</h3>
+          <ul class="bullet-list ar-only">
+            <li><strong>فيديو الشرح (12 دقيقة):</strong> يشرح مسار الاعتماد من 5 خطوات (شامل الامتحان الشفوي مع المدربة ميريت + <span class="ltr">Freedom Journey</span> + <span class="ltr">Continuous Development</span>).</li>
+            <li><strong>3 إعلانات دعوة للقاء اللايف (60 ثانية):</strong> نسخة مصر + نسخة الخليج + نسخة المعايير والذكاء الاصطناعي.</li>
+            <li><strong>5 رسائل صوتية طبيعية بالهاتف (30 ثانية):</strong> لمتابعة الواتساب بصوتك الحقيقي (بدون أي استنساخ صوتي).</li>
+          </ul>
+          <ul class="bullet-list en-only">
+            <li>12-min Certification Explainer VSL + 3 x 60s Live Open House Invite Ads (EG/GCC/Standards) + 5 raw 30s phone WhatsApp voice notes (100% real voice, zero AI voice cloning).</li>
+          </ul>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-08" data-group="plan" data-pcat="weeks34">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-08</span><span class="chip-channel">Day 21 · Live 60-Min Zoom</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">اللقاء التعريفي المباشر على زووم (قبل إغلاق الدفعة بـ 10 إلى 14 يوماً)</h3>
+          <h3 class="en-only">Live 60-Min Zoom Open House (10-14 Days Before Cohort #1 Closes)</h3>
+          <p class="desc ar-only">محرك التسجيل الأساسي للدفعة الأولى (الهدف: 8 إلى 15 مقعداً من قائمة الـ 5,000 إيميل + مشتركي يوتيوب + إعلانات ميتا)، مع تذكيرات 72 ساعة و24 ساعة وساعة قبل البدء وفتح التقديم بعد تأكيد موعد ورسوم الدفعة الأولى.</p>
+          <p class="desc en-only">Brings warm email, YouTube, and ad leads into one live Q&amp;A session with Myrette (8-15 seat target), backed by 72h/24h/1h reminders and optional 2-installment plan once dates and tuition are confirmed.</p>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-09" data-group="plan" data-pcat="weeks34">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-09</span><span class="chip-channel">Verified Alumni Proof</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">شهادات الخريجين المعتمدة والآمنة + كاروسيل الـ 5 خطوات و5 أسئلة</h3>
+          <h3 class="en-only">Compliance-Cleared Alumni Proof &amp; 5-Step Certification Carousels</h3>
+          <p class="desc ar-only">نشر شهادات الخريجين المعتمدة والآمنة فقط: <strong>سارة سليم</strong> (<span class="ltr">Sw8NORkN2CM</span> - شهادة طالبة عامة معتمدة)، <strong>فاطمة بوناصر - المغرب</strong> (<span class="ltr">SLzR3UbA3is</span>)، و<strong>نهى رضوان</strong> (<span class="ltr">yK6kIA7WZhI</span>)، بالتوازي مع كاروسيل الـ 5 خطوات و5 أسئلة قبل أي كورس.</p>
+          <p class="desc en-only">Cleared public student testimonials (Sara Selim Sw8NORkN2CM, Fatima Bounasser, Noha Radwan) paired with the 5-Step Path and 5 Vetting Questions carousels. Zero quarantined clips.</p>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-10" data-group="plan" data-pcat="weeks34" id="w4">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-10</span><span class="chip-channel">72h Replay · Closing Series</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">سلسلة ما بعد اللقاء اللايف وإغلاق باب التقديم للدفعة الأولى</h3>
+          <h3 class="en-only">Post-Open House Replay (72h), Syllabus Drop &amp; Cohort #1 Close</h3>
+          <p class="desc ar-only">إرسال تسجيل اللقاء اللايف لمدة 72 ساعة + فيديو الـ 12 دقيقة + ملف المنهج PDF + رسائل الواتساب الصوتية الطبيعية، ثم إغلاق التقديم في اليوم 30 والتحويل تلقائياً لقائمة انتظار الدفعة الثانية.</p>
+          <p class="desc en-only">72-hour replay email + Branded Syllabus PDF + phone voice notes + clean 72h/24h/6h closing reminders rolling into Cohort #2 Waitlist on Day 30.</p>
+          <div class="actions"></div>
+        </article>
+      </div>
+
+      <!-- PAID ADS PLAN (M1-11..M1-13) -->
+      <div class="plan-block" data-pblock="ads" id="ads">
+        <div class="plan-group-title">
+          <span class="ar-only">خطة إعلانات ميتا المحددة (الكل بوضع <span class="ltr">PAUSED</span> مع استبعاد الكويت)</span>
+          <span class="en-only">2-Geo Sniper Paid Ads Plan (ALL STAGED PAUSED, Kuwait Excluded)</span>
+          <span class="group-tag">EGP 10,000 / mo · PAUSED</span>
+        </div>
+
+        <article class="card" data-id="M1-11" data-group="creatives" data-pcat="ads">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-11</span><span class="chip-paused">PAUSED · KW EXCLUDED</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">هيكل الميزانية: حملة واحدة بمجموعتين منفصلتين (50% مصر / 50% الخليج بدون الكويت)</h3>
+          <h3 class="en-only">Budget Split: 1 Meta Lead Campaign -> 2 Geo Ad Sets (50% EG / 50% GCC ex-KW)</h3>
+          <ul class="bullet-list ar-only">
+            <li><strong>مجموعة 1 - مصر (5,000 جنيه/شهر):</strong> لغة مصرية طبيعية موجهة لصفحة اللقاء التعريفي والدليل المجاني.</li>
+            <li><strong>مجموعة 2 - الخليج بدون الكويت (5,000 جنيه/شهر - السعودية، الإمارات، قطر، البحرين، عُمان):</strong> عربية راقية لحماية مقاعد الخليج من استهلاك الميزانية في مصر.</li>
+            <li><strong><span class="ltr">Google Search</span>:</strong> مؤجّل حتى وصول الميزانية إلى 25,000 جنيه/شهر.</li>
+          </ul>
+          <ul class="bullet-list en-only">
+            <li>ABO split (EGP 5k Egypt + EGP 5k GCC ex-KW) protects international seats from Egypt CPM cannibalization. Kuwait (KW) is hard-excluded; Google Search held until budget reaches EGP 25k/mo.</li>
+          </ul>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-12" data-group="videos" data-pcat="ads">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-12</span><span class="chip-channel">70% Budget · Solo Video Ads</span><span class="chip-paused">PAUSED</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">إعلانات الفيديو المنفردة (من تصوير 9 ديسمبر و15 ديسمبر بصوت ميريت الحقيقي)</h3>
+          <h3 class="en-only">Solo Real-Voice Video Ads (Dec 9 &amp; Dec 15 Footage)</h3>
+          <p class="desc ar-only">تغطي: صراعات العميل الداخلية، لما الجلسة تقف، الذكاء الاصطناعي ومستقبل الكوتش، بعد 35 سنة اقتصاد ليه الـ <span class="ltr">EFT</span>، الحدود المهنية، وإعلان الدعوة للقاء اللايف. صفر بنفسجي وصفر ادعاءات طبية أو وعود دخل.</p>
+          <p class="desc en-only">100% real-voice solo Myrette video ads (Deep Harbor Blue + 18K Gold captions, zero purple, zero medical or income claims). All staged PAUSED.</p>
+          <div class="actions"></div>
+        </article>
+
+        <article class="card" data-id="M1-13" data-group="creatives" data-pcat="ads">
+          <div class="card-top">
+            <div class="card-badges"><span class="card-id">M1-13</span><span class="chip-channel">20% Budget · Minimalist Statics + Carousels + YT Thumbs</span><span class="chip-paused">PAUSED</span></div>
+            <span class="card-status" data-status></span>
+          </div>
+          <h3 class="ar-only">مجموعة التصميمات الثابتة المركّزة (8 إعلانات) + 3 كاروسيل + صورتا يوتيوب</h3>
+          <h3 class="en-only">Minimalist Static Performance Ads (8 Ads) + 3 Swipe Carousels + 2 YouTube Thumbnails</h3>
+          <p class="desc ar-only">8 إعلانات ثابتة بنصوص قصيرة جداً (4 إلى 5 كلمات على الصورة) بدون أزرار مرسومة وبدون أي لون بنفسجي أو تكرار للصور، موزعة على مراحل الرحلة الأربع (خطف الانتباه، الدليل العلمي +300 دراسة، الهدايا المجانية 69 صفحة و81 صفحة، واللقاء التعريفي المباشر).</p>
+          <p class="desc en-only">Luxury editorial minimalist ads (2-6 words on image, zero fake CTA buttons, zero purple) spanning all 4 funnel stages, plus 3 swipe carousels and 2 clean YouTube thumbnails. All staged PAUSED.</p>
+          <div class="actions"></div>
+        </article>
+      </div>
+
+      <!-- COLLAPSIBLE REFERENCE ARCHIVE -->
+      <details class="archive-drawer">
+        <summary>
+          <span class="ar-only">أرشيف النسخ السابقة والمواد الخام (للمرجع فقط)</span>
+          <span class="en-only">Reference Archive (Raw Source Clips &amp; Previous Versions)</span>
+        </summary>
+        <div class="archive-drawer-body">
+          <a class="btn btn-outline btn-sm" href="https://drive.google.com/drive/folders/1f6HV4iPt_2dFeKEXAKEFwV8SHAKl7O42" target="_blank" rel="noopener">
+            <span class="ar-only">مجلد المقاطع الخام (Drive)</span><span class="en-only">Raw Source Clips Folder</span>
+          </a>
+          <a class="btn btn-outline btn-sm" href="https://drive.google.com/drive/folders/1IdNgMbBZOVZbNbRgT7tbu5RFL9QNl2dQ" target="_blank" rel="noopener">
+            <span class="ar-only">أرشيف تصميمات v2 السابقة</span><span class="en-only">Archived v2 Designs</span>
+          </a>
+          <a class="btn btn-outline btn-sm" href="https://drive.google.com/drive/folders/1rbmUz4lRZX_5FFPLmDyb1YUTlXTm-i6X" target="_blank" rel="noopener">
+            <span class="ar-only">أرشيف التصميمات الأولى (v1)</span><span class="en-only">Archived v1 Designs</span>
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" onclick="openSheetLightbox('phone')">
+            <span class="ar-only">لوحة معاينة الموبايل</span><span class="en-only">Phone Feed Sheet</span>
+          </button>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- COMPACT SINGLE-ROW FLOATING PROGRESS & SYNC DOCK -->
+  <div class="bottom-dock">
+    <div class="dock-progress-track">
+      <div class="dock-progress-fill" id="dockProgressFill"></div>
+    </div>
+    <div class="bottom-inner">
+      <div class="dock-left">
+        <span class="dock-count" id="topProgress">تمت مراجعة 0 من 16</span>
+        <span class="sync-status" id="syncStatus">
+          <span class="sync-dot"></span>
+          <span class="ar-only">جاري الاتصال بالحفظ السحابي...</span>
+          <span class="en-only">Connecting to cloud sync...</span>
+        </span>
+      </div>
+      <button type="button" class="copy-wa-btn" onclick="copyWhatsAppSummary()">
+        <span class="ar-only">نسخ ملخصي لواتساب</span>
+        <span class="en-only">Copy WhatsApp Summary</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- UNIVERSAL INTERACTIVE LIGHTBOX (Storyboards, Carousels, Static Gallery) -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLightbox()" role="dialog" aria-modal="true" aria-label="Media preview">
+    <div class="lb-top">
+      <span class="lb-counter" id="lbCounter"></span>
+      <div class="lb-mode-switch" id="lbModeSwitch">
+        <button type="button" class="lb-mode-btn" id="lbModeBoard" onclick="setLightboxReelMode('storyboard')">
+          <span class="ar-only">لوحة الـ 6 لقطات</span><span class="en-only">6-Frame Board</span>
+        </button>
+        <button type="button" class="lb-mode-btn" id="lbModePoster" onclick="setLightboxReelMode('poster')">
+          <span class="ar-only">البوستر</span><span class="en-only">Poster</span>
+        </button>
+      </div>
+      <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <div class="lb-img-wrap">
+        <button type="button" class="lb-arrow prev" id="lbPrev" onclick="stepLightbox(-1)" aria-label="Previous">&#8250;</button>
+        <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+        <button type="button" class="lb-arrow next" id="lbNext" onclick="stepLightbox(1)" aria-label="Next">&#8249;</button>
+      </div>
+      <div class="lb-caption" id="lightboxCap"></div>
+      <div class="lb-sub" id="lightboxSub"></div>
+      <div class="lb-actions" id="lightboxActions"></div>
+    </div>
+  </div>
+
+  <!-- Firebase Compat SDK (Zero-Login Cloud Sync, identical schema & rules) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script>
+    (function () {
+      var DECK_SLUG = 'myrette-month1-pack';
+      var LOCAL_KEY = 'myr_month1_pack_v24_state';
+      var FIREBASE_CONFIG = {
+        apiKey: "AIzaSyBQk7osdbUb2hLoFrirVKhHadZ1mi9x_5I",
+        authDomain: "admireworks---internal-os.firebaseapp.com",
+        projectId: "admireworks---internal-os",
+        appId: "1:712573851224:web:33541df018b7f51d8b1c2d"
+      };
+
+      var GROUPS = {
+        videos: ['M1-01', 'M1-02', 'M1-04', 'M1-05', 'M1-12'],
+        creatives: ['M1-03', 'M1-06', 'M1-11', 'M1-13'],
+        plan: ['M1-07', 'M1-08', 'M1-09', 'M1-10', 'M1-14', 'M1-15', 'M1-16']
+      };
+
+      /* Declarative Studio Data (synced with final-copy-v3.json; image/Drive slots ready for V3 masters) */
+      var STUDIO_DATA = {
+        funnelMap: {
+          img: 'assets/v3/00-Full-Funnel-Activity-Flow-Map-v3.jpg',
+          driveUrl: 'https://drive.google.com/file/d/1rdFZD_2ynpUJCQwnV7u5dhWY0ZozZUz5/view',
+          titleAr: 'رحلة المتابع في الشهر الأول (4 خطوات واضحة حتى اللقاء المباشر والدفعة الأولى)',
+          titleEn: 'Month-1 Growth Journey (4 Clear Steps from First Reel to Cohort #1 Seat)',
+          stages: [
+            { num: '01', arTitle: 'أول ظهور وجذب الانتباه', enTitle: 'Scroll-Stop', arDesc: '6 ريلز منفردة لميريت + 8 إعلانات ثابتة مركّزة (4 إلى 5 كلمات).', enDesc: '6 solo Myrette Reels + 8 minimalist static ads (4-5 words).' },
+            { num: '02', arTitle: 'بناء الثقة والدليل', enTitle: 'Trust & Proof', arDesc: 'حلقات يوتيوب منفردة بفصول أنيقة + 3 كاروسيل + أكثر من 300 دراسة محكّمة.', enDesc: 'Solo YT Masterclasses + 3 swipe carousels + 300+ peer-reviewed studies.' },
+            { num: '03', arTitle: 'الهدايا المجانية والمتابعة', enTitle: 'Free Gifts & Follow-Up', arDesc: 'الدليل العربي 69 صفحة (<span class="ltr">/ar/go/manual</span>) + 5 فصول من الكتاب (<span class="ltr">/ar/go/book</span>) ومتابعة منظّمة ومحترمة.', enDesc: '69p Arabic Manual (/ar/go/manual) + 81p Book Ch 1-5 (/ar/go/book) + structured follow-up.' },
+            { num: '04', arTitle: 'اللقاء المباشر والدفعة 1', enTitle: 'Open House & Cohort 1', arDesc: 'اللقاء التعريفي المباشر (60 دقيقة على Zoom) ثم التقديم عبر <span class="ltr">/ar/apply</span>.', enDesc: 'Live 60-Min Zoom Open House leading to /ar/apply (8-15 seats).' }
+          ]
+        },
+        sheets: {
+          phone: {
+            img: 'assets/v3/00-Phone-Feed-Preview-Sheet-v3.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1G1SG7w8sFuJQKEG3fIrFf2pK6YLZ5YFK/view',
+            titleAr: 'معاينة الإعلانات الـ 8 على شاشة الموبايل الحقيقية (Instagram / Facebook Feed)',
+            titleEn: 'Real Mobile Feed Preview Sheet (8 V3 Ads on Phone)'
+          },
+          squint: {
+            img: 'assets/v3/00-Squint-200px-Sheet-v3.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1PQLCc04t_7dDSrmNr4rX9vCL6idb69Zi/view',
+            titleAr: 'اختبار وضوح الإعلانات بحجم شاشة الموبايل المصغّر (200px)',
+            titleEn: '200px Thumb-Stop Legibility Audit Sheet'
+          }
+        },
+        soloReels: [
+          {
+            id: 'SOLO-REEL-01',
+            duration: '0:54',
+            stageAr: 'المرحلة 1 · خطف الانتباه · V4.1',
+            stageEn: 'Stage 1 · Cold Scroll-Stop · V4.1',
+            titleAr: 'اللي اتلسع من الشوربة... بينفخ في الزبادي!',
+            titleEn: 'Burned by Soup, Blowing on Yogurt (Nervous System Reset)',
+            descAr: 'استوديو القاهرة المضيء + بطاقات خطوة واحدة للموبايل + مفتاح النحاس المتحرك (1010 -> 0000 RESET) · يقود إلى الدليل العربي 69 صفحة',
+            descEn: 'Sunlit Studio + single-step mobile cards + animated Brass Switch (1010 -> 0000 RESET) -> 69p Arabic Manual',
+            poster: 'assets/v41/SOLO-REEL-01-V41-poster.jpg',
+            storyboard: 'assets/v41/SOLO-REEL-01-V41-storyboard.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1OG9E85is1oRqfj8TeorxIqSOpyuBkdkN/view'
+          },
+          {
+            id: 'SOLO-REEL-02',
+            duration: '1:03',
+            stageAr: 'المرحلة 1/2 · استقطاب الكوتشز · V4.1',
+            stageEn: 'Stage 1/2 · Coach Acquisition · V4.1',
+            titleAr: 'الـ AI بيكتب الخطة... مين يفك العائق؟',
+            titleEn: 'ChatGPT Writes the Plan, Who Unlocks the Block?',
+            descAr: 'استوديو القاهرة المضيء + شاشة مقسومة + انتقال «من الخطة للتنفيذ» وترجمة مدقّقة (بـ Tool) · يقود إلى اللقاء التعريفي المباشر',
+            descEn: 'Sunlit Studio + 680px split + Plan-to-Execution cutaway & verified "بـ Tool" caption -> Live 60-Min Open House',
+            poster: 'assets/v41/SOLO-REEL-02-V41-poster.jpg',
+            storyboard: 'assets/v41/SOLO-REEL-02-V41-storyboard.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1t6tlVNqMClOS33S_7oCesJ_VOrgLzYQj/view'
+          },
+          {
+            id: 'SOLO-REEL-03',
+            duration: '1:09',
+            stageAr: 'المرحلة 1 · ألم الكوتش والأداة · V4.1',
+            stageEn: 'Stage 1 · Coach Pain & Tool · V4.1',
+            titleAr: '3 جلسات... والعميل ما اتحركش!',
+            titleEn: '3 Sessions In and the Client Has Not Moved',
+            descAr: 'استوديو القاهرة المضيء + انتقال السيرة الذاتية الموقوفة عند الإرسال + 3 خطوات فردية واضحة · يقود إلى الدليل العربي الرسمي',
+            descEn: 'Sunlit Studio + animated parked-CV cutaway + 3 mobile-first single steps -> Official Arabic Manual',
+            poster: 'assets/v41/SOLO-REEL-03-V41-poster.jpg',
+            storyboard: 'assets/v41/SOLO-REEL-03-V41-storyboard.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1RviM7LUt5am8Lo5jkxrwJQvIVVMgIgm6/view'
+          },
+          {
+            id: 'SOLO-REEL-04',
+            duration: '0:55',
+            stageAr: 'المرحلة 2 · الدليل العلمي · V4.1',
+            stageEn: 'Stage 2 · Science & Authority · V4.1',
+            titleAr: 'بعد 35 سنة في الاقتصاد... ليه الـ EFT؟',
+            titleEn: 'After 35 Years in Economics & Finance, Why EFT?',
+            descAr: 'استوديو القاهرة المضيء + مكتبة الكونجرس + انتقال مئات الدراسات ومراجعة الأقران · يقود إلى مركز الأبحاث',
+            descEn: 'Sunlit Studio + Library of Congress + Peer-Reviewed Studies architectural cutaway -> /ar/research',
+            poster: 'assets/v41/SOLO-REEL-04-V41-poster.jpg',
+            storyboard: 'assets/v41/SOLO-REEL-04-V41-storyboard.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1tsS6sf1VjCyJ6ZSwbwlO_x4mUrvtHzCC/view'
+          },
+          {
+            id: 'SOLO-REEL-05',
+            duration: '1:17',
+            stageAr: 'عضوي ومتابعة دافئة · الحدود المهنية · V4.1',
+            stageEn: 'Organic & Warm Only · Scope & Ethics · V4.1',
+            titleAr: 'فين حدود دور الكوتش؟',
+            titleEn: 'Clear Boundaries: Coaching vs EFT vs Clinical Therapy',
+            descAr: 'استوديو القاهرة المضيء + انتقال الخط الفاصل للممارسة المهنية (مخصص للنشر العضوي والمتابعة الدافئة فقط) · يقود إلى منهج الاعتماد',
+            descEn: 'Sunlit Studio + Scope-Focus architectural boundary cutaway (Organic & Warm Retargeting Only) -> /ar/certification',
+            poster: 'assets/v41/SOLO-REEL-05-V41-poster.jpg',
+            storyboard: 'assets/v41/SOLO-REEL-05-V41-storyboard.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1FijyE-C5a4DVGozd8yWeuNQ2enjeo1gr/view'
+          },
+          {
+            id: 'SOLO-REEL-06',
+            duration: '0:52',
+            stageAr: 'المرحلة 1/3 · التنفيذيين والخليج · V4.1',
+            stageEn: 'Stage 1/3 · GCC & Executives · V4.1',
+            titleAr: 'قبل ما تتكلم قدّام الناس، بتعمل إيه؟',
+            titleEn: 'Before Speaking in Public: Peak Performance Prep',
+            descAr: 'استوديو القاهرة المضيء + انتقال القوس الذهبي للتركيز قبل البداية · يقود إلى تحميل 5 فصول مجاناً من «راحتك في إيدك»',
+            descEn: 'Sunlit Studio + Golden Arch focal preparation cutaway -> 81p Book Ch 1-5 Free Gift',
+            poster: 'assets/v41/SOLO-REEL-06-V41-poster.jpg',
+            storyboard: 'assets/v41/SOLO-REEL-06-V41-storyboard.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1YlHxkRNwxB0gqDKNovUOlNYMldKwPyvQ/view'
+          }
+        ],
+        ytPilot: {
+          id: 'YT-PILOT-16x9',
+          duration: '1:03',
+          tagAr: 'نموذج قالب يوتيوب المنفرد 16:9 (بدون فؤاد)',
+          tagEn: '16:9 Solo Masterclass Template Pilot (Zero Host)',
+          titleAr: 'نموذج حلقات «لما الجلسة تقف» بفواصل الأسئلة المؤسسية وميريت وحدها',
+          titleEn: 'YT-EP1 Solo Masterclass Pilot (Branded Chapter Cards + Solo Myrette)',
+          descAr: 'مقدمة بالهوية ثم بطاقة سؤال الفصل 01 ثم إجابة أستاذة ميريت منفردة، ثم بطاقة الفصل 02 وشاشة ختام للدليل العربي 69 صفحة.',
+          descEn: 'Branded Intro, Chapter 01 Question Card, Solo Myrette Answer, Chapter 02 Card, and 69-page Official Manual End Screen.',
+          poster: 'assets/v3/YT-EP1-Solo-Template-poster.jpg',
+          storyboard: 'assets/v3/YT-EP1-Solo-Template-storyboard.jpg',
+          driveUrl: 'https://drive.google.com/file/d/1Cm3ng50zETHOKBL6aHTgLjt3WE_daZwM/view'
+        },
+        ytEpisodes: [
+          {
+            id: 'YT-EP1',
+            duration: '48:20',
+            stageAr: 'الحلقة 1 · Take 1',
+            stageEn: 'Episode 1 · Take 1',
+            titleAr: 'الحلقة 1: فاهم... بس واقف!',
+            titleEn: 'Episode 1: Understands the Plan, Still Stuck',
+            descAr: 'لما الجلسة تقف: ليه العميل الفاهم ما بيتحركش؟ (صورة حقيقية 100% لأستاذة ميريت + رابط الحلقة الكاملة).',
+            descEn: 'Crisp 3-word mobile thumbnail (100% real Myrette portrait) + full 48:20 studio master.',
+            img: 'assets/v3/YT-EP1-v3-1280x720.jpg',
+            videoUrl: 'https://drive.google.com/file/d/1zKEqfHP2TV8Q2f5ijwfoBeudapY7W7NX/view',
+            thumbUrl: 'https://drive.google.com/file/d/1fLdb3QaNYj1T3l2AYOgWuWu0FPRwVkTe/view'
+          },
+          {
+            id: 'YT-EP2',
+            duration: '48:59',
+            stageAr: 'الحلقة 2 · Take 2 النظيفة',
+            stageEn: 'Episode 2 · Clean Take 2',
+            titleAr: 'الحلقة 2: اقتصاد وبنوك... ليه EFT؟',
+            titleEn: 'Episode 2: After 35 Years in Economics & Banking, Why EFT?',
+            descAr: 'بعد 35 سنة في الاقتصاد والبنوك: ليه اخترت الـ EFT؟ تستبدل فيديو القصة القديم (Take 3 والمقطع الحساس معزولان تماماً).',
+            descEn: 'Fresh 4-word thumbnail with distinct real DSLR portrait. Retires legacy Founder Story (Take 3 & sensitive clip excluded).',
+            img: 'assets/v3/YT-EP2-v3-1280x720.jpg',
+            videoUrl: 'https://drive.google.com/file/d/16PPzZUyOTiQnHP5BGcy_sFh9W5CLxjXc/view',
+            thumbUrl: 'https://drive.google.com/file/d/1gVSBg3ax161cLQ91zW5GmT-s5QWfJcj-/view'
+          }
+        ],
+        staticAds: [
+          {
+            id: 'AD-M1-01',
+            stageAr: 'المرحلة 1 · خطف الانتباه',
+            stageEn: 'Stage 1 · Cold Scroll-Stop',
+            titleAr: 'عميلك فاهم... بس واقف؟',
+            titleEn: 'Your Client Gets It, Yet Stays Stuck',
+            destAr: 'الدليل العربي الرسمي للـ EFT (69 صفحة مجاناً)',
+            destPath: '/ar/go/manual',
+            img: 'assets/v3/AD-M1-01-stuck-chat-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/16l3U2oXacprjg9qhO-iV-yCDVJOFtFnC/view',
+            headline: 'ليه العميل الفاهم بيقف قبل التنفيذ؟ (دليل 69 صفحة)',
+            cta: 'معرفة المزيد',
+            primaryText: '«فاهمة الخطة كويس... بس مش قادرة أتحرك.»\n\nالجملة دي بيسمعها كوتشز كتير.\nالعميل ذكي ومقتنع بكل خطوة.\nلكن وقت التنفيذ، بيقف.\n\nساعتها الكلام وصل لآخره.\nالفرامل ماسكها توتر متخزّن في الجهاز العصبي.\n\nأكاديمية ميريت جهّزت دليل عملي بالعربي.\n69 صفحة مجاناً.\nتشرح إزاي الـ EFT بيفك التوتر ده.\nعشان عميلك يتحرك لقدّام.'
+          },
+          {
+            id: 'AD-M1-02',
+            stageAr: 'المرحلة 1 · خطف الانتباه',
+            stageEn: 'Stage 1 · Cold Scroll-Stop',
+            titleAr: 'ليه الخطة بتقف هنا؟',
+            titleEn: 'Why Does the Plan Stall Right Here?',
+            destAr: 'الدليل العربي الرسمي (69 صفحة مجاناً)',
+            destPath: '/ar/go/manual',
+            img: 'assets/v3/AD-M1-02-desk-highlight-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/10azdckKrm1SZiwLznkrce_5rwZSlSokg/view',
+            headline: 'الخطة مكتوبة... بس الصفحة فاضية! (دليل مجاني)',
+            cta: 'معرفة المزيد',
+            primaryText: 'الأسبوع الأول: خطة واضحة وحماس عالي.\nالأسبوع التاني: أول خطوتين خلصوا.\n\nالأسبوع التالت؟\nالورقة فاضية. والمكالمات بتتأجل.\n\nكتير بيفتكروا المشكلة في الالتزام.\nلكن العقل الواعي موافق تماماً.\nالجهاز العصبي بس لسه شايف الخطوة كتهديد.\n\nفي الدليل العربي الرسمي للـ EFT (69 صفحة مجاناً).\nهتشوف أول خطوة عملية تفك العائق ده.\nعشان خطة الكوتشينج ترجع تتحرك لقدّام.'
+          },
+          {
+            id: 'AD-M1-03',
+            stageAr: 'المرحلة 1 · خطف الانتباه',
+            stageEn: 'Stage 1 · Cold Scroll-Stop',
+            titleAr: 'التوتر له زرار إيقاف.',
+            titleEn: 'Stress Has an Off-Switch.',
+            destAr: '5 فصول مجاناً من كتاب «راحتك في إيدك»',
+            destPath: '/ar/go/book',
+            img: 'assets/v3/AD-M1-03-brass-switch-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/10NXw03v1roO3L2A44JKN-jRdXBiY1fqW/view',
+            headline: '5 فصول مجاناً من كتاب «راحتك في إيدك» (81 صفحة)',
+            cta: 'معرفة المزيد',
+            primaryText: 'زرار النور ما بيحتاجش تقتنع بيه عشان ينوّر.\nدوسة واحدة صح، والكهربا بتشتغل.\n\nالتوتر وقت الضغط شغّال بنفس المنطق.\nالنصايح لوحدها ما بتطفيش إنذار الجسم.\n\nتقنية الـ EFT خطوات عملية واضحة.\nبتشتغل مع العقل والجسم مع بعض.\nمن غير شعارات ولا تعقيد.\n\nحمّل 5 فصول مجاناً من كتاب «راحتك في إيدك».\n81 صفحة بقلم ميريت السكري.\nوجرّب الخطوات العملية بنفسك.'
+          },
+          {
+            id: 'AD-M1-04',
+            stageAr: 'المرحلة 2 · الثقة والعلم',
+            stageEn: 'Stage 2 · Trust & Science',
+            titleAr: '+300 دراسة علمية محكّمة',
+            titleEn: '300+ Peer-Reviewed Studies',
+            destAr: 'مركز الأبحاث العلمية في الأكاديمية',
+            destPath: '/ar/research',
+            img: 'assets/v3/AD-M1-04-science-300-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1U54R9nG332BgX7GQc6d1yGW5QBZXjke-/view',
+            headline: 'أكتر من 300 دراسة علمية محكّمة عن الـ EFT',
+            cta: 'معرفة المزيد',
+            primaryText: 'أكتر من 300 دراسة علمية محكّمة.\nمنهم 103 تجربة مضبوطة منشورة دولياً.\n\nده الرقم اللي بيغيّر رأي أي متشكك في الـ EFT.\nالموضوع مش كلام سوشيال ميديا.\nدي منهجية بتقيس أثر الربت على استجابة التوتر.\n\nوبمعايير دولية تشرف عليها منظمة EFT International.\n\nادخل مركز الأبحاث في أكاديمية ميريت بالعربي.\nاقرأ الملخصات والأوراق العلمية بنفسك.\nوبعدها كوّن رأيك على أساس.'
+          },
+          {
+            id: 'AD-M1-05',
+            stageAr: 'المرحلة 2 · الثقة والعلم',
+            stageEn: 'Stage 2 · Trust & Proof',
+            titleAr: 'العميل جاهز. شيل العائق.',
+            titleEn: 'The Client Is Ready. Remove the Block.',
+            destAr: '5 فصول مجاناً من «راحتك في إيدك»',
+            destPath: '/ar/go/book',
+            img: 'assets/v3/AD-M1-05-marble-obstacle-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/11eqQpZM8n7yxxKjrWP5cDJMOVgjnZS8D/view',
+            headline: '«شيلت بس الزيادات» - 5 فصول مجاناً للكوتشز',
+            cta: 'معرفة المزيد',
+            primaryText: 'سألوا مايكل أنجلو: إزاي نحتّ التمثال من حجر رخام؟\nردّ بجملة واحدة.\n\n«التمثال كان موجود جوه. شيلت بس الزيادات.»\n\nفي جلسة الكوتشينج نفس الحكاية بالظبط.\nالعميل عنده الخبرة والقدرة.\nاللي موقفه هو عائق داخلي وتوتر قديم.\n\nاقرأ 5 فصول مجاناً من كتاب «راحتك في إيدك».\n81 صفحة بقلم ميريت السكري.\nواعرف إزاي تشيل العائق عشان الخطة تتحرك لقدّام.'
+          },
+          {
+            id: 'AD-M1-06',
+            stageAr: 'المرحلة 3 · الهدايا المجانية',
+            stageEn: 'Stage 3 · Free Gift Capture',
+            titleAr: 'دليل الـ EFT العربي · 69 صفحة مجاناً',
+            titleEn: 'Official Arabic EFT Manual · 69 Free Pages',
+            destAr: 'تحميل الدليل العربي الرسمي للـ EFT',
+            destPath: '/ar/go/manual',
+            img: 'assets/v3/AD-M1-06-official-manual-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1HEsxQjU5bwP_1sK_yfh7kjNdtApO9msc/view',
+            headline: 'حمّل الدليل العربي الرسمي للـ EFT (69 صفحة مجاناً)',
+            cta: 'معرفة المزيد',
+            primaryText: 'بدل فيديوهات متفرقة من غير بداية ولا نهاية.\n\nده المرجع العربي الرسمي لمنظمة EFT International.\n69 صفحة مجاناً.\n\nجوه الدليل هتلاقي:\n- صياغة الجملة التأسيسية صح من أول مرة.\n- مقياس التوتر (SUDS) من 0 لـ 10.\n- خطوات الربت الـ 4 والحدود المهنية الواضحة.\n\nنزّل نسختك المجانية من أكاديمية ميريت دلوقتي.\nوخلّي معاك مرجع عملي تبدأ بيه صح.'
+          },
+          {
+            id: 'AD-M1-07',
+            stageAr: 'المرحلة 2 · مكانة المؤسِّسة',
+            stageEn: 'Stage 2 · Founder Authority',
+            titleAr: '«التحفيز المؤقت ما بيفكش العقدة.»',
+            titleEn: 'Temporary Motivation Never Unlocks the Root Block.',
+            destAr: 'اللقاء التعريفي المباشر (35 سنة اقتصاد ومنهج دولي)',
+            destPath: '/ar/go/workshop',
+            img: 'assets/v3/AD-M1-07-economist-quote-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/17cWJjB4x0aDUPBWVVMGa3kXGYKpGsEfY/view',
+            headline: '35 سنة اقتصاد... ليه اختارت ميريت السكري الـ EFT؟',
+            cta: 'معرفة المزيد',
+            primaryText: '35 سنة شغل في الاقتصاد، والبنوك، والاستشارات المالية.\nمع البنك الدولي، والبورصة المصرية، والـ USAID.\n\nالعقلية دي ما بتقتنعش بكلام حماسي ولا شعارات.\nاللي يفرق معاها هو الدليل والنتيجة على الأرض.\n\nميريت السكري مدربة ومُشرفة معتمدة دولياً (EFT Master Trainer & Mentor).\nمُدرجة رسمياً لدى EFT International بالعربي والإنجليزي.\n\nاحجز مكانك المجاني في اللقاء التعريفي المباشر (60 دقيقة).\nواسمع المنهج بعقلية عملية واضحة.'
+          },
+          {
+            id: 'AD-M1-08',
+            stageAr: 'المرحلة 4 · اللقاء والدفعة 1',
+            stageEn: 'Stage 4 · Live Open House',
+            titleAr: 'اسأل بنفسك قبل القرار. (لقاء مباشر · 60 دقيقة)',
+            titleEn: 'Ask Live Before You Decide (60-Min Zoom Open House)',
+            destAr: 'حجز مقعد اللقاء التعريفي للدفعة الأولى',
+            destPath: '/ar/go/workshop',
+            img: 'assets/v3/AD-M1-08-open-house-v3-4x5.jpg',
+            driveUrl: 'https://drive.google.com/file/d/1AOQXU3Scy9cYOqildF9BCN5HR4KChuYY/view',
+            headline: 'اسأل ميريت السكري مباشرةً قبل قرار الاعتماد (60 دقيقة)',
+            cta: 'معرفة المزيد',
+            primaryText: 'نزّلت الدليل أو شفت فيديوهات ميريت؟\nولسه عندك أسئلة قبل خطوة الاعتماد الدولي؟\n\nاللقاء ده معمول علشانك.\n60 دقيقة أونلاين مباشرة على Zoom مع ميريت السكري.\n\nهنوضحلك فيها على المكشوف:\n- إزاي مسار إعداد ممارس EFT (المستوى 1 و 2 معاً) بيشتغل فعلياً.\n- إزاي تضيف الأداة دي لشغلك ككوتش من غير تعارض.\n- وهل الدفعة الجاية مناسبة لوقتك وهدفك دلوقتي ولا لأ.\n\nاحجز مقعدك المجاني واسأل كل اللي في بالك مباشرة.'
+          }
+        ],
+        carousels: [
+          {
+            id: 'CAR-01',
+            stageAr: 'كاروسيل 1 · الوعي بالمشكلة',
+            stageEn: 'Carousel 1 · Problem Insight',
+            titleAr: 'لما الجلسة تقف: المشكلة فين؟',
+            titleEn: 'When the Session Stalls: Where Is the Brake?',
+            descAr: '5 شرائح مركّزة بنمط المجلة تقود مباشرة للدليل العربي 69 صفحة.',
+            descEn: '5 magazine-clean slides leading directly to the 69-page Official Manual.',
+            driveUrl: 'https://drive.google.com/file/d/11bCyOMqei5GTuCqTcLha8Q92ziPgcsSB/view',
+            headline: 'ليه الكلام لوحده ما بيحرّكش الجلسة الواقفة؟ (دليل 69 صفحة)',
+            cta: 'معرفة المزيد',
+            primaryText: 'كل كوتش عدّى باللحظة دي.\nالعميل فاهم كل خطوة، وموافق على الخطة.\nلكن الأسبوع الجاي يرجع واقف في نفس النقطة.\n\nقلّب الشرائح عشان تشوف ليه ده بيحصل.\nوإزاي الـ EFT بيفك الفرامل عشان عميلك يتحرك لقدّام.\n\nوحمّل الدليل العربي الرسمي (69 صفحة مجاناً) من اللينك.',
+            slides: ['assets/v3/CAR-01-S01.jpg', 'assets/v3/CAR-01-S02.jpg', 'assets/v3/CAR-01-S03.jpg', 'assets/v3/CAR-01-S04.jpg', 'assets/v3/CAR-01-S05.jpg']
+          },
+          {
+            id: 'CAR-02',
+            stageAr: 'كاروسيل 2 · مسار الاعتماد',
+            stageEn: 'Carousel 2 · Certification Path',
+            titleAr: '5 خطوات لاعتماد EFT الدولي بالعربي',
+            titleEn: '5 Steps to Arabic EFT International Certification',
+            descAr: 'مسار واحد متكامل (المستوى 1 و 2 معاً) شامل الامتحان الشفوي بالعربي.',
+            descEn: 'Unified L1 + L2 Arabic certification track incl. Oral Exam.',
+            driveUrl: 'https://drive.google.com/file/d/1Dm-30oe-ZDZmapefFWjb-aSpV58UnMWA/view',
+            headline: 'مسار اعتماد EFT International بالكامل بالعربي (5 خطوات)',
+            cta: 'معرفة المزيد',
+            primaryText: 'عايز تضيف اعتماد دولي حقيقي لشغلك ككوتش؟\nمن غير مناهج مترجمة ولا سكة مش واضحة.\n\nمسار إعداد ممارس EFT يجمع المستوى 1 و 2 معاً.\nكل خطوة بالعربي.\nلحد الامتحان الشفوي والإدراج لدى EFT International.\n\nقلّب الـ 5 خطوات.\nواحجز مقعدك المجاني في اللقاء التعريفي المباشر.',
+            slides: ['assets/v3/CAR-02-S01.jpg', 'assets/v3/CAR-02-S02.jpg', 'assets/v3/CAR-02-S03.jpg', 'assets/v3/CAR-02-S04.jpg', 'assets/v3/CAR-02-S05.jpg']
+          },
+          {
+            id: 'CAR-03',
+            stageAr: 'كاروسيل 3 · معايير الاختيار',
+            stageEn: 'Carousel 3 · Vetting Standards',
+            titleAr: '5 أسئلة قبل أي كورس EFT',
+            titleEn: '5 Vetting Questions Before Any EFT Course',
+            descAr: 'قائمة فحص مهنية تبرز معايير الأكاديمية وتقود للدليل الرسمي.',
+            descEn: 'Institutional vetting checklist leading to the Official Manual.',
+            driveUrl: 'https://drive.google.com/file/d/1NnaeMo0aEETKWRIgf_3QPayqIPt8e1PY/view',
+            headline: '5 أسئلة تحمي وقتك وفلوسك قبل أي كورس EFT',
+            cta: 'معرفة المزيد',
+            primaryText: 'مش كل شهادة EFT زي التانية.\nكتير بيدفعوا في ويك إند سريع.\nويقفوا يوم الاثنين قدام أول عميل حقيقي.\n\nقبل ما تسجّل في أي تدريب.\nاسأل الـ 5 أسئلة دول الأول.\n\nوخلّي معاك الدليل العربي الرسمي (69 صفحة مجاناً).\nكمرجع واضح للمعايير الدولية.',
+            slides: ['assets/v3/CAR-03-S01.jpg', 'assets/v3/CAR-03-S02.jpg', 'assets/v3/CAR-03-S03.jpg', 'assets/v3/CAR-03-S04.jpg', 'assets/v3/CAR-03-S05.jpg']
+          }
+        ]
+      };
+
+      var state = { lang: 'ar', reviewer: 'ميريت', decisions: {}, comments: {}, activeTab: 'overview', cFilter: 'all', pFilter: 'all' };
+      var db = null;
+
+      /* Lightbox controller state */
+      var lbState = { mode: 'single', items: [], idx: 0, reelView: 'storyboard' };
+
+      try {
+        var saved = JSON.parse(localStorage.getItem(LOCAL_KEY) || '{}');
+        if (saved.reviewer) state.reviewer = saved.reviewer;
+        if (saved.decisions) state.decisions = saved.decisions;
+        if (saved.comments) state.comments = saved.comments;
+      } catch (e) {}
+
+      function persistLocal() {
+        try {
+          localStorage.setItem(LOCAL_KEY, JSON.stringify({
+            reviewer: state.reviewer,
+            decisions: state.decisions,
+            comments: state.comments
+          }));
+        } catch (e) {}
+      }
+
+      function toast(msg) {
+        var el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toast._t);
+        toast._t = setTimeout(function () { el.classList.remove('show'); }, 2400);
+      }
+
+      function setSyncStatus(ok, textAr, textEn) {
+        var el = document.getElementById('syncStatus');
+        el.className = 'sync-status' + (ok ? ' ok' : '');
+        el.innerHTML = '<span class="sync-dot"></span><span class="ar-only">' + textAr + '</span><span class="en-only">' + textEn + '</span>';
+      }
+
+      function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      function formatPrimaryText(txt) {
+        return escapeHtml(txt).replace(/\n\n/g, '<br><br>').replace(/\n/g, '<br>');
+      }
+
+      function renderFunnelMap() {
+        var fm = STUDIO_DATA.funnelMap;
+        var el = document.getElementById('funnelMapContainer');
+        el.innerHTML =
+          '<div class="gallery-feature-bar">' +
+            '<h3 class="ar-only">' + escapeHtml(fm.titleAr) + '</h3>' +
+            '<h3 class="en-only">' + escapeHtml(fm.titleEn) + '</h3>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+              '<button type="button" class="btn btn-outline btn-sm" onclick="openSingleLightbox(\'' + fm.img + '\', \'' + escapeHtml(fm.titleAr) + '\', \'' + escapeHtml(fm.titleEn) + '\', \'' + fm.driveUrl + '\')">' +
+                '<span class="ar-only">تكبير الخريطة</span><span class="en-only">Zoom Full Map</span>' +
+              '</button>' +
+              '<a class="btn btn-outline btn-sm" href="' + fm.driveUrl + '" target="_blank" rel="noopener">' +
+                '<span class="ar-only">تحميل <span class="ltr">PNG</span></span><span class="en-only">Full PNG (Drive)</span>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+          '<div class="clean-frame ratio-16x9" onclick="openSingleLightbox(\'' + fm.img + '\', \'' + escapeHtml(fm.titleAr) + '\', \'' + escapeHtml(fm.titleEn) + '\', \'' + fm.driveUrl + '\')">' +
+            '<img src="' + fm.img + '" alt="' + escapeHtml(fm.titleEn) + '" loading="eager">' +
+            '<span class="hover-hint"><span class="ar-only">اضغطي للتكبير</span><span class="en-only">Tap to Zoom</span></span>' +
+          '</div>' +
+          '<div class="funnel-strip">' +
+            fm.stages.map(function (st) {
+              return '<div class="funnel-step">' +
+                '<strong><span class="ltr">' + st.num + '</span> · <span class="ar-only">' + st.arTitle + '</span><span class="en-only">' + st.enTitle + '</span></strong>' +
+                '<span class="ar-only">' + st.arDesc + '</span>' +
+                '<span class="en-only">' + st.enDesc + '</span>' +
+              '</div>';
+            }).join('') +
+          '</div>';
+      }
+
+      function renderVideos() {
+        var grid = document.getElementById('soloReelsGrid');
+        grid.innerHTML = STUDIO_DATA.soloReels.map(function (r, idx) {
+          return '<div class="art-card">' +
+            '<div class="art-top">' +
+              '<span class="stage-pill"><span class="ar-only">' + escapeHtml(r.stageAr) + '</span><span class="en-only">' + escapeHtml(r.stageEn) + '</span></span>' +
+              '<span class="dur-pill"><span class="ltr">' + escapeHtml(r.duration) + '</span></span>' +
+            '</div>' +
+            '<div class="clean-frame ratio-9x16" onclick="openReelLightbox(' + idx + ', \'storyboard\')">' +
+              '<img src="' + r.poster + '" alt="' + escapeHtml(r.titleEn) + '" loading="lazy">' +
+              '<span class="hover-hint"><span class="ar-only">عرض لوحة الـ 6 لقطات</span><span class="en-only">Inspect 6-Frame Board</span></span>' +
+            '</div>' +
+            '<div class="art-body">' +
+              '<h4 class="ar-only">' + escapeHtml(r.titleAr) + '</h4>' +
+              '<h4 class="en-only">' + escapeHtml(r.titleEn) + '</h4>' +
+              '<p class="art-meta ar-only">' + escapeHtml(r.descAr) + '</p>' +
+              '<p class="art-meta en-only">' + escapeHtml(r.descEn) + '</p>' +
+              '<div class="art-foot">' +
+                '<a class="btn btn-primary btn-sm" href="' + r.driveUrl + '" target="_blank" rel="noopener">' +
+                  '<span class="ar-only">▶ مشاهدة الريل (<span class="ltr">1080p</span>)</span>' +
+                  '<span class="en-only">▶ Watch 1080p Reel</span>' +
+                '</a>' +
+                '<button type="button" class="btn btn-outline btn-sm" onclick="openReelLightbox(' + idx + ', \'storyboard\')">' +
+                  '<span class="ar-only">6 لقطات</span><span class="en-only">6-Frame Board</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        var p = STUDIO_DATA.ytPilot;
+        document.getElementById('ytPilotContainer').innerHTML =
+          '<div class="yt-pilot-card">' +
+            '<div class="clean-frame ratio-16x9" onclick="openReelLightbox(' + STUDIO_DATA.soloReels.length + ', \'storyboard\')">' +
+              '<img src="' + p.poster + '" alt="' + escapeHtml(p.titleEn) + '" loading="lazy">' +
+              '<span class="hover-hint"><span class="ar-only">عرض لوحة الـ 6 لقطات</span><span class="en-only">Inspect 6-Frame Board</span></span>' +
+            '</div>' +
+            '<div class="yt-pilot-body">' +
+              '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
+                '<span class="stage-pill"><span class="ar-only">' + escapeHtml(p.tagAr) + '</span><span class="en-only">' + escapeHtml(p.tagEn) + '</span></span>' +
+                '<span class="dur-pill"><span class="ltr">' + escapeHtml(p.duration) + '</span></span>' +
+              '</div>' +
+              '<h3 class="ar-only">' + escapeHtml(p.titleAr) + '</h3>' +
+              '<h3 class="en-only">' + escapeHtml(p.titleEn) + '</h3>' +
+              '<p class="art-meta ar-only">' + escapeHtml(p.descAr) + '</p>' +
+              '<p class="art-meta en-only">' + escapeHtml(p.descEn) + '</p>' +
+              '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;">' +
+                '<a class="btn btn-primary btn-sm" href="' + p.driveUrl + '" target="_blank" rel="noopener">' +
+                  '<span class="ar-only">▶ مشاهدة نموذج القالب (<span class="ltr">1080p</span>)</span>' +
+                  '<span class="en-only">▶ Watch Template Pilot</span>' +
+                '</a>' +
+                '<button type="button" class="btn btn-outline btn-sm" onclick="openReelLightbox(' + STUDIO_DATA.soloReels.length + ', \'storyboard\')">' +
+                  '<span class="ar-only">لوحة الـ 6 لقطات</span><span class="en-only">6-Frame Storyboard</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+
+        document.getElementById('ytThumbsGrid').innerHTML = STUDIO_DATA.ytEpisodes.map(function (ep) {
+          return '<div class="art-card">' +
+            '<div class="art-top">' +
+              '<span class="stage-pill"><span class="ar-only">' + escapeHtml(ep.stageAr) + '</span><span class="en-only">' + escapeHtml(ep.stageEn) + '</span></span>' +
+              '<span class="dur-pill"><span class="ltr">' + escapeHtml(ep.duration) + '</span></span>' +
+            '</div>' +
+            '<div class="clean-frame ratio-16x9" onclick="openSingleLightbox(\'' + ep.img + '\', \'' + escapeHtml(ep.titleAr) + '\', \'' + escapeHtml(ep.titleEn) + '\', \'' + ep.thumbUrl + '\')">' +
+              '<img src="' + ep.img + '" alt="' + escapeHtml(ep.titleEn) + '" loading="lazy">' +
+              '<span class="hover-hint"><span class="ar-only">تكبير الصورة</span><span class="en-only">Zoom Thumbnail</span></span>' +
+            '</div>' +
+            '<div class="art-body">' +
+              '<h4 class="ar-only">' + escapeHtml(ep.titleAr) + '</h4>' +
+              '<h4 class="en-only">' + escapeHtml(ep.titleEn) + '</h4>' +
+              '<p class="art-meta ar-only">' + escapeHtml(ep.descAr) + '</p>' +
+              '<p class="art-meta en-only">' + escapeHtml(ep.descEn) + '</p>' +
+              '<div class="art-foot">' +
+                '<a class="btn btn-primary btn-sm" href="' + ep.videoUrl + '" target="_blank" rel="noopener">' +
+                  '<span class="ar-only">▶ الحلقة الكاملة</span><span class="en-only">▶ Full Episode</span>' +
+                '</a>' +
+                '<a class="btn btn-outline btn-sm" href="' + ep.thumbUrl + '" target="_blank" rel="noopener">' +
+                  '<span class="ar-only">صورة الغلاف <span class="ltr">PNG</span></span><span class="en-only">Thumb PNG</span>' +
+                '</a>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      function renderCreatives() {
+        document.getElementById('staticsCountAr').textContent = String(STUDIO_DATA.staticAds.length);
+        document.getElementById('staticsCountEn').textContent = String(STUDIO_DATA.staticAds.length);
+
+        document.getElementById('staticsGrid').innerHTML = STUDIO_DATA.staticAds.map(function (ad, idx) {
+          return '<div class="art-card">' +
+            '<div class="art-top">' +
+              '<span class="stage-pill"><span class="ar-only">' + escapeHtml(ad.stageAr) + '</span><span class="en-only">' + escapeHtml(ad.stageEn) + '</span></span>' +
+              '<span class="pill-paused"><span class="ltr">PAUSED</span></span>' +
+            '</div>' +
+            '<div class="clean-frame ratio-4x5" onclick="openStaticLightbox(' + idx + ')">' +
+              '<img src="' + ad.img + '" alt="' + escapeHtml(ad.titleEn) + '" loading="lazy">' +
+              '<span class="hover-hint"><span class="ar-only">معاينة بالحجم الكامل</span><span class="en-only">Inspect Full Size</span></span>' +
+            '</div>' +
+            '<div class="art-body">' +
+              '<h4 class="ar-only">' + escapeHtml(ad.titleAr) + '</h4>' +
+              '<h4 class="en-only">' + escapeHtml(ad.titleEn) + '</h4>' +
+              '<p class="art-meta">' + escapeHtml(ad.destAr) + ' · <span class="ltr">' + escapeHtml(ad.destPath) + '</span></p>' +
+              '<details class="copy-drawer">' +
+                '<summary><span class="ar-only">قراءة نص إعلان ميتا المصاحب</span><span class="en-only">Read Meta Primary Text</span></summary>' +
+                '<div class="copy-drawer-body" dir="rtl">' +
+                  '<p>' + formatPrimaryText(ad.primaryText) + '</p>' +
+                  '<div class="copy-meta-line"><strong>العنوان:</strong> ' + escapeHtml(ad.headline) + ' · <strong>الزر:</strong> ' + escapeHtml(ad.cta) + ' · <strong>الاستهداف:</strong> مصر والخليج بدون الكويت (<span class="ltr">ex-KW</span>)</div>' +
+                '</div>' +
+              '</details>' +
+              '<div class="art-foot">' +
+                '<button type="button" class="btn btn-outline btn-sm" onclick="openStaticLightbox(' + idx + ')">' +
+                  '<span class="ar-only">تكبير التصميم</span><span class="en-only">Zoom Art</span>' +
+                '</button>' +
+                '<a class="btn btn-outline btn-sm" href="' + ad.driveUrl + '" target="_blank" rel="noopener">' +
+                  '<span class="ar-only">ملف <span class="ltr">PNG</span></span><span class="en-only">PNG (Drive)</span>' +
+                '</a>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        document.getElementById('carouselsGrid').innerHTML = STUDIO_DATA.carousels.map(function (c, cIdx) {
+          var dots = c.slides.map(function (_s, i) {
+            return '<button type="button" class="car-dot' + (i === 0 ? ' active' : '') + '" aria-label="Slide ' + (i + 1) + '" onclick="setCarSlide(\'' + c.id + '\',' + i + ')"></button>';
+          }).join('');
+          return '<div class="art-card" data-carousel="' + c.id + '" data-cidx="' + cIdx + '" data-idx="0">' +
+            '<div class="art-top">' +
+              '<span class="stage-pill"><span class="ar-only">' + escapeHtml(c.stageAr) + '</span><span class="en-only">' + escapeHtml(c.stageEn) + '</span></span>' +
+              '<span class="car-counter-label" data-car-counter><span class="ar-only">شريحة 1 من ' + c.slides.length + '</span><span class="en-only">Slide 1 of ' + c.slides.length + '</span></span>' +
+            '</div>' +
+            '<div class="clean-frame ratio-4x5 car-stage" data-car-stage="' + c.id + '" onclick="openCarouselLightbox(\'' + c.id + '\')">' +
+              '<img src="' + c.slides[0] + '" alt="' + escapeHtml(c.titleEn) + '" loading="lazy" data-car-img>' +
+              '<span class="hover-hint"><span class="ar-only">عرض وتقليب بملء الشاشة</span><span class="en-only">Full Screen Swipe</span></span>' +
+            '</div>' +
+            '<div class="car-controls">' +
+              '<button type="button" class="car-nav-btn" onclick="stepCarSlide(\'' + c.id + '\', -1)"><span class="ar-only">السابق</span><span class="en-only">Prev</span></button>' +
+              '<div class="car-center"><div class="car-dots" data-car-dots>' + dots + '</div></div>' +
+              '<button type="button" class="car-nav-btn" onclick="stepCarSlide(\'' + c.id + '\', 1)"><span class="ar-only">التالي</span><span class="en-only">Next</span></button>' +
+            '</div>' +
+            '<div class="art-body">' +
+              '<h4 class="ar-only">' + escapeHtml(c.titleAr) + '</h4>' +
+              '<h4 class="en-only">' + escapeHtml(c.titleEn) + '</h4>' +
+              '<p class="art-meta ar-only">' + escapeHtml(c.descAr) + '</p>' +
+              '<p class="art-meta en-only">' + escapeHtml(c.descEn) + '</p>' +
+              '<details class="copy-drawer">' +
+                '<summary><span class="ar-only">قراءة نص الكاروسيل المصاحب</span><span class="en-only">Read Carousel Meta Copy</span></summary>' +
+                '<div class="copy-drawer-body" dir="rtl">' +
+                  '<p>' + formatPrimaryText(c.primaryText) + '</p>' +
+                  '<div class="copy-meta-line"><strong>العنوان:</strong> ' + escapeHtml(c.headline) + ' · <strong>الزر:</strong> ' + escapeHtml(c.cta) + ' · <strong>الاستهداف:</strong> مصر والخليج بدون الكويت (<span class="ltr">ex-KW</span>)</div>' +
+                '</div>' +
+              '</details>' +
+              '<div class="art-foot">' +
+                '<button type="button" class="btn btn-primary btn-sm" onclick="openCarouselLightbox(\'' + c.id + '\')">' +
+                  '<span class="ar-only">عرض بالحجم الكامل</span><span class="en-only">Full Screen</span>' +
+                '</button>' +
+                '<a class="btn btn-outline btn-sm" href="' + c.driveUrl + '" target="_blank" rel="noopener">' +
+                  '<span class="ar-only">ملف <span class="ltr">PNG</span></span><span class="en-only">PNG (Drive)</span>' +
+                '</a>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+
+        /* Attach touch swipe to each inline carousel stage */
+        document.querySelectorAll('[data-car-stage]').forEach(function (stage) {
+          var cid = stage.getAttribute('data-car-stage');
+          var startX = 0, startY = 0;
+          stage.addEventListener('touchstart', function (ev) {
+            if (!ev.touches || !ev.touches.length) return;
+            startX = ev.touches[0].clientX;
+            startY = ev.touches[0].clientY;
+          }, { passive: true });
+          stage.addEventListener('touchend', function (ev) {
+            if (!ev.changedTouches || !ev.changedTouches.length) return;
+            var dx = ev.changedTouches[0].clientX - startX;
+            var dy = ev.changedTouches[0].clientY - startY;
+            if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) {
+              var isRtl = document.getElementById('docRoot').getAttribute('dir') === 'rtl';
+              var delta = isRtl ? (dx > 0 ? 1 : -1) : (dx < 0 ? 1 : -1);
+              window.stepCarSlide(cid, delta);
+            }
+          }, { passive: true });
+        });
+      }
+
+      /* Carousel controls */
+      window.setCarSlide = function (id, idx) {
+        var cObj = STUDIO_DATA.carousels.find(function (x) { return x.id === id; });
+        var card = document.querySelector('[data-carousel="' + id + '"]');
+        if (!cObj || !card) return;
+        var len = cObj.slides.length;
+        var next = ((idx % len) + len) % len;
+        card.setAttribute('data-idx', String(next));
+        card.querySelector('[data-car-img]').src = cObj.slides[next];
+        card.querySelector('[data-car-counter]').innerHTML =
+          '<span class="ar-only">شريحة ' + (next + 1) + ' من ' + len + '</span>' +
+          '<span class="en-only">Slide ' + (next + 1) + ' of ' + len + '</span>';
+        card.querySelectorAll('.car-dot').forEach(function (d, i) { d.classList.toggle('active', i === next); });
+      };
+
+      window.stepCarSlide = function (id, delta) {
+        var card = document.querySelector('[data-carousel="' + id + '"]');
+        if (!card) return;
+        var cur = Number(card.getAttribute('data-idx') || '0');
+        window.setCarSlide(id, cur + delta);
+      };
+
+      /* Tabs & Filters */
+      window.switchTab = function (tabId, ev) {
+        if (ev) ev.preventDefault();
+        if (['overview', 'videos', 'creatives', 'plan'].indexOf(tabId) === -1) tabId = 'overview';
+        state.activeTab = tabId;
+        document.querySelectorAll('.tab-btn').forEach(function (b) {
+          var on = b.getAttribute('data-tab') === tabId;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+          if (on && b.scrollIntoView) {
+            try { b.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+          }
+        });
+        document.querySelectorAll('.tab-panel').forEach(function (p) {
+          p.classList.toggle('active', p.id === 'panel-' + tabId);
+        });
+        try { history.replaceState(null, '', '#' + tabId); } catch (e) {}
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.setCreativeFilter = function (f) {
+        state.cFilter = f;
+        document.querySelectorAll('[data-cfilter]').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-cfilter') === f);
+        });
+        document.getElementById('staticsSection').style.display = (f === 'all' || f === 'statics') ? '' : 'none';
+        document.getElementById('carouselsSection').style.display = (f === 'all' || f === 'carousels') ? '' : 'none';
+      };
+
+      window.setPlanFilter = function (f) {
+        state.pFilter = f;
+        document.querySelectorAll('[data-pfilter]').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-pfilter') === f);
+        });
+        applyPlanFilter();
+      };
+
+      window.openPlanFilter = function (group) {
+        window.switchTab('plan');
+        if (group === 'videos') window.setPlanFilter('weeks12');
+        else if (group === 'creatives') window.setPlanFilter('ads');
+        else window.setPlanFilter('all');
+      };
+
+      function applyPlanFilter() {
+        var f = state.pFilter || 'all';
+        document.querySelectorAll('#panel-plan .card[data-id]').forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var cat = card.getAttribute('data-pcat');
+          var dec = state.decisions[id] ? state.decisions[id].decision : null;
+          var show = true;
+          if (f === 'pending') show = !dec;
+          else if (f !== 'all') show = (cat === f);
+          card.classList.toggle('is-hidden', !show);
+        });
+        document.querySelectorAll('#panel-plan .plan-block').forEach(function (blk) {
+          var visibleCards = blk.querySelectorAll('.card[data-id]:not(.is-hidden)').length;
+          blk.style.display = visibleCards > 0 ? '' : 'none';
+        });
+      }
+
+      /* Universal Lightbox */
+      function renderLightboxFrame() {
+        var item = lbState.items[lbState.idx];
+        if (!item) return;
+        var imgEl = document.getElementById('lightboxImg');
+        var capEl = document.getElementById('lightboxCap');
+        var subEl = document.getElementById('lightboxSub');
+        var actEl = document.getElementById('lightboxActions');
+        var cntEl = document.getElementById('lbCounter');
+        var swEl = document.getElementById('lbModeSwitch');
+        var prevBtn = document.getElementById('lbPrev');
+        var nextBtn = document.getElementById('lbNext');
+
+        var isAr = state.lang === 'ar';
+        var src = item.img;
+        if (lbState.mode === 'reel') {
+          src = lbState.reelView === 'poster' ? item.poster : item.storyboard;
+          swEl.classList.add('visible');
+          document.getElementById('lbModeBoard').classList.toggle('active', lbState.reelView === 'storyboard');
+          document.getElementById('lbModePoster').classList.toggle('active', lbState.reelView === 'poster');
+        } else {
+          swEl.classList.remove('visible');
+        }
+
+        imgEl.src = src;
+        imgEl.alt = isAr ? (item.titleAr || '') : (item.titleEn || item.titleAr || '');
+        capEl.textContent = isAr ? (item.titleAr || '') : (item.titleEn || item.titleAr || '');
+        subEl.textContent = isAr ? (item.subAr || '') : (item.subEn || '');
+
+        var multi = lbState.items.length > 1;
+        prevBtn.classList.toggle('visible', multi);
+        nextBtn.classList.toggle('visible', multi);
+        if (multi) {
+          cntEl.textContent = isAr ? ((lbState.idx + 1) + ' من ' + lbState.items.length) : ((lbState.idx + 1) + ' of ' + lbState.items.length);
+          cntEl.style.display = '';
+        } else {
+          cntEl.style.display = 'none';
+        }
+
+        var html = '';
+        if (item.driveUrl) {
+          var lbl = lbState.mode === 'reel'
+            ? (isAr ? '▶ مشاهدة الفيديو (1080p على Drive)' : '▶ Watch 1080p Video (Drive)')
+            : (isAr ? 'فتح الملف الأصلي (Drive)' : 'Open Original File (Drive)');
+          html += '<a class="btn btn-gold btn-sm" href="' + item.driveUrl + '" target="_blank" rel="noopener">' + lbl + '</a>';
+        }
+        actEl.innerHTML = html;
+      }
+
+      window.openSingleLightbox = function (img, titleAr, titleEn, driveUrl) {
+        lbState = { mode: 'single', items: [{ img: img, titleAr: titleAr, titleEn: titleEn || titleAr, driveUrl: driveUrl || '' }], idx: 0, reelView: 'storyboard' };
+        renderLightboxFrame();
+        document.getElementById('lightbox').classList.add('open');
+      };
+
+      window.openSheetLightbox = function (which) {
+        var s = STUDIO_DATA.sheets[which];
+        if (!s) return;
+        window.openSingleLightbox(s.img, s.titleAr, s.titleEn, s.driveUrl);
+      };
+
+      window.openReelLightbox = function (index, viewMode) {
+        var allReels = STUDIO_DATA.soloReels.concat([STUDIO_DATA.ytPilot]).map(function (r) {
+          return {
+            poster: r.poster,
+            storyboard: r.storyboard,
+            titleAr: r.titleAr,
+            titleEn: r.titleEn,
+            subAr: (r.stageAr || r.tagAr) + ' · المدة ' + r.duration,
+            subEn: (r.stageEn || r.tagEn) + ' · Duration ' + r.duration,
+            driveUrl: r.driveUrl
+          };
+        });
+        lbState = { mode: 'reel', items: allReels, idx: index || 0, reelView: viewMode || 'storyboard' };
+        renderLightboxFrame();
+        document.getElementById('lightbox').classList.add('open');
+      };
+
+      window.setLightboxReelMode = function (viewMode) {
+        lbState.reelView = viewMode;
+        renderLightboxFrame();
+      };
+
+      window.openStaticLightbox = function (index) {
+        var items = STUDIO_DATA.staticAds.map(function (ad) {
+          return {
+            img: ad.img,
+            titleAr: ad.titleAr,
+            titleEn: ad.titleEn,
+            subAr: ad.stageAr + ' · ' + ad.destAr,
+            subEn: ad.stageEn + ' · ' + ad.destPath,
+            driveUrl: ad.driveUrl
+          };
+        });
+        lbState = { mode: 'gallery', items: items, idx: index || 0, reelView: 'storyboard' };
+        renderLightboxFrame();
+        document.getElementById('lightbox').classList.add('open');
+      };
+
+      window.openCarouselLightbox = function (id) {
+        var cObj = STUDIO_DATA.carousels.find(function (x) { return x.id === id; });
+        var card = document.querySelector('[data-carousel="' + id + '"]');
+        if (!cObj || !card) return;
+        var cur = Number(card.getAttribute('data-idx') || '0');
+        var items = cObj.slides.map(function (src, i) {
+          return {
+            img: src,
+            titleAr: cObj.titleAr,
+            titleEn: cObj.titleEn,
+            subAr: 'شريحة ' + (i + 1) + ' من ' + cObj.slides.length + ' · استخدمي الأسهم أو السحب للتنقل',
+            subEn: 'Slide ' + (i + 1) + ' of ' + cObj.slides.length + ' · Use arrows or swipe to flip',
+            driveUrl: cObj.driveUrl
+          };
+        });
+        lbState = { mode: 'carousel', items: items, idx: cur, reelView: 'storyboard', carId: id };
+        renderLightboxFrame();
+        document.getElementById('lightbox').classList.add('open');
+      };
+
+      window.stepLightbox = function (delta) {
+        if (!lbState.items.length) return;
+        lbState.idx = ((lbState.idx + delta) % lbState.items.length + lbState.items.length) % lbState.items.length;
+        if (lbState.mode === 'carousel' && lbState.carId) {
+          window.setCarSlide(lbState.carId, lbState.idx);
+        }
+        renderLightboxFrame();
+      };
+
+      window.closeLightbox = function () {
+        document.getElementById('lightbox').classList.remove('open');
+      };
+
+      /* Keyboard & touch swipe inside Lightbox */
+      document.addEventListener('keydown', function (ev) {
+        var lb = document.getElementById('lightbox');
+        if (!lb.classList.contains('open')) return;
+        if (ev.key === 'Escape') { window.closeLightbox(); return; }
+        var isRtl = document.getElementById('docRoot').getAttribute('dir') === 'rtl';
+        if (ev.key === 'ArrowRight') window.stepLightbox(isRtl ? -1 : 1);
+        if (ev.key === 'ArrowLeft') window.stepLightbox(isRtl ? 1 : -1);
+      });
+
+      (function attachLightboxSwipe() {
+        var stage = document.getElementById('lbStage');
+        var sx = 0, sy = 0;
+        stage.addEventListener('touchstart', function (ev) {
+          if (!ev.touches || !ev.touches.length) return;
+          sx = ev.touches[0].clientX;
+          sy = ev.touches[0].clientY;
+        }, { passive: true });
+        stage.addEventListener('touchend', function (ev) {
+          if (!ev.changedTouches || !ev.changedTouches.length) return;
+          var dx = ev.changedTouches[0].clientX - sx;
+          var dy = ev.changedTouches[0].clientY - sy;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+            var isRtl = document.getElementById('docRoot').getAttribute('dir') === 'rtl';
+            window.stepLightbox(isRtl ? (dx > 0 ? 1 : -1) : (dx < 0 ? 1 : -1));
+          }
+        }, { passive: true });
+      })();
+
+      /* 16-Item Approval Cards & Cloud Sync */
+      function getTitle(card) {
+        var h = card.querySelector(state.lang === 'ar' ? 'h3.ar-only' : 'h3.en-only') || card.querySelector('h3');
+        return h ? h.textContent.trim() : card.getAttribute('data-id');
+      }
+
+      function buildActionRows() {
+        document.querySelectorAll('.card[data-id]').forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var row = card.querySelector('.actions');
+          row.innerHTML =
+            '<button type="button" class="act-btn ok" data-act="approved">' +
+              '<span class="ar-only">موافق ✓</span><span class="en-only">Approve ✓</span>' +
+            '</button>' +
+            '<button type="button" class="act-btn edit" data-act="needs_edit">' +
+              '<span class="ar-only">تعديل ✎</span><span class="en-only">Needs tweak ✎</span>' +
+            '</button>' +
+            '<button type="button" class="act-note-btn" data-toggle-note>' +
+              '<span class="ar-only">+ ملاحظة</span><span class="en-only">+ Add note</span>' +
+            '</button>';
+
+          var noteWrap = document.createElement('div');
+          noteWrap.className = 'note-area';
+          noteWrap.innerHTML =
+            '<div class="note-row">' +
+              '<input type="text" maxlength="800" placeholder="اكتبي ملاحظتك في سطر واحد..." data-note-input />' +
+              '<button type="button" data-save-note><span class="ar-only">حفظ</span><span class="en-only">Save</span></button>' +
+            '</div>' +
+            '<div class="saved-notes" data-notes-list></div>';
+          card.appendChild(noteWrap);
+
+          row.querySelector('[data-act="approved"]').addEventListener('click', function () {
+            saveDecision(id, 'approved');
+          });
+          row.querySelector('[data-act="needs_edit"]').addEventListener('click', function () {
+            saveDecision(id, 'needs_edit');
+            noteWrap.classList.add('open');
+            noteWrap.querySelector('[data-note-input]').focus();
+          });
+          row.querySelector('[data-toggle-note]').addEventListener('click', function () {
+            noteWrap.classList.toggle('open');
+            if (noteWrap.classList.contains('open')) noteWrap.querySelector('[data-note-input]').focus();
+          });
+
+          var input = noteWrap.querySelector('[data-note-input]');
+          var sendBtn = noteWrap.querySelector('[data-save-note]');
+          function submitNote() {
+            var txt = input.value.trim();
+            if (!txt) return;
+            saveComment(id, getTitle(card), txt);
+            input.value = '';
+          }
+          sendBtn.addEventListener('click', submitNote);
+          input.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); submitNote(); } });
+        });
+      }
+
+      function countGroup(groupKey) {
+        var ids = GROUPS[groupKey] || [];
+        var approved = 0, answered = 0;
+        ids.forEach(function (id) {
+          var d = state.decisions[id];
+          if (d && d.decision === 'approved') { approved++; answered++; }
+          else if (d && d.decision === 'needs_edit') { answered++; }
+        });
+        return { total: ids.length, approved: approved, answered: answered };
+      }
+
+      function renderGroupSummaries() {
+        var isAr = state.lang === 'ar';
+        ['videos', 'creatives', 'plan'].forEach(function (g) {
+          var c = countGroup(g);
+          var badge = document.getElementById('badge-' + g);
+          if (badge) {
+            badge.innerHTML = '<span class="ltr">' + c.answered + '/' + c.total + '</span>';
+            badge.classList.toggle('complete', c.approved === c.total && c.total > 0);
+          }
+          var row = document.getElementById('exec-row-' + g);
+          var st = document.getElementById('exec-status-' + g);
+          var btn = document.getElementById('exec-btn-' + g);
+          var doneAll = c.approved === c.total && c.total > 0;
+          if (row) row.classList.toggle('is-done', doneAll);
+          if (st) {
+            st.textContent = doneAll
+              ? (isAr ? 'معتمد بالكامل (' + c.approved + ' من ' + c.total + ') ✓' : 'Fully Approved (' + c.approved + ' of ' + c.total + ') ✓')
+              : (isAr ? 'تمت مراجعة ' + c.answered + ' من ' + c.total + ' بنود' : c.answered + ' of ' + c.total + ' items reviewed');
+          }
+          if (btn) {
+            btn.classList.toggle('active', doneAll);
+            btn.innerHTML = doneAll
+              ? '<span class="ar-only">تم الاعتماد ✓</span><span class="en-only">Approved ✓</span>'
+              : '<span class="ar-only">موافق على القسم ✓</span><span class="en-only">Approve Group ✓</span>';
+          }
+          var dockSt = document.getElementById('dock-status-' + g);
+          var dockBtn = document.getElementById('dock-btn-' + g);
+          if (dockSt) {
+            dockSt.textContent = isAr
+              ? ('تم اعتماد ' + c.approved + ' من ' + c.total + ' بنود في هذا القسم')
+              : (c.approved + ' of ' + c.total + ' items approved in this section');
+          }
+          if (dockBtn) dockBtn.classList.toggle('active', doneAll);
+        });
+      }
+
+      function renderAll() {
+        var cards = document.querySelectorAll('.card[data-id]');
+        var answered = 0;
+        cards.forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var d = state.decisions[id];
+          var dec = d ? d.decision : null;
+          card.classList.remove('state-approved', 'state-needs_edit');
+          if (dec === 'approved') { card.classList.add('state-approved'); answered++; }
+          if (dec === 'needs_edit') { card.classList.add('state-needs_edit'); answered++; }
+
+          var st = card.querySelector('[data-status]');
+          if (dec === 'approved') {
+            st.innerHTML = '<span class="ar-only">موافق ✓ (' + escapeHtml(d.name || '') + ')</span><span class="en-only">Approved ✓ (' + escapeHtml(d.name || '') + ')</span>';
+          } else if (dec === 'needs_edit') {
+            st.innerHTML = '<span class="ar-only">مطلوب تعديل ✎ (' + escapeHtml(d.name || '') + ')</span><span class="en-only">Needs tweak ✎ (' + escapeHtml(d.name || '') + ')</span>';
+          } else {
+            st.innerHTML = '<span class="ar-only">بانتظار رأيك</span><span class="en-only">Pending</span>';
+          }
+
+          card.querySelector('[data-act="approved"]').classList.toggle('active', dec === 'approved');
+          card.querySelector('[data-act="needs_edit"]').classList.toggle('active', dec === 'needs_edit');
+
+          var notes = state.comments[id] || [];
+          var listEl = card.querySelector('[data-notes-list]');
+          if (notes.length) {
+            card.querySelector('.note-area').classList.add('open');
+            listEl.innerHTML = notes.map(function (n) {
+              return '<div class="note-bubble"><b>' + escapeHtml(n.name) + ':</b>' + escapeHtml(n.text) + '</div>';
+            }).join('');
+          } else {
+            listEl.innerHTML = '';
+          }
+        });
+
+        var total = cards.length;
+        var pct = total ? Math.round((answered / total) * 100) : 0;
+        document.getElementById('dockProgressFill').style.width = pct + '%';
+        document.getElementById('topProgress').innerHTML =
+          '<span class="ar-only">تمت مراجعة ' + answered + ' من ' + total + '</span>' +
+          '<span class="en-only">Reviewed ' + answered + ' of ' + total + '</span>';
+
+        renderGroupSummaries();
+        applyPlanFilter();
+      }
+
+      function writeDecisionToCloud(id, decision, name) {
+        if (!db) return Promise.resolve();
+        return db.collection('adApprovalFeedback').doc(DECK_SLUG).collection('decisions').doc(id).set({
+          decision: decision,
+          name: name,
+          updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        });
+      }
+
+      function saveDecision(id, decision) {
+        var name = state.reviewer || 'ميريت';
+        state.decisions[id] = { decision: decision, name: name };
+        persistLocal();
+        renderAll();
+        toast(state.lang === 'ar'
+          ? (decision === 'approved' ? 'تم الحفظ: موافق ✓ (' + id + ')' : 'تم الحفظ: تعديل (' + id + ')')
+          : (decision === 'approved' ? 'Saved: Approved (' + id + ')' : 'Saved: Needs tweak (' + id + ')'));
+
+        if (db) {
+          writeDecisionToCloud(id, decision, name).then(function () {
+            setSyncStatus(true, 'محفوظ تلقائياً في السحابة ✓', 'Synced automatically ✓');
+          }).catch(function () {
+            setSyncStatus(false, 'محفوظ محلياً (استخدمي نسخ لواتساب)', 'Saved locally (Copy Summary)');
+          });
+        }
+      }
+
+      window.approveGroup = function (groupKey) {
+        var ids = GROUPS[groupKey] || [];
+        if (!ids.length) return;
+        var name = state.reviewer || 'ميريت';
+        ids.forEach(function (id) {
+          state.decisions[id] = { decision: 'approved', name: name };
+        });
+        persistLocal();
+        renderAll();
+        toast(state.lang === 'ar'
+          ? 'تم اعتماد القسم بالكامل (' + ids.length + ' بنود) ✓'
+          : 'Section approved (' + ids.length + ' items) ✓');
+
+        if (db) {
+          Promise.all(ids.map(function (id) { return writeDecisionToCloud(id, 'approved', name); })).then(function () {
+            setSyncStatus(true, 'محفوظ تلقائياً في السحابة ✓', 'Synced automatically ✓');
+          }).catch(function () {
+            setSyncStatus(false, 'محفوظ محلياً (استخدمي نسخ لواتساب)', 'Saved locally (Copy Summary)');
+          });
+        }
+      };
+
+      function saveComment(id, label, text) {
+        var name = state.reviewer || 'ميريت';
+        if (!state.comments[id]) state.comments[id] = [];
+        state.comments[id].push({ name: name, text: text });
+        persistLocal();
+        renderAll();
+        toast(state.lang === 'ar' ? 'تم حفظ ملاحظتك ✓' : 'Note saved ✓');
+
+        if (db) {
+          db.collection('adApprovalFeedback').doc(DECK_SLUG).collection('comments').add({
+            sectionId: id,
+            sectionLabel: String(label || id).slice(0, 190),
+            name: name,
+            text: text.slice(0, 4900),
+            createdAt: firebase.firestore.FieldValue.serverTimestamp()
+          }).then(function () {
+            setSyncStatus(true, 'الملاحظة محفوظة في السحابة ✓', 'Note synced to cloud ✓');
+          }).catch(function () {});
+        }
+      }
+
+      window.setReviewer = function (name) {
+        state.reviewer = name;
+        persistLocal();
+        document.getElementById('revMyrette').classList.toggle('active', name === 'ميريت');
+        document.getElementById('revYasser').classList.toggle('active', name === 'ياسر');
+        toast(state.lang === 'ar' ? 'المراجع النشط: ' + name : 'Active reviewer: ' + (name === 'ميريت' ? 'Myrette' : 'Yasser'));
+      };
+
+      window.toggleLang = function () {
+        state.lang = state.lang === 'ar' ? 'en' : 'ar';
+        var root = document.getElementById('docRoot');
+        root.setAttribute('lang', state.lang);
+        root.setAttribute('dir', state.lang === 'ar' ? 'rtl' : 'ltr');
+        document.getElementById('langToggle').textContent = state.lang === 'ar' ? 'EN' : 'عربي';
+        document.querySelectorAll('[data-note-input]').forEach(function (inp) {
+          inp.placeholder = state.lang === 'ar' ? 'اكتبي ملاحظتك في سطر واحد...' : 'Write your note in one short line...';
+        });
+        renderGroupSummaries();
+        if (document.getElementById('lightbox').classList.contains('open')) renderLightboxFrame();
+      };
+
+      window.copyWhatsAppSummary = function () {
+        var lines = ['ملخص اعتماد الشهر الأول - أكاديمية ميريت (' + state.reviewer + '):'];
+        var okIds = [], editLines = [];
+        document.querySelectorAll('.card[data-id]').forEach(function (card) {
+          var id = card.getAttribute('data-id');
+          var d = state.decisions[id];
+          var notes = state.comments[id] || [];
+          if (d && d.decision === 'approved') {
+            okIds.push(id);
+            if (notes.length) editLines.push('- ' + id + ' (موافق مع ملاحظة): ' + notes.map(function (n) { return n.text; }).join(' | '));
+          } else if (d && d.decision === 'needs_edit') {
+            var nt = notes.length ? notes.map(function (n) { return n.text; }).join(' | ') : 'يحتاج تعديل';
+            editLines.push('- ' + id + ' (تعديل): ' + nt);
+          } else if (notes.length) {
+            editLines.push('- ' + id + ' (ملاحظة): ' + notes.map(function (n) { return n.text; }).join(' | '));
+          }
+        });
+        if (okIds.length) lines.push('موافق عليها (' + okIds.length + '): ' + okIds.join('، '));
+        if (editLines.length) { lines.push(''); lines.push('ملاحظات وتعديلات:'); lines = lines.concat(editLines); }
+        if (!okIds.length && !editLines.length) lines.push('لم يتم اختيار أي بند بعد.');
+        var summary = lines.join('\n');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summary).then(function () {
+            toast(state.lang === 'ar' ? 'تم نسخ الملخص! الصقيه في واتساب ✓' : 'Summary copied for WhatsApp ✓');
+          });
+        } else {
+          window.prompt('انسخي الملخص:', summary);
+        }
+      };
+
+      function initFirebase() {
+        try {
+          if (!window.firebase) throw new Error('Firebase SDK unavailable');
+          if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+          db = firebase.firestore();
+          var docRef = db.collection('adApprovalFeedback').doc(DECK_SLUG);
+          docRef.collection('decisions').onSnapshot(function (snap) {
+            snap.forEach(function (doc) {
+              var d = doc.data();
+              if (d && d.decision) state.decisions[doc.id] = { decision: d.decision, name: d.name || '' };
+            });
+            persistLocal();
+            renderAll();
+            setSyncStatus(true, 'متصل ومحفوظ تلقائياً في السحابة ✓', 'Connected · Auto-saved to cloud ✓');
+          }, function () {
+            setSyncStatus(false, 'وضع الحفظ المحلي (اضغطي نسخ لواتساب)', 'Local save mode (tap Copy Summary)');
+          });
+          docRef.collection('comments').orderBy('createdAt', 'asc').onSnapshot(function (snap) {
+            var grouped = {};
+            snap.forEach(function (doc) {
+              var c = doc.data();
+              if (c && c.sectionId && c.text) {
+                if (!grouped[c.sectionId]) grouped[c.sectionId] = [];
+                grouped[c.sectionId].push({ name: c.name || '', text: c.text });
+              }
+            });
+            state.comments = grouped;
+            persistLocal();
+            renderAll();
+          }, function () {});
+        } catch (e) {
+          setSyncStatus(false, 'وضع الحفظ المحلي (اضغطي نسخ لواتساب)', 'Local save mode (tap Copy Summary)');
+        }
+      }
+
+      function routeFromHash() {
+        var h = (window.location.hash || '').replace('#', '').toLowerCase();
+        if (h === 'videos') window.switchTab('videos');
+        else if (h === 'creatives') window.switchTab('creatives');
+        else if (h === 'plan') window.switchTab('plan');
+        else if (h === 'pdfs') { window.switchTab('plan'); window.setPlanFilter('pdfs'); }
+        else if (h === 'ads') { window.switchTab('plan'); window.setPlanFilter('ads'); }
+        else if (h === 'w1' || h === 'w2') { window.switchTab('plan'); window.setPlanFilter('weeks12'); }
+        else if (h === 'w3' || h === 'w4') { window.switchTab('plan'); window.setPlanFilter('weeks34'); }
+        else window.switchTab('overview');
+      }
+
+      renderFunnelMap();
+      renderVideos();
+      renderCreatives();
+      buildActionRows();
+      document.getElementById('revMyrette').classList.toggle('active', state.reviewer === 'ميريت');
+      document.getElementById('revYasser').classList.toggle('active', state.reviewer === 'ياسر');
+      var qLang = new URLSearchParams(window.location.search).get('lang');
+      if (qLang === 'en') window.toggleLang();
+      routeFromHash();
+      renderAll();
+      initFirebase();
+    })();
+  </script>
+</body>
+</html>
